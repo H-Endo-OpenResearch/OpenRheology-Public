@@ -1,0 +1,555 @@
+event,previous,JST,stage,record,added_paths,modified_paths,deleted_paths,reading
+H001,,2026-11-14 08:37,設計・資料方針,Initialize Rheology lecture-notes project and reference decision log,1,0,0,history/README.md
+H002,H001,2026-11-14 08:38,設計・資料方針,"Document agreed scope, tensor-analysis requirements, and pending constitutive-equation decisions",1,0,0,history/README.md
+H003,H002,2026-11-14 08:56,設計・資料方針,"Draft textbook blueprint instead of course syllabus, emphasize tensor calculus and defer constitutive details",1,0,0,history/README.md
+H004,H003,2026-11-14 08:57,設計・資料方針,Reframe project as a graduate rheology textbook,0,1,0,history/README.md
+H005,H004,2026-11-14 08:57,設計・資料方針,Record decision to author textbook rather than course notes,0,1,0,history/README.md
+H006,H005,2026-11-14 09:06,設計・資料方針,Draft comprehensive graduate rheology textbook table of contents and learning progression,1,0,0,history/README.md
+H007,H006,2026-11-14 09:07,設計・資料方針,Design tensor-calculus teaching sequence through spatial and objective time derivatives,1,0,0,history/README.md
+H008,H007,2026-11-14 09:08,設計・資料方針,Link detailed textbook table of contents and tensor-analysis design,0,1,0,history/README.md
+H009,H008,2026-11-14 09:08,設計・資料方針,"Record draft TOC and tensor outline as proposals, not finalized decisions",0,1,0,history/README.md
+H010,H009,2026-11-14 09:08,設計・資料方針,Normalize upper-convected derivative LaTeX syntax in tensor outline,0,1,0,history/README.md
+H011,H010,2026-11-14 09:08,設計・資料方針,Align remaining syllabus terminology with textbook editorial plan,0,1,0,history/README.md
+H012,H011,2026-11-14 12:49,設計・資料方針,Confirm principle-first approach to constitutive equations while keeping model selection open,0,1,0,history/README.md
+H013,H012,2026-11-14 12:50,設計・資料方針,Reflect agreed principle-first constitutive-equation pedagogy in draft TOC,0,1,0,history/README.md
+H014,H013,2026-11-14 15:56,設計・資料方針,"Map Takahashi rheology lectures and reviews to textbook topics, list missing free PDFs",1,0,0,history/README.md
+H015,H014,2026-11-14 15:56,設計・資料方針,Link rheology journal lecture bibliography map from README,0,1,0,history/README.md
+H016,H015,2026-11-14 16:29,設計・資料方針,"Catalog 26 uploaded rheology PDFs, coverage, journal citations and two critical errata",1,0,0,history/README.md
+H017,H016,2026-11-14 16:29,設計・資料方針,"Update bibliography map for complete uploaded lecture series, 1993 review, and two errata",0,1,0,history/README.md
+H018,H017,2026-11-14 16:29,設計・資料方針,Link verified PDF inventory and errata from textbook README,0,1,0,history/README.md
+H019,H018,2026-11-14 16:37,設計・資料方針,"Establish original-figure, no-copied-experimental-data and source-verification policy for textbook",1,0,0,history/README.md
+H020,H019,2026-11-14 16:38,設計・資料方針,Record no re-use of published experimental data and textbook verification workflow,0,1,0,history/README.md
+H021,H020,2026-11-14 16:39,設計・資料方針,"Create separate editorial commentary log, keep textbook manuscript reader-facing only",1,0,0,history/README.md
+H022,H021,2026-11-14 16:40,設計・資料方針,Record requirement to separate author comments from textbook text,0,1,0,history/README.md
+H023,H022,2026-11-14 16:40,設計・資料方針,Link separate editorial notes and evidence policy from README,0,1,0,history/README.md
+H024,H023,2026-11-14 16:40,設計・資料方針,Require editorial notes outside manuscript in source verification workflow,0,1,0,history/README.md
+H025,H024,2026-11-14 16:40,設計・資料方針,Cross-reference separate author notes and original-data policy from reference map,0,1,0,history/README.md
+H026,H025,2026-11-14 16:57,設計・資料方針,Record authorized Larson book preview and modern constitutive-equation research references,0,1,0,history/README.md
+H027,H026,2026-11-14 17:23,設計・資料方針,Index two Larson textbooks from uploaded scanned PDFs and map contents to textbook plan,1,0,0,history/README.md
+H028,H027,2026-11-14 17:24,設計・資料方針,Update Larson reference status for two complete user-provided scanned textbooks,0,1,0,history/README.md
+H029,H028,2026-11-14 17:24,設計・資料方針,Link Larson scanned-book index from rheology textbook README,0,1,0,history/README.md
+H030,H029,2026-11-14 17:24,設計・資料方針,Track Larson textbook review in author-only editorial notes,0,1,0,history/README.md
+H031,H030,2026-11-14 17:32,設計・資料方針,"Develop physics-first constitutive theory chapters based on Larson and Takahashi, preserve unapproved model choices",1,0,0,history/README.md
+H032,H031,2026-11-14 17:33,設計・資料方針,Link proposed constitutive theory teaching framework,0,1,0,history/README.md
+H033,H032,2026-11-14 17:33,設計・資料方針,Track proposed constitutive framework in separate author commentary,0,1,0,history/README.md
+H034,H033,2026-11-14 17:38,設計・資料方針,Propose textbook workflow and review gates before drafting any chapters,1,0,0,history/README.md
+H035,H034,2026-11-14 17:38,設計・資料方針,Defer constitutive chapter drafting until overall textbook design review,0,1,0,history/README.md
+H036,H035,2026-11-14 17:38,設計・資料方針,Link provisional textbook production workflow from README,0,1,0,history/README.md
+H037,H036,2026-11-14 18:11,設計・資料方針,"First-pass audit of all 31 textbook chapters, prerequisites, overlap and missing coverage",1,0,0,history/README.md
+H038,H037,2026-11-14 18:12,設計・資料方針,"Approve five-phase textbook workflow with audit gates, defer all chapter drafting",0,1,0,history/README.md
+H039,H038,2026-11-14 18:13,設計・資料方針,Confirm five-phase workflow and prohibit textbook drafting before TOC and chapter specifications are approved,0,1,0,history/README.md
+H040,H039,2026-11-14 18:13,設計・資料方針,Expose approved five-step workflow and first-pass chapter audit in README,0,1,0,history/README.md
+H041,H040,2026-11-14 18:13,設計・資料方針,Track 31-chapter audit and deferred manuscript drafting in author notes,0,1,0,history/README.md
+H042,H041,2026-11-14 18:30,設計・資料方針,"Agree to retain broad TOC, allocate overview vs derivation roles and adapt Parts IV/VI while writing",0,1,0,history/README.md
+H043,H042,2026-11-14 18:31,設計・資料方針,Allow cross-chapter overview/detail repetition and adaptive writing in constitutive/material parts,0,1,0,history/README.md
+H044,H043,2026-11-14 18:31,設計・資料方針,"Accept six-part outline in principle and distinguish overview, full derivation and application roles",0,1,0,history/README.md
+H045,H044,2026-11-14 18:32,設計・資料方針,"Reinterpret chapter-overlap audit as overview/detail/application assignment, make IV/VI flexible",0,1,0,history/README.md
+H046,H045,2026-11-14 18:32,設計・資料方針,"Update README with agreed outline, chapter-role repetition and adaptive Parts IV/VI",0,1,0,history/README.md
+H047,H046,2026-11-14 18:32,設計・資料方針,Track adaptive Parts IV/VI and cross-chapter learning roles in author-only notes,0,1,0,history/README.md
+H048,H047,2026-11-14 20:11,設計・資料方針,Create 31-chapter overview/derivation/application roles and learning paths,1,0,0,history/README.md
+H049,H048,2026-11-14 20:12,設計・資料方針,Propose v0.2 reader-facing 31-chapter TOC with clean chapter roles and minor prerequisite refinements,1,0,0,history/README.md
+H050,H049,2026-11-14 20:13,設計・資料方針,Link chapter-role matrix and proposed clean TOC v0.2 from README,0,1,0,history/README.md
+H051,H050,2026-11-14 20:13,設計・資料方針,"Record completion of 31-chapter roles and draft TOC v0.2, awaiting approval",0,1,0,history/README.md
+H052,H051,2026-11-14 20:13,設計・資料方針,"Track proposed TOC v0.2, finite strain notation and model validation chapter split",0,1,0,history/README.md
+H053,H052,2026-11-14 20:13,設計・資料方針,Link draft TOC v0.2 and chapter-role matrix to open Q-002 without premature approval,0,1,0,history/README.md
+H054,H053,2026-11-14 22:43,設計・資料方針,Approve detailed TOC v0.2 and move textbook project to phase 3 detailed chapter design,0,1,0,history/README.md
+H055,H054,2026-11-14 22:45,設計・資料方針,"Adopt TOC v0.2, complete phase 2 and begin phase 3 detailed chapter design",0,1,0,history/README.md
+H056,H055,2026-11-14 22:45,設計・資料方針,"Adopt TOC v0.2, complete phase 2 and begin phase 3 detailed chapter design",0,1,0,history/README.md
+H057,H056,2026-11-14 22:45,設計・資料方針,"Adopt TOC v0.2, complete phase 2 and begin phase 3 detailed chapter design",0,1,0,history/README.md
+H058,H057,2026-11-14 22:45,設計・資料方針,"Adopt TOC v0.2, complete phase 2 and begin phase 3 detailed chapter design",0,1,0,history/README.md
+H059,H058,2026-11-14 22:45,設計・資料方針,"Adopt TOC v0.2, complete phase 2 and begin phase 3 detailed chapter design",0,1,0,history/README.md
+H060,H059,2026-11-14 22:45,設計・資料方針,"Adopt TOC v0.2, complete phase 2 and begin phase 3 detailed chapter design",0,1,0,history/README.md
+H061,H060,2026-11-14 22:53,設計・資料方針,"Design Part II chapter-by-chapter tensor analysis: objectives, component and basis derivations, figures, exercises and open issues",1,0,0,history/README.md
+H062,H061,2026-11-14 22:55,設計・資料方針,"Clarify fourth-order tensor rotation law, material length derivative and simple-shear reference condition",0,0,0,history/README.md
+H063,H062,2026-11-14 22:56,設計・資料方針,"Correct and clarify fourth-rank rotation, material line derivative, and shear initial configuration",0,1,0,history/README.md
+H064,H063,2026-11-14 22:57,設計・資料方針,Link proposed Part II tensor chapter detailed specification to ongoing phase 3 work,0,1,0,history/README.md
+H065,H064,2026-11-14 22:57,設計・資料方針,Link proposed Part II tensor chapter detailed specification to ongoing phase 3 work,0,1,0,history/README.md
+H066,H065,2026-11-14 22:57,設計・資料方針,Link proposed Part II tensor chapter detailed specification to ongoing phase 3 work,0,1,0,history/README.md
+H067,H066,2026-11-14 22:57,設計・資料方針,Link proposed Part II tensor chapter detailed specification to ongoing phase 3 work,0,1,0,history/README.md
+H068,H067,2026-11-14 22:57,設計・資料方針,Link proposed Part II tensor chapter detailed specification to ongoing phase 3 work,0,1,0,history/README.md
+H069,H068,2026-11-14 23:25,設計・資料方針,"Broaden tensor operations curriculum: tensor products, rank, contractions, fourth-order projectors and differential operators",1,0,0,history/README.md
+H070,H069,2026-11-14 23:26,設計・資料方針,Complete tensor operator coverage by adding grad/div/curl/Laplacian rank table and exercises,0,1,0,history/README.md
+H071,H070,2026-11-14 23:26,設計・資料方針,Record expanded tensor operations syllabus as unapproved Part II design revision,0,1,0,history/README.md
+H072,H071,2026-11-14 23:26,設計・資料方針,Record expanded tensor operations syllabus as unapproved Part II design revision,0,1,0,history/README.md
+H073,H072,2026-11-14 23:26,設計・資料方針,Record expanded tensor operations syllabus as unapproved Part II design revision,0,1,0,history/README.md
+H074,H073,2026-11-14 23:26,設計・資料方針,Record expanded tensor operations syllabus as unapproved Part II design revision,0,1,0,history/README.md
+H075,H074,2026-11-14 23:26,設計・資料方針,Record expanded tensor operations syllabus as unapproved Part II design revision,0,1,0,history/README.md
+H076,H075,2026-11-14 23:37,設計・資料方針,Approve Part II expanded tensor syllabus and advance to Part III chapter design,0,1,0,history/README.md
+H077,H076,2026-11-14 23:37,設計・資料方針,Approve Part II expanded tensor syllabus and advance to Part III chapter design,0,1,0,history/README.md
+H078,H077,2026-11-14 23:37,設計・資料方針,Approve Part II expanded tensor syllabus and advance to Part III chapter design,0,1,0,history/README.md
+H079,H078,2026-11-14 23:37,設計・資料方針,Approve Part II expanded tensor syllabus and advance to Part III chapter design,0,1,0,history/README.md
+H080,H079,2026-11-14 23:37,設計・資料方針,Approve Part II expanded tensor syllabus and advance to Part III chapter design,0,1,0,history/README.md
+H081,H080,2026-11-14 23:42,設計・資料方針,"Draft Part III chapters 10-15 detailed learning design with derivations, examples, figures, reference checks and open issues",1,0,0,history/README.md
+H082,H081,2026-11-14 23:43,設計・資料方針,Clarify DC stress and half-cycle symmetry conditions in proposed LAOS Fourier expansion,0,1,0,history/README.md
+H083,H082,2026-11-14 23:44,設計・資料方針,Fix LAOS mean-stress LaTeX and remove accidental control characters,0,1,0,history/README.md
+H084,H083,2026-11-14 23:45,設計・資料方針,Link unapproved Part III detailed teaching design and record verification issues,0,1,0,history/README.md
+H085,H084,2026-11-14 23:45,設計・資料方針,Link unapproved Part III detailed teaching design and record verification issues,0,1,0,history/README.md
+H086,H085,2026-11-14 23:45,設計・資料方針,Link unapproved Part III detailed teaching design and record verification issues,0,1,0,history/README.md
+H087,H086,2026-11-14 23:45,設計・資料方針,Link unapproved Part III detailed teaching design and record verification issues,0,1,0,history/README.md
+H088,H087,2026-11-14 23:45,設計・資料方針,Link unapproved Part III detailed teaching design and record verification issues,0,1,0,history/README.md
+H089,H088,2026-11-15 00:09,設計・資料方針,Approve Part III rheology design and advance to adaptable Part IV constitutive theory planning,0,1,0,history/README.md
+H090,H089,2026-11-15 00:09,設計・資料方針,Approve Part III rheology design and advance to adaptable Part IV constitutive theory planning,0,1,0,history/README.md
+H091,H090,2026-11-15 00:09,設計・資料方針,Approve Part III rheology design and advance to adaptable Part IV constitutive theory planning,0,1,0,history/README.md
+H092,H091,2026-11-15 00:09,設計・資料方針,Approve Part III rheology design and advance to adaptable Part IV constitutive theory planning,0,1,0,history/README.md
+H093,H092,2026-11-15 00:09,設計・資料方針,Approve Part III rheology design and advance to adaptable Part IV constitutive theory planning,0,1,0,history/README.md
+H094,H093,2026-11-15 00:17,設計・資料方針,"Draft flexible Part IV constitutive theory details from principles to models, microstructure and independent validation",1,0,0,history/README.md
+H095,H094,2026-11-15 00:20,設計・資料方針,Register flexible Part IV constitutive detailed design as unapproved and update source map and editorial notes,0,1,0,history/README.md
+H096,H095,2026-11-15 00:20,設計・資料方針,Register flexible Part IV constitutive detailed design as unapproved and update source map and editorial notes,0,1,0,history/README.md
+H097,H096,2026-11-15 00:20,設計・資料方針,Register flexible Part IV constitutive detailed design as unapproved and update source map and editorial notes,0,1,0,history/README.md
+H098,H097,2026-11-15 00:20,設計・資料方針,Register flexible Part IV constitutive detailed design as unapproved and update source map and editorial notes,0,1,0,history/README.md
+H099,H098,2026-11-15 00:20,設計・資料方針,Register flexible Part IV constitutive detailed design as unapproved and update source map and editorial notes,0,1,0,history/README.md
+H100,H099,2026-11-15 00:20,設計・資料方針,Register flexible Part IV constitutive detailed design as unapproved and update source map and editorial notes,0,1,0,history/README.md
+H101,H100,2026-11-15 09:50,設計・資料方針,Provisionally approve Part IV constitutive theory design and start Part V rheometry planning,0,1,0,history/README.md
+H102,H101,2026-11-15 09:50,設計・資料方針,Provisionally approve Part IV constitutive theory design and start Part V rheometry planning,0,1,0,history/README.md
+H103,H102,2026-11-15 09:50,設計・資料方針,Provisionally approve Part IV constitutive theory design and start Part V rheometry planning,0,1,0,history/README.md
+H104,H103,2026-11-15 09:50,設計・資料方針,Provisionally approve Part IV constitutive theory design and start Part V rheometry planning,0,1,0,history/README.md
+H105,H104,2026-11-15 09:50,設計・資料方針,Provisionally approve Part IV constitutive theory design and start Part V rheometry planning,0,1,0,history/README.md
+H106,H105,2026-11-15 09:54,設計・資料方針,"Draft Part V rheometry teaching design: instrument signals, geometries, protocols, validity, structure probes and inverse analysis",1,0,0,history/README.md
+H107,H106,2026-11-15 09:56,設計・資料方針,Record Part V experimental rheology syllabus as draft and link from project governance,0,1,0,history/README.md
+H108,H107,2026-11-15 09:56,設計・資料方針,Record Part V experimental rheology syllabus as draft and link from project governance,0,1,0,history/README.md
+H109,H108,2026-11-15 09:56,設計・資料方針,Record Part V experimental rheology syllabus as draft and link from project governance,0,1,0,history/README.md
+H110,H109,2026-11-15 09:56,設計・資料方針,Record Part V experimental rheology syllabus as draft and link from project governance,0,1,0,history/README.md
+H111,H110,2026-11-15 09:57,設計・資料方針,Add official ISO 3219 series and primary microrheology/wall-slip references for Part V,0,1,0,history/README.md
+H112,H111,2026-11-15 10:25,設計・資料方針,Approve Part V measurement syllabus and advance to flexible Part VI planning,0,1,0,history/README.md
+H113,H112,2026-11-15 10:25,設計・資料方針,Approve Part V measurement syllabus and advance to flexible Part VI planning,0,1,0,history/README.md
+H114,H113,2026-11-15 10:25,設計・資料方針,Approve Part V measurement syllabus and advance to flexible Part VI planning,0,1,0,history/README.md
+H115,H114,2026-11-15 10:25,設計・資料方針,Approve Part V measurement syllabus and advance to flexible Part VI planning,0,1,0,history/README.md
+H116,H115,2026-11-15 10:25,設計・資料方針,Approve Part V measurement syllabus and advance to flexible Part VI planning,0,1,0,history/README.md
+H117,H116,2026-11-15 10:31,設計・資料方針,"Draft flexible Part VI materials, applications and modern rheology chapters with physical mechanisms, mathematical examples and primary-source plan",1,0,0,history/README.md
+H118,H117,2026-11-15 10:32,設計・資料方針,"Register flexible Part VI materials design draft, open chapter-review questions and primary references",0,1,0,history/README.md
+H119,H118,2026-11-15 10:32,設計・資料方針,"Register flexible Part VI materials design draft, open chapter-review questions and primary references",0,1,0,history/README.md
+H120,H119,2026-11-15 10:32,設計・資料方針,"Register flexible Part VI materials design draft, open chapter-review questions and primary references",0,1,0,history/README.md
+H121,H120,2026-11-15 10:32,設計・資料方針,"Register flexible Part VI materials design draft, open chapter-review questions and primary references",0,1,0,history/README.md
+H122,H121,2026-11-15 10:32,設計・資料方針,"Register flexible Part VI materials design draft, open chapter-review questions and primary references",0,1,0,history/README.md
+H123,H122,2026-11-15 15:46,設計・資料方針,Approve flexible Part VI initial chapter specification and begin Part I learning-entrance design,0,1,0,history/README.md
+H124,H123,2026-11-15 15:46,設計・資料方針,Approve flexible Part VI initial chapter specification and begin Part I learning-entrance design,0,1,0,history/README.md
+H125,H124,2026-11-15 15:46,設計・資料方針,Approve flexible Part VI initial chapter specification and begin Part I learning-entrance design,0,1,0,history/README.md
+H126,H125,2026-11-15 15:46,設計・資料方針,Approve flexible Part VI initial chapter specification and begin Part I learning-entrance design,0,1,0,history/README.md
+H127,H126,2026-11-15 15:46,設計・資料方針,Approve flexible Part VI initial chapter specification and begin Part I learning-entrance design,0,1,0,history/README.md
+H128,H127,2026-11-15 15:48,設計・資料方針,"Create Part I rheology textbook detailed teaching plan: concepts, measurements, graph literacy and tensor prerequisites",1,0,0,history/README.md
+H129,H128,2026-11-15 15:49,設計・資料方針,Register Part I detailed design draft and phase 3 cross-chapter review prerequisites,0,1,0,history/README.md
+H130,H129,2026-11-15 15:49,設計・資料方針,Register Part I detailed design draft and phase 3 cross-chapter review prerequisites,0,1,0,history/README.md
+H131,H130,2026-11-15 15:49,設計・資料方針,Register Part I detailed design draft and phase 3 cross-chapter review prerequisites,0,1,0,history/README.md
+H132,H131,2026-11-15 15:49,設計・資料方針,Register Part I detailed design draft and phase 3 cross-chapter review prerequisites,0,1,0,history/README.md
+H133,H132,2026-11-15 15:49,設計・資料方針,Register Part I detailed design draft and phase 3 cross-chapter review prerequisites,0,1,0,history/README.md
+H134,H133,2026-11-15 18:21,設計・資料方針,Approve Part I learning-entrance specification and open cross-chapter phase 3 audit,0,1,0,history/README.md
+H135,H134,2026-11-15 18:21,設計・資料方針,Approve Part I learning-entrance specification and open cross-chapter phase 3 audit,0,1,0,history/README.md
+H136,H135,2026-11-15 18:21,設計・資料方針,Approve Part I learning-entrance specification and open cross-chapter phase 3 audit,0,1,0,history/README.md
+H137,H136,2026-11-15 18:21,設計・資料方針,Approve Part I learning-entrance specification and open cross-chapter phase 3 audit,0,1,0,history/README.md
+H138,H137,2026-11-15 18:21,設計・資料方針,Approve Part I learning-entrance specification and open cross-chapter phase 3 audit,0,1,0,history/README.md
+H139,H138,2026-11-15 18:27,設計・資料方針,"Audit all 31 rheology textbook chapters across notation, mathematical dependencies, empirical methods, references and phase-3 gate criteria",1,0,0,history/README.md
+H140,H139,2026-11-15 18:29,設計・資料方針,"Propose unified rheology textbook notation for conformation, orientation, rotations, stress and measurement symbols",1,0,0,history/README.md
+H141,H140,2026-11-15 18:30,設計・資料方針,"Link 31-chapter cross audit and unapproved notation harmonization proposal, keep phase 3 gate open",0,1,0,history/README.md
+H142,H141,2026-11-15 18:30,設計・資料方針,"Link 31-chapter cross audit and unapproved notation harmonization proposal, keep phase 3 gate open",0,1,0,history/README.md
+H143,H142,2026-11-15 18:30,設計・資料方針,"Link 31-chapter cross audit and unapproved notation harmonization proposal, keep phase 3 gate open",0,1,0,history/README.md
+H144,H143,2026-11-15 18:30,設計・資料方針,"Link 31-chapter cross audit and unapproved notation harmonization proposal, keep phase 3 gate open",0,1,0,history/README.md
+H145,H144,2026-11-15 22:29,設計・資料方針,Propose successor TOC v0.3 aligning expanded tensor operations and finite-deformation/thermodynamics learning roles,1,0,0,history/README.md
+H146,H145,2026-11-15 22:30,設計・資料方針,"Propose consistent book-wide symbols distinguishing passive basis maps, observer rotations, conformation, orientation and thermodynamic units",1,0,0,history/README.md
+H147,H146,2026-11-15 22:31,設計・資料方針,"Draft Phase 3 gate resolution on finite deformation, continuum thermodynamics, section numbering and review conditions",1,0,0,history/README.md
+H148,H147,2026-11-15 22:31,設計・資料方針,Add verified continuum thermodynamics reference literature to notation and phase-3 handoff proposals,0,1,0,history/README.md
+H149,H148,2026-11-15 22:31,設計・資料方針,Add verified continuum thermodynamics reference literature to notation and phase-3 handoff proposals,0,1,0,history/README.md
+H150,H149,2026-11-15 22:33,設計・資料方針,"Link unapproved Phase-3 notation, TOC v0.3 and thermo handoff proposals without changing approved baseline",0,1,0,history/README.md
+H151,H150,2026-11-15 22:33,設計・資料方針,"Link unapproved Phase-3 notation, TOC v0.3 and thermo handoff proposals without changing approved baseline",0,1,0,history/README.md
+H152,H151,2026-11-15 22:33,設計・資料方針,"Link unapproved Phase-3 notation, TOC v0.3 and thermo handoff proposals without changing approved baseline",0,1,0,history/README.md
+H153,H152,2026-11-15 22:33,設計・資料方針,"Link unapproved Phase-3 notation, TOC v0.3 and thermo handoff proposals without changing approved baseline",0,1,0,history/README.md
+H154,H153,2026-11-15 22:33,設計・資料方針,"Link unapproved Phase-3 notation, TOC v0.3 and thermo handoff proposals without changing approved baseline",0,1,0,history/README.md
+H155,H154,2026-11-15 22:33,設計・資料方針,"Link unapproved Phase-3 notation, TOC v0.3 and thermo handoff proposals without changing approved baseline",0,1,0,history/README.md
+H156,H155,2026-11-15 22:43,設計・資料方針,Align proposed TOC v0.3 passive basis coefficient q_ij and observer rotation R(t) with notation v0.2,0,1,0,history/README.md
+H157,H156,2026-11-15 22:47,設計・資料方針,"Propose shared textbook quality criteria for tensor derivations, numerical verification, Chicago citations, figures and editable Word math",1,0,0,history/README.md
+H158,H157,2026-11-15 22:50,設計・資料方針,"Document phase 3 gate review: resolved chapter notation and TOC proposals, mathematical sanity checks, and outstanding approvals",1,0,0,history/README.md
+H159,H158,2026-11-15 22:52,設計・資料方針,Link edited equation/figure/exercise standard and gate-3 readiness report without approving proposals,0,1,0,history/README.md
+H160,H159,2026-11-15 22:52,設計・資料方針,Link edited equation/figure/exercise standard and gate-3 readiness report without approving proposals,0,1,0,history/README.md
+H161,H160,2026-11-15 22:52,設計・資料方針,Link edited equation/figure/exercise standard and gate-3 readiness report without approving proposals,0,1,0,history/README.md
+H162,H161,2026-11-15 22:52,設計・資料方針,Link edited equation/figure/exercise standard and gate-3 readiness report without approving proposals,0,1,0,history/README.md
+H163,H162,2026-11-15 22:52,設計・資料方針,Link edited equation/figure/exercise standard and gate-3 readiness report without approving proposals,0,1,0,history/README.md
+H164,H163,2026-11-16 00:03,設計・資料方針,Adopt textbook global notation v0.2,1,0,0,history/README.md
+H165,H164,2026-11-16 00:03,設計・資料方針,Adopt textbook detailed TOC v0.3 with 10 tensor operation sections,1,0,0,history/README.md
+H166,H165,2026-11-16 00:03,設計・資料方針,Adopt finite-deformation and thermodynamic chapter role allocation,1,0,0,history/README.md
+H167,H166,2026-11-16 00:03,設計・資料方針,Adopt editorial quality criteria for rheology textbook,1,0,0,history/README.md
+H168,H167,2026-11-16 00:07,設計・資料方針,Bridge 31 chapter specifications to adopted TOC v0.3 and notation v0.2 with chapter-by-chapter mapping and trial section plan,1,0,0,history/README.md
+H169,H168,2026-11-16 00:09,設計・資料方針,Normalize adopted theory/notation/quality records and mark old TOC as historical,0,1,0,history/README.md
+H170,H169,2026-11-16 00:09,設計・資料方針,Normalize adopted theory/notation/quality records and mark old TOC as historical,0,1,0,history/README.md
+H171,H170,2026-11-16 00:09,設計・資料方針,Normalize adopted theory/notation/quality records and mark old TOC as historical,0,1,0,history/README.md
+H172,H171,2026-11-16 00:09,設計・資料方針,Normalize adopted theory/notation/quality records and mark old TOC as historical,0,1,0,history/README.md
+H173,H172,2026-11-16 00:10,設計・資料方針,"Approve four editorial proposals and declare phase 3 gate passed, start phase 4 short-section trials",0,1,0,history/README.md
+H174,H173,2026-11-16 00:10,設計・資料方針,"Pass phase 3 editorial gate with adopted TOC, notation, chapter boundaries and quality criteria, hand off two short trials",1,0,0,history/README.md
+H175,H174,2026-11-16 00:11,設計・資料方針,Apply adopted v0.3 TOC and v0.2 notation priority across chapter design headers without mechanical formula substitutions,0,1,0,history/README.md
+H176,H175,2026-11-16 00:11,設計・資料方針,Apply adopted v0.3 TOC and v0.2 notation priority across chapter design headers without mechanical formula substitutions,0,1,0,history/README.md
+H177,H176,2026-11-16 00:11,設計・資料方針,Apply adopted v0.3 TOC and v0.2 notation priority across chapter design headers without mechanical formula substitutions,0,1,0,history/README.md
+H178,H177,2026-11-16 00:11,設計・資料方針,Apply adopted v0.3 TOC and v0.2 notation priority across chapter design headers without mechanical formula substitutions,0,1,0,history/README.md
+H179,H178,2026-11-16 00:11,設計・資料方針,Apply adopted v0.3 TOC and v0.2 notation priority across chapter design headers without mechanical formula substitutions,0,1,0,history/README.md
+H180,H179,2026-11-16 00:11,設計・資料方針,Apply adopted v0.3 TOC and v0.2 notation priority across chapter design headers without mechanical formula substitutions,0,1,0,history/README.md
+H181,H180,2026-11-16 00:11,設計・資料方針,Apply adopted v0.3 TOC and v0.2 notation priority across chapter design headers without mechanical formula substitutions,0,1,0,history/README.md
+H182,H181,2026-11-16 00:11,設計・資料方針,Apply adopted v0.3 TOC and v0.2 notation priority across chapter design headers without mechanical formula substitutions,0,1,0,history/README.md
+H183,H182,2026-11-16 00:11,設計・資料方針,Apply adopted v0.3 TOC and v0.2 notation priority across chapter design headers without mechanical formula substitutions,0,1,0,history/README.md
+H184,H183,2026-11-16 00:11,設計・資料方針,"Mark phase 3 complete and activate phase 4 math, DOCX and PDF prototype quality testing",0,1,0,history/README.md
+H185,H184,2026-11-16 00:12,設計・資料方針,"Record official phase 3 completion, archive proposals and activate phase 4 prototype quality checks",0,1,0,history/README.md
+H186,H185,2026-11-16 00:12,設計・資料方針,"Record official phase 3 completion, archive proposals and activate phase 4 prototype quality checks",0,1,0,history/README.md
+H187,H186,2026-11-16 00:12,設計・資料方針,"Record official phase 3 completion, archive proposals and activate phase 4 prototype quality checks",0,1,0,history/README.md
+H188,H187,2026-11-16 00:12,原稿・数式・B5試作,"Record official phase 3 completion, archive proposals and activate phase 4 prototype quality checks",0,1,0,methods/production.md
+H189,H188,2026-11-16 00:12,原稿・数式・B5試作,"Record official phase 3 completion, archive proposals and activate phase 4 prototype quality checks",0,1,0,methods/production.md
+H190,H189,2026-11-16 00:12,原稿・数式・B5試作,"Record official phase 3 completion, archive proposals and activate phase 4 prototype quality checks",0,1,0,methods/production.md
+H191,H190,2026-11-16 00:12,原稿・数式・B5試作,"Record official phase 3 completion, archive proposals and activate phase 4 prototype quality checks",0,1,0,methods/production.md
+H192,H191,2026-11-16 00:12,原稿・数式・B5試作,"Record official phase 3 completion, archive proposals and activate phase 4 prototype quality checks",0,1,0,methods/production.md
+H193,H192,2026-11-16 00:12,原稿・数式・B5試作,Fix decisions changelog placement and date after adopted editorial standards,0,1,0,methods/production.md
+H194,H193,2026-11-16 00:14,原稿・数式・B5試作,"Create phase 4 reader-facing short sample of fourth-order identity, symmetrization and deviatoric projection",1,0,0,methods/production.md
+H195,H194,2026-11-16 00:15,原稿・数式・B5試作,Record independent algebra checks and pending editable Word/PDF tests for phase 4 sample chapter 4.8,1,0,0,methods/production.md
+H196,H195,2026-11-16 00:15,原稿・数式・B5試作,Register first phase 4 tensor mathematics sample and keep Word/PDF quality tests explicitly open,0,1,0,methods/production.md
+H197,H196,2026-11-16 00:16,原稿・数式・B5試作,Register first phase 4 tensor mathematics sample and keep Word/PDF quality tests explicitly open,0,1,0,methods/production.md
+H198,H197,2026-11-16 00:16,原稿・数式・B5試作,Register first phase 4 tensor mathematics sample and keep Word/PDF quality tests explicitly open,0,1,0,methods/production.md
+H199,H198,2026-11-16 00:17,原稿・数式・B5試作,"Create second phase 4 reader-facing trial: Maxwell spring-dashpot dynamics, stress relaxation and creep",1,0,0,methods/production.md
+H200,H199,2026-11-16 00:18,原稿・数式・B5試作,"Record Maxwell trial's independently checked stress relaxation, creep exercises and pending Word/PDF rendering",1,0,0,methods/production.md
+H201,H200,2026-11-16 00:18,原稿・数式・B5試作,Register both phase 4 short samples and keep editable Word/PDF verification open,0,1,0,methods/production.md
+H202,H201,2026-11-16 00:18,原稿・数式・B5試作,Register both phase 4 short samples and keep editable Word/PDF verification open,0,1,0,methods/production.md
+H203,H202,2026-11-16 00:19,原稿・数式・B5試作,Register both phase 4 short samples and keep editable Word/PDF verification open,0,1,0,methods/production.md
+H204,H203,2026-11-16 03:47,原稿・数式・B5試作,Document DOCX OMML/SEQ/REF and PDF seven-page QA for tensor and Maxwell sample sections,1,0,0,methods/production.md
+H205,H204,2026-11-16 03:48,原稿・数式・B5試作,Record both editable-OMML DOCX/PDF trial renders and outstanding real Word field update tests,0,1,0,methods/production.md
+H206,H205,2026-11-16 03:48,原稿・数式・B5試作,Record both editable-OMML DOCX/PDF trial renders and outstanding real Word field update tests,0,1,0,methods/production.md
+H207,H206,2026-11-16 03:48,原稿・数式・B5試作,Record both editable-OMML DOCX/PDF trial renders and outstanding real Word field update tests,0,1,0,methods/production.md
+H208,H207,2026-11-16 06:17,原稿・数式・B5試作,"Draft monochrome rheology textbook visual style, equation numbering alternatives, intuitive Maxwell instruction and storage storage policy",1,0,0,methods/production.md
+H209,H208,2026-11-16 06:18,原稿・数式・B5試作,Index verified storage folder and five uploaded rheology manuscript sample artifacts,1,0,0,methods/production.md
+H210,H209,2026-11-16 06:18,原稿・数式・B5試作,Link proposed academic monochrome style and verified storage sample artifact storage,0,1,0,methods/production.md
+H211,H210,2026-11-16 06:18,原稿・数式・B5試作,Link proposed academic monochrome style and verified storage sample artifact storage,0,1,0,methods/production.md
+H212,H211,2026-11-16 06:47,原稿・数式・B5試作,"Record four monochrome book layout prototypes, editable OMML formula strategies, intuitive Maxwell rewrite and storage artifact links",1,0,0,methods/production.md
+H213,H212,2026-11-16 06:48,原稿・数式・B5試作,Store intuitive Maxwell explanation used in A4/B5 typography comparisons as canonical Markdown draft,1,0,0,methods/production.md
+H214,H213,2026-11-16 06:49,原稿・数式・B5試作,"Record B5/A4 monochrome book style experiments, storage package and remaining style approval checks",0,1,0,methods/production.md
+H215,H214,2026-11-16 06:49,原稿・数式・B5試作,"Record B5/A4 monochrome book style experiments, storage package and remaining style approval checks",0,1,0,methods/production.md
+H216,H215,2026-11-16 06:49,原稿・数式・B5試作,"Record B5/A4 monochrome book style experiments, storage package and remaining style approval checks",0,1,0,methods/production.md
+H217,H216,2026-11-16 06:49,原稿・数式・B5試作,"Record B5/A4 monochrome book style experiments, storage package and remaining style approval checks",0,1,0,methods/production.md
+H218,H217,2026-11-16 06:51,原稿・数式・B5試作,Link directly previewable storage style PDF and register remaining Word compatibility checks,0,1,0,methods/production.md
+H219,H218,2026-11-16 06:51,原稿・数式・B5試作,Link directly previewable storage style PDF and register remaining Word compatibility checks,0,1,0,methods/production.md
+H220,H219,2026-11-16 06:51,原稿・数式・B5試作,Link directly previewable storage style PDF and register remaining Word compatibility checks,0,1,0,methods/production.md
+H221,H220,2026-11-16 10:11,原稿・数式・B5試作,Revise fourth-order tensor sample with intuitive introduction for B5 academic monochrome typography,1,0,0,methods/production.md
+H222,H221,2026-11-16 10:13,原稿・数式・B5試作,Validate 24 B5 fourth-order tensor equations in hybrid OMML tab/table layout with PDF visual QA,1,0,0,methods/production.md
+H223,H222,2026-11-16 10:15,原稿・数式・B5試作,Register B5 long tensor equation typography validation and storage storage with chapter-level QA,0,1,0,methods/production.md
+H224,H223,2026-11-16 10:15,原稿・数式・B5試作,Register B5 long tensor equation typography validation and storage storage with chapter-level QA,0,1,0,methods/production.md
+H225,H224,2026-11-16 10:15,原稿・数式・B5試作,Register B5 long tensor equation typography validation and storage storage with chapter-level QA,0,1,0,methods/production.md
+H226,H225,2026-11-16 10:15,原稿・数式・B5試作,Register B5 long tensor equation typography validation and storage storage with chapter-level QA,0,1,0,methods/production.md
+H227,H226,2026-11-16 10:15,原稿・数式・B5試作,Register B5 long tensor equation typography validation and storage storage with chapter-level QA,0,1,0,methods/production.md
+H228,H227,2026-11-16 10:15,原稿・数式・B5試作,Register B5 long tensor equation typography validation and storage storage with chapter-level QA,0,1,0,methods/production.md
+H229,H228,2026-11-16 12:13,原稿・数式・B5試作,Unify every textbook equation block: reject mixed tab/table formats and validate one named borderless two-column OMML table style,1,0,0,methods/production.md
+H230,H229,2026-11-16 12:14,原稿・数式・B5試作,"Decide consistent equation block formatting for all equations, reject mixed tab/table formatting",0,1,0,methods/production.md
+H231,H230,2026-11-16 12:15,原稿・数式・B5試作,"Retire mixed equation layouts, record one uniform editable OMML equation-block style and QA",0,1,0,methods/production.md
+H232,H231,2026-11-16 12:15,原稿・数式・B5試作,"Retire mixed equation layouts, record one uniform editable OMML equation-block style and QA",0,1,0,methods/production.md
+H233,H232,2026-11-16 12:15,原稿・数式・B5試作,"Retire mixed equation layouts, record one uniform editable OMML equation-block style and QA",0,1,0,methods/production.md
+H234,H233,2026-11-16 12:15,原稿・数式・B5試作,"Retire mixed equation layouts, record one uniform editable OMML equation-block style and QA",0,1,0,methods/production.md
+H235,H234,2026-11-16 12:15,原稿・数式・B5試作,"Retire mixed equation layouts, record one uniform editable OMML equation-block style and QA",0,1,0,methods/production.md
+H236,H235,2026-11-16 12:15,原稿・数式・B5試作,"Retire mixed equation layouts, record one uniform editable OMML equation-block style and QA",0,1,0,methods/production.md
+H237,H236,2026-11-16 12:15,原稿・数式・B5試作,"Retire mixed equation layouts, record one uniform editable OMML equation-block style and QA",0,1,0,methods/production.md
+H238,H237,2026-11-16 12:16,原稿・数式・B5試作,"Update phase 4 editorial log: retire mixed equation formats after author feedback, verify uniform tables",0,1,0,methods/production.md
+H239,H238,2026-11-16 15:21,原稿・数式・B5試作,"QA regression: insert/delete identical-style OMML equation, renumber SEQ/REF, prevent LibreOffice table merge",1,0,0,methods/production.md
+H240,H239,2026-11-16 15:22,原稿・数式・B5試作,"Record phase-4 equation insert-delete roundtrip, field updates, restored page parity and table separation fix",0,1,0,methods/production.md
+H241,H240,2026-11-16 15:22,原稿・数式・B5試作,"Record phase-4 equation insert-delete roundtrip, field updates, restored page parity and table separation fix",0,1,0,methods/production.md
+H242,H241,2026-11-16 15:22,原稿・数式・B5試作,"Record phase-4 equation insert-delete roundtrip, field updates, restored page parity and table separation fix",0,1,0,methods/production.md
+H243,H242,2026-11-16 15:22,原稿・数式・B5試作,"Record phase-4 equation insert-delete roundtrip, field updates, restored page parity and table separation fix",0,1,0,methods/production.md
+H244,H243,2026-11-16 15:24,原稿・数式・B5試作,"Record phase 4 OMML equation insertion, renumbering and LibreOffice table separator regression",0,1,0,methods/production.md
+H245,H244,2026-11-16 16:20,原稿・数式・B5試作,Add comprehensive 31-chapter progress ledger and prioritized academic writing roadmap while keeping phase 4 release gate open,1,0,0,methods/production.md
+H246,H245,2026-11-16 16:22,原稿・数式・B5試作,Define one-time Microsoft Word desktop GUI acceptance test for unified equation block editing and SEQ/REF cross references,1,0,0,methods/production.md
+H247,H246,2026-11-16 16:23,原稿・数式・B5試作,"Draft phase 4 pedagogical sample for chapter 1.2: intuition-first contrast of elasticity, viscosity, viscoelastic memory and observation time",1,0,0,methods/production.md
+H248,H247,2026-11-16 16:25,原稿・数式・B5試作,"Review phase 4 intuition-first chapter 1.2 pilot and isolate citation, diagrams and rheology-model caveats",1,0,0,methods/production.md
+H249,H248,2026-11-16 16:26,原稿・数式・B5試作,"Update comprehensive project progress and phase-4 workstream priorities, add intuitive chapter-1 sample and Word desktop acceptance checklist",0,1,0,methods/production.md
+H250,H249,2026-11-16 16:26,原稿・数式・B5試作,"Update comprehensive project progress and phase-4 workstream priorities, add intuitive chapter-1 sample and Word desktop acceptance checklist",0,1,0,methods/production.md
+H251,H250,2026-11-16 16:26,原稿・数式・B5試作,"Update comprehensive project progress and phase-4 workstream priorities, add intuitive chapter-1 sample and Word desktop acceptance checklist",0,1,0,methods/production.md
+H252,H251,2026-11-16 16:26,原稿・数式・B5試作,"Update comprehensive project progress and phase-4 workstream priorities, add intuitive chapter-1 sample and Word desktop acceptance checklist",0,1,0,methods/production.md
+H253,H252,2026-11-16 18:53,原稿・数式・B5試作,Add original monochrome vector figure for rheology chapter 1.2,1,0,0,methods/production.md
+H254,H253,2026-11-16 18:53,原稿・数式・B5試作,Add original monochrome vector figure for rheology chapter 1.2,1,0,0,methods/production.md
+H255,H254,2026-11-16 18:53,原稿・数式・B5試作,Add original monochrome vector figure for rheology chapter 1.2,1,0,0,methods/production.md
+H256,H255,2026-11-16 18:55,原稿・数式・B5試作,"Revise chapter 1.2 educational pilot with three original SVG figures, caveats, and five concept-driven exercises",1,0,0,methods/production.md
+H257,H256,2026-11-16 18:57,原稿・数式・B5試作,Provide worked conceptual exercise answers for chapter 1.2 with Maxwell counterexample and optional tensor-basis derivation,1,0,0,methods/production.md
+H258,H257,2026-11-16 19:01,原稿・数式・B5試作,"Document chapter 1.2 figure and exercise QA, independent ideal-Maxwell numeric checks, B5 legibility and primary-source review gaps",1,0,0,methods/production.md
+H259,H258,2026-11-16 19:02,原稿・数式・B5試作,Register chapter 1.2 vector figures and five solved exercises while retaining phase-4 unverified conditions,0,1,0,methods/production.md
+H260,H259,2026-11-16 19:02,原稿・数式・B5試作,Register chapter 1.2 vector figures and five solved exercises while retaining phase-4 unverified conditions,0,1,0,methods/production.md
+H261,H260,2026-11-16 19:02,原稿・数式・B5試作,Register chapter 1.2 vector figures and five solved exercises while retaining phase-4 unverified conditions,0,1,0,methods/production.md
+H262,H261,2026-11-16 19:02,原稿・数式・B5試作,Register chapter 1.2 vector figures and five solved exercises while retaining phase-4 unverified conditions,0,1,0,methods/production.md
+H263,H262,2026-11-16 19:02,原稿・数式・B5試作,Register chapter 1.2 vector figures and five solved exercises while retaining phase-4 unverified conditions,0,1,0,methods/production.md
+H264,H263,2026-11-16 19:02,原稿・数式・B5試作,Register chapter 1.2 vector figures and five solved exercises while retaining phase-4 unverified conditions,0,1,0,methods/production.md
+H265,H264,2026-11-16 19:18,原稿・数式・B5試作,"Correct Newtonian stopping-flow oversimplification: zero shear requires vanishing interior velocity gradient, not merely stopped plate",0,1,0,methods/production.md
+H266,H265,2026-11-16 19:18,原稿・数式・B5試作,"Correct Newtonian stopping-flow oversimplification: zero shear requires vanishing interior velocity gradient, not merely stopped plate",0,1,0,methods/production.md
+H267,H266,2026-11-16 19:18,原稿・数式・B5試作,"Correct Newtonian stopping-flow oversimplification: zero shear requires vanishing interior velocity gradient, not merely stopped plate",0,1,0,methods/production.md
+H268,H267,2026-11-16 19:18,原稿・数式・B5試作,"Correct Newtonian stopping-flow oversimplification: zero shear requires vanishing interior velocity gradient, not merely stopped plate",0,1,0,methods/production.md
+H269,H268,2026-11-16 19:20,原稿・数式・B5試作,Add repeatable component-level mathematics tests and Newtonian stop-flow counterexample to phase 4 verification,1,0,0,methods/production.md
+H270,H269,2026-11-16 19:22,原稿・数式・B5試作,"Audit phase 4 science first: independently test tensors, objective derivative, UCM, Maxwell and stopped-plate flow, classify scholarly source and Word verification gaps",1,0,0,methods/production.md
+H271,H270,2026-11-16 19:26,原稿・数式・B5試作,"Record directly inspected Larson 1999 printed pages 12–13 for steady and transient shear and creep, retaining model-level verification limits",0,1,0,methods/production.md
+H272,H271,2026-11-16 19:27,原稿・数式・B5試作,Fix literal lambda markup and narrow Larson citation to verified pp. 12–13 of rheology textbook,0,1,0,methods/production.md
+H273,H272,2026-11-16 19:27,原稿・数式・B5試作,Fix literal lambda markup and narrow Larson citation to verified pp. 12–13 of rheology textbook,0,1,0,methods/production.md
+H274,H273,2026-11-16 19:27,原稿・数式・B5試作,D-025: prioritize scientific validation and correct stopping-flow physics before phase-5 chapter writing,0,1,0,methods/production.md
+H275,H274,2026-11-16 19:28,原稿・数式・B5試作,"Switch project priorities to science-first verification, retain phase-4 hold, record source-page and physics corrections",0,1,0,methods/production.md
+H276,H275,2026-11-16 19:28,原稿・数式・B5試作,"Switch project priorities to science-first verification, retain phase-4 hold, record source-page and physics corrections",0,1,0,methods/production.md
+H277,H276,2026-11-16 19:28,原稿・数式・B5試作,"Switch project priorities to science-first verification, retain phase-4 hold, record source-page and physics corrections",0,1,0,methods/production.md
+H278,H277,2026-11-16 19:28,原稿・数式・B5試作,"Switch project priorities to science-first verification, retain phase-4 hold, record source-page and physics corrections",0,1,0,methods/production.md
+H279,H278,2026-11-20 17:40,原稿・数式・B5試作,Reduce chapter 1.2 explanatory clutter: state stationary-flow assumption and reserve transients for advanced treatment,1,0,0,methods/production.md
+H280,H279,2026-11-20 17:41,原稿・数式・B5試作,Prioritize necessary and sufficient assumptions over verbose caveats in the rheology textbook,0,1,0,methods/production.md
+H281,H280,2026-11-20 17:41,原稿・数式・B5試作,D-026: maintain mathematical rigor with explicit assumptions and appropriately concise pedagogy,0,1,0,methods/production.md
+H282,H281,2026-11-20 17:41,原稿・数式・B5試作,"Align chapter 1.2 solutions with minimal necessary assumptions, move transient stopping detail to advanced note",1,0,0,methods/production.md
+H283,H282,2026-11-20 17:42,原稿・数式・B5試作,Apply decision D-026 across textbook workflow and reader-facing chapter 1 pilot,0,1,0,methods/production.md
+H284,H283,2026-11-20 17:42,原稿・数式・B5試作,Apply decision D-026 across textbook workflow and reader-facing chapter 1 pilot,0,1,0,methods/production.md
+H285,H284,2026-11-20 17:42,原稿・数式・B5試作,Apply decision D-026 across textbook workflow and reader-facing chapter 1 pilot,0,1,0,methods/production.md
+H286,H285,2026-11-20 17:56,原稿・数式・B5試作,Correct Japanese SVG readability: replace unsupported subscript glyphs with intuitive B5-friendly axis labels,0,1,0,methods/production.md
+H287,H286,2026-11-20 17:56,原稿・数式・B5試作,Correct Japanese SVG readability: replace unsupported subscript glyphs with intuitive B5-friendly axis labels,0,1,0,methods/production.md
+H288,H287,2026-11-20 17:59,原稿・数式・B5試作,"Verify Larson 1988 printed pp.65–67: observer rotation, upper-convected derivative and UCM with full component-basis crosswalk",1,0,0,methods/production.md
+H289,H288,2026-11-20 18:00,原稿・数式・B5試作,"B5 140mm legibility QA for chapter 1 figures: detect 4-5 pt captions, redraw 3 originals as readable proof variants",1,0,0,methods/production.md
+H290,H289,2026-11-20 18:01,原稿・数式・B5試作,Advance phase 4 validation: verify Larson 1988 constitutive/objectivity pages and B5 print-size figures,0,1,0,methods/production.md
+H291,H290,2026-11-20 18:01,原稿・数式・B5試作,Advance phase 4 validation: verify Larson 1988 constitutive/objectivity pages and B5 print-size figures,0,1,0,methods/production.md
+H292,H291,2026-11-20 18:01,原稿・数式・B5試作,Advance phase 4 validation: verify Larson 1988 constitutive/objectivity pages and B5 print-size figures,0,1,0,methods/production.md
+H293,H292,2026-11-20 18:02,原稿・数式・B5試作,Advance phase 4 validation: verify Larson 1988 constitutive/objectivity pages and B5 print-size figures,0,1,0,methods/production.md
+H294,H293,2026-11-20 18:02,原稿・数式・B5試作,Advance phase 4 validation: verify Larson 1988 constitutive/objectivity pages and B5 print-size figures,0,1,0,methods/production.md
+H295,H294,2026-11-20 18:04,原稿・数式・B5試作,Record verified storage B5 rheology figure proof without changing source artwork or permissions,0,1,0,methods/production.md
+H296,H295,2026-11-20 18:04,原稿・数式・B5試作,Record verified storage B5 rheology figure proof without changing source artwork or permissions,0,1,0,methods/production.md
+H297,H296,2026-11-21 00:26,原稿・数式・B5試作,第1章1.2の本文・図・演習をB5判5ページに統合して校正,8,4,0,methods/production.md
+H298,H297,2026-11-21 05:01,原稿・数式・B5試作,第4章のWord実機校正用原本とOldroyd-Bの照合結果を記録,0,4,0,methods/production.md
+H299,H298,2026-11-21 11:00,原稿・数式・B5試作,第4章の右クリック更新を記録し，第11章MaxwellモデルのB5校を追加,6,8,0,methods/production.md
+H300,H299,2026-11-24 10:03,原稿・数式・B5試作,Phase 4: add complete tensor projector exercise solutions and general proof,1,0,0,methods/production.md
+H301,H300,2026-11-24 10:03,原稿・数式・B5試作,Phase 4: add deterministic component regression checks for projector,1,0,0,methods/production.md
+H302,H301,2026-11-24 10:03,原稿・数式・B5試作,Keep textbook scope and resume Phase 4 verification (D-027),0,1,0,methods/production.md
+H303,H302,2026-11-24 10:04,原稿・数式・B5試作,Phase 4 audit: add analytic projector proof and 9-basis verification,0,1,0,methods/production.md
+H304,H303,2026-11-24 10:04,原稿・数式・B5試作,Document Phase 4 advancement and retain textbook naming in README,0,1,0,methods/production.md
+H305,H304,2026-11-24 10:04,原稿・数式・B5試作,Fix links in Phase 4 tensor exercise solutions,0,1,0,methods/production.md
+H306,H305,2026-11-24 10:04,原稿・数式・B5試作,Update project progress for Phase 4 tensor exercise proof,0,1,0,methods/production.md
+H307,H306,2026-11-24 11:28,原稿・数式・B5試作,Phase 4: register B5 exercise solutions Word/PDF QA and storage artifacts,1,0,0,methods/production.md
+H308,H307,2026-11-24 11:28,原稿・数式・B5試作,Phase 4: document Oldroyd original access boundary and verify 2021 review equations,0,1,0,methods/production.md
+H309,H308,2026-11-24 11:28,原稿・数式・B5試作,Phase 4: record exercise solutions B5 Word/PDF and source-check status,0,1,0,methods/production.md
+H310,H309,2026-11-24 11:28,原稿・数式・B5試作,Phase 4: record exercise solutions B5 Word/PDF and source-check status,0,1,0,methods/production.md
+H311,H310,2026-11-24 11:28,原稿・数式・B5試作,Phase 4: record exercise solutions B5 Word/PDF and source-check status,0,1,0,methods/production.md
+H312,H311,2026-11-24 11:28,原稿・数式・B5試作,Phase 4: record exercise solutions B5 Word/PDF and source-check status,0,1,0,methods/production.md
+H313,H312,2026-11-24 12:25,原稿・数式・B5試作,Phase 4: register current three sample and solution pairs,1,0,0,methods/production.md
+H314,H313,2026-11-24 12:26,原稿・数式・B5試作,Phase 4: preflight equations figures exercises and references,1,0,0,methods/production.md
+H315,H314,2026-11-24 12:26,原稿・数式・B5試作,"Phase 4: add reusable chapter, exercise and quality-check templates",1,0,0,methods/production.md
+H316,H315,2026-11-24 12:26,原稿・数式・B5試作,"Phase 4: add reusable chapter, exercise and quality-check templates",1,0,0,methods/production.md
+H317,H316,2026-11-24 12:26,原稿・数式・B5試作,"Phase 4: add reusable chapter, exercise and quality-check templates",1,0,0,methods/production.md
+H318,H317,2026-11-24 12:27,原稿・数式・B5試作,Phase 4: add section-source template compatible with preflight,1,0,0,methods/production.md
+H319,H318,2026-11-24 12:27,原稿・数式・B5試作,Phase 4: consolidate cross-section checks and remaining gate 4 acceptance work,1,0,0,methods/production.md
+H320,H319,2026-11-24 12:27,原稿・数式・B5試作,Phase 4: link source preflight templates and gate readiness record,0,1,0,methods/production.md
+H321,H320,2026-11-24 12:27,原稿・数式・B5試作,Phase 4: link source preflight templates and gate readiness record,0,1,0,methods/production.md
+H322,H321,2026-11-24 12:27,原稿・数式・B5試作,Phase 4: link source preflight templates and gate readiness record,0,1,0,methods/production.md
+H323,H322,2026-11-24 12:35,原稿・数式・B5試作,"D-028: reuse style, write new chapter content in logical order",0,1,0,methods/production.md
+H324,H323,2026-11-24 12:36,章別執筆,Start new sequential Chapter 1 manuscript: sections 1.1–1.2 and solutions (D-028),1,0,0,methods/production.md
+H325,H324,2026-11-24 12:36,章別執筆,Start new sequential Chapter 1 manuscript: sections 1.1–1.2 and solutions (D-028),1,0,0,methods/production.md
+H326,H325,2026-11-24 12:36,章別執筆,Start new sequential Chapter 1 manuscript: sections 1.1–1.2 and solutions (D-028),1,0,0,methods/production.md
+H327,H326,2026-11-24 12:36,章別執筆,Register new Chapter 1 figure and reproducible B5 assembly scripts,1,0,0,methods/production.md
+H328,H327,2026-11-24 12:36,章別執筆,Register new Chapter 1 figure and reproducible B5 assembly scripts,1,0,0,methods/production.md
+H329,H328,2026-11-24 12:36,章別執筆,Register new Chapter 1 figure and reproducible B5 assembly scripts,1,0,0,methods/production.md
+H330,H329,2026-11-24 12:37,章別執筆,Document new sequential Chapter 1 manuscript and multi-section B5 QA,1,0,0,methods/production.md
+H331,H330,2026-11-24 12:37,章別執筆,Record D-028 sequential Chapter 1 draft and multi-section proof,0,1,0,methods/production.md
+H332,H331,2026-11-24 12:38,章別執筆,Record D-028 sequential Chapter 1 draft and multi-section proof,0,1,0,methods/production.md
+H333,H332,2026-11-24 12:38,章別執筆,Record D-028 sequential Chapter 1 draft and multi-section proof,0,1,0,methods/production.md
+H334,H333,2026-11-24 12:38,章別執筆,Record D-028 sequential Chapter 1 draft and multi-section proof,0,1,0,methods/production.md
+H335,H334,2026-11-24 12:38,章別執筆,Record D-028 sequential Chapter 1 draft and multi-section proof,0,1,0,methods/production.md
+H336,H335,2026-11-24 13:30,章別執筆,Write original chapter 1.3 in formal learning order: non-Newtonian responses,1,0,0,methods/production.md
+H337,H336,2026-11-24 13:30,章別執筆,Write original chapter 1.4: material classes and engineering applications,1,0,0,methods/production.md
+H338,H337,2026-11-24 13:31,章別執筆,Write original chapter 1.5 reading guide and manuscript conventions,1,0,0,methods/production.md
+H339,H338,2026-11-24 13:32,章別執筆,Add complete exercise solutions to new chapter sections 1.3–1.5,1,0,0,methods/production.md
+H340,H339,2026-11-24 13:32,章別執筆,Add original monochrome schematic for Newtonian and rate-dependent viscosity,1,0,0,methods/production.md
+H341,H340,2026-11-24 13:32,章別執筆,Connect new non-Newtonian viscosity schematic with section 1.3 text,0,1,0,methods/production.md
+H342,H341,2026-11-24 13:32,章別執筆,Add sectional exercise solutions with stable section 1.1 ID,1,0,0,methods/production.md
+H343,H342,2026-11-24 13:32,章別執筆,Add sectional exercise solutions with stable section 1.2 ID,1,0,0,methods/production.md
+H344,H343,2026-11-24 13:33,章別執筆,Add sectional exercise solutions with stable section 1.3 ID,1,0,0,methods/production.md
+H345,H344,2026-11-24 13:33,章別執筆,Add sectional exercise solutions with stable section 1.4 ID,1,0,0,methods/production.md
+H346,H345,2026-11-24 13:33,章別執筆,Add sectional exercise solutions with stable section 1.5 ID,1,0,0,methods/production.md
+H347,H346,2026-11-24 13:33,章別執筆,Remove concatenation artifact from section 1.2 solutions,0,1,0,methods/production.md
+H348,H347,2026-11-24 13:33,章別執筆,Chapter 1: register new sequential 1.1–1.5 manuscripts and solutions,1,0,0,methods/production.md
+H349,H348,2026-11-24 13:34,章別執筆,"Chapter 1: audit five new section drafts, references and 15 exercise answers",1,0,0,methods/production.md
+H350,H349,2026-11-24 13:34,章別執筆,Automate full sequential Chapter 1 B5 Word/PDF build with source preflight,1,0,0,methods/production.md
+H351,H350,2026-11-24 13:34,章別執筆,Make chapter CI reproducible with managed Python 3.11,0,1,0,methods/production.md
+H352,H351,2026-11-24 13:35,章別執筆,Record full Chapter 1 first drafts and automated B5 build checks,0,1,0,methods/production.md
+H353,H352,2026-11-24 13:35,章別執筆,Record full Chapter 1 first drafts and automated B5 build checks,0,1,0,methods/production.md
+H354,H353,2026-11-24 13:35,章別執筆,Record full Chapter 1 first drafts and automated B5 build checks,0,1,0,methods/production.md
+H355,H354,2026-11-24 13:35,章別執筆,Diagnose full chapter equation and figure field count failure,0,1,0,methods/production.md
+H356,H355,2026-11-24 13:36,章別執筆,Fix standalone equation tag removal during five-section B5 build,0,1,0,methods/production.md
+H357,H356,2026-11-24 13:39,章別執筆,Move viscosity schematic legend away from thickening curve (PDF visual QA),0,1,0,methods/production.md
+H358,H357,2026-11-24 13:41,章別執筆,Record verified 15-page Chapter 1 Word/PDF B5 proof and resolved layout defects,1,0,0,methods/production.md
+H359,H358,2026-11-24 13:41,章別執筆,Record Chapter 1 15-page B5 proof artifacts and remaining acceptance gates,0,1,0,methods/production.md
+H360,H359,2026-11-24 13:41,章別執筆,Record Chapter 1 15-page B5 proof artifacts and remaining acceptance gates,0,1,0,methods/production.md
+H361,H360,2026-11-24 13:41,章別執筆,Record Chapter 1 15-page B5 proof artifacts and remaining acceptance gates,0,1,0,methods/production.md
+H362,H361,2026-11-24 13:41,章別執筆,Record Chapter 1 15-page B5 proof artifacts and remaining acceptance gates,0,1,0,methods/production.md
+H363,H362,2026-11-24 13:41,章別執筆,Record Chapter 1 15-page B5 proof artifacts and remaining acceptance gates,0,1,0,methods/production.md
+H364,H363,2026-11-24 15:17,章別執筆,Record author's preliminary read-through of Chapter 1 with no major concerns,0,1,0,methods/production.md
+H365,H364,2026-11-24 15:17,章別執筆,Record author's preliminary read-through of Chapter 1 with no major concerns,0,1,0,methods/production.md
+H366,H365,2026-11-24 15:55,章別執筆,Phase 4: academically verify Chapter 1 and make two precise citation/reference edits,2,8,0,methods/production.md
+H367,H366,2026-11-24 15:56,章別執筆,Chicago style: separate IUPAC Gold Book entries in academic audit,0,1,0,methods/production.md
+H368,H367,2026-11-24 15:59,章別執筆,Phase 4: register academically proofread Chapter 1 v0.2 Word and PDF,0,1,0,methods/production.md
+H369,H368,2026-11-24 15:59,章別執筆,Phase 4: register academically proofread Chapter 1 v0.2 Word and PDF,0,1,0,methods/production.md
+H370,H369,2026-11-24 15:59,章別執筆,Phase 4: register academically proofread Chapter 1 v0.2 Word and PDF,0,1,0,methods/production.md
+H371,H370,2026-11-24 15:59,章別執筆,Phase 4: register academically proofread Chapter 1 v0.2 Word and PDF,0,1,0,methods/production.md
+H372,H371,2026-11-24 15:59,章別執筆,Phase 4: register academically proofread Chapter 1 v0.2 Word and PDF,0,1,0,methods/production.md
+H373,H372,2026-11-24 15:59,章別執筆,Phase 4: register academically proofread Chapter 1 v0.2 Word and PDF,0,1,0,methods/production.md
+H374,H373,2026-11-24 17:40,章別執筆,D-029: accept Phase 4 gate and start chapter-based Phase 5 production,2,10,0,methods/production.md
+H375,H374,2026-11-24 17:59,章別執筆,"Phase 5: produce original Chapter 2 manuscript, figures, solutions, checks and B5 build",25,0,0,methods/production.md
+H376,H375,2026-11-24 17:59,章別執筆,"Record Chapter 2 draft and verified chapter artifacts, set Chapter 3 as next",0,3,0,methods/production.md
+H377,H376,2026-11-24 19:49,章別執筆,"Phase 5: write full Chapter 3 on vectors, orthonormal bases and index notation",17,0,0,methods/production.md
+H378,H377,2026-11-24 19:50,章別執筆,Improve angle separation in passive basis rotation diagram,0,1,0,methods/production.md
+H379,H378,2026-11-24 19:54,章別執筆,Publish Chapter 3 B5 proof and fix multi-digit equation label wrapping in shared builder,2,5,0,methods/production.md
+H380,H379,2026-11-24 20:21,章別執筆,Phase 5: Chapter 4 sections 4.1–4.5 original tensor algebra and exercises,10,0,0,methods/production.md
+H381,H380,2026-11-24 20:23,章別執筆,"Phase 5: complete Chapter 4 sections 4.6–4.10, solutions and original diagrams",15,0,0,methods/production.md
+H382,H381,2026-11-24 20:24,章別執筆,Add exact rational algebra regression checks and Chapter 4 B5 CI,2,0,0,methods/production.md
+H383,H382,2026-11-24 20:29,章別執筆,Chapter 4: clarify internal equation references and avoid absolute-value rendering ambiguity,0,7,0,methods/production.md
+H384,H383,2026-11-24 20:32,章別執筆,Publish reviewed Chapter 4 B5 proof and update chapter progress,1,3,0,methods/production.md
+H385,H384,2026-11-25 10:53,章別執筆,"Phase 5: original Chapter 5 basis transformations, eigenvalues, invariants and isotropy",14,0,0,methods/production.md
+H386,H385,2026-11-25 10:54,章別執筆,"Verify Chapter 5 transformations and invariants, add B5 proof workflow",2,3,0,methods/production.md
+H387,H386,2026-11-25 10:58,章別執筆,Chapter 5: preserve explicit matrix transpose delimiters in OMML/PDF,0,2,0,methods/production.md
+H388,H387,2026-11-25 11:00,章別執筆,Publish Chapter 5 B5 manuscript and record verification and chapter progress,1,3,0,methods/production.md
+H389,H388,2026-11-25 11:40,章別執筆,Chapter 6: field concepts and fixed/moving basis differential operators,6,0,0,methods/production.md
+H390,H389,2026-11-25 11:42,章別執筆,"Chapter 6: cylindrical basis derivatives, worked examples, and original figures",10,0,0,methods/production.md
+H391,H390,2026-11-25 11:43,章別執筆,"Chapter 6: independent symbolic checks, cylindrical curl and unified multiline equations",2,2,0,methods/production.md
+H392,H391,2026-11-25 11:44,章別執筆,Chapter 6: use verified gathered math for complete multiline rendering,0,2,0,methods/production.md
+H393,H392,2026-11-25 11:47,章別執筆,Chapter 6: preserve divergence operator and complete superscript units in Word/PDF,0,5,0,methods/production.md
+H394,H393,2026-11-25 11:50,章別執筆,"Publish Chapter 6 B5 manuscript, verification, and math rendering conventions",1,4,0,methods/production.md
+H395,H394,2026-11-25 12:37,章別執筆,"Chapter 7: motion maps, deformation gradients, spatial velocity gradients and line kinematics",6,0,0,methods/production.md
+H396,H395,2026-11-25 12:39,章別執筆,"Chapter 7: representative flows, incompressibility and finite-deformation examples",11,0,0,methods/production.md
+H397,H396,2026-11-25 12:40,章別執筆,"Chapter 7: verify kinematics, correct flow illustration and build B5 manuscript",2,7,0,methods/production.md
+H398,H397,2026-11-25 12:47,章別執筆,"Chapter 7: correct final typesetting delimiters, principal direction labels and figure arrows",0,12,0,methods/production.md
+H399,H398,2026-11-25 12:49,章別執筆,Publish Chapter 7 B5 manuscript and record verification and chapter progress,1,3,0,methods/production.md
+H400,H399,2026-11-25 12:56,章別執筆,"Chapter 8: traction, Cauchy stress, angular momentum and local balance laws",6,0,0,methods/production.md
+H401,H400,2026-11-25 12:57,章別執筆,"Chapter 8: stress power, energy balance, worked flows and original diagrams",11,2,0,methods/production.md
+H402,H401,2026-11-25 12:59,章別執筆,Chapter 8: independent balance-law tests and B5 production workflow,2,11,0,methods/production.md
+H403,H402,2026-11-25 13:00,章別執筆,Fix Chapter 8 wall traction test evaluation at z=0,0,1,0,methods/production.md
+H404,H403,2026-11-25 13:05,章別執筆,Chapter 8: render continuation equality signs reliably in editable math,0,3,0,methods/production.md
+H405,H404,2026-11-25 13:06,章別執筆,Publish Chapter 8 B5 manuscript and verification records,1,4,0,methods/production.md
+H406,H405,2026-11-25 13:20,章別執筆,"Chapter 9: material transport, moving bases and observer transformations",6,0,0,methods/production.md
+H407,H406,2026-11-25 13:22,章別執筆,"Chapter 9: convected bases, complete objective-rate proofs, worked examples and original diagrams",10,0,0,methods/production.md
+H408,H407,2026-11-25 13:23,章別執筆,Chapter 9: add independent objective-rate verification and B5 workflow,2,1,0,methods/production.md
+H409,H408,2026-11-25 13:25,章別執筆,Chapter 9: preserve observer superscript star in Word and PDF equations,0,5,0,methods/production.md
+H410,H409,2026-11-25 13:25,章別執筆,Correct Chapter 9 manifest to match existing two-digit section filenames,0,1,0,methods/production.md
+H411,H410,2026-11-25 13:32,章別執筆,Chapter 9: finalize formula rendering and adaptive long chapter title,1,3,0,methods/production.md
+H412,H411,2026-11-25 13:34,章別執筆,"Record Chapter 9 manuscript, QA and pending storage delivery",1,4,0,methods/production.md
+H413,H412,2026-11-25 15:35,章別執筆,"Record Chapter 10 manuscript, verified storage artifacts and outstanding source sync",1,3,0,methods/production.md
+H414,H413,2026-11-25 15:44,章別執筆,"Phase 5: original Chapter 11 linear viscoelasticity, exercises, diagrams and symbolic checks",19,0,0,methods/production.md
+H415,H414,2026-11-25 15:50,章別執筆,"Chapter 11: correct math-limit and relaxation-mode labels, improve diagrams and pagination",0,6,0,methods/production.md
+H416,H415,2026-11-25 15:51,章別執筆,"Publish Chapter 11 B5 manuscript and QA, advance production to Chapter 12",1,3,0,methods/production.md
+H417,H416,2026-11-25 16:33,章別執筆,Publish Chapter 12 B5 draft and restore Chapter 9/10 artifact consistency,41,6,0,methods/production.md
+H418,H417,2026-11-25 16:35,章別執筆,Record verified source recovery and successful Chapter 12 build,0,3,0,methods/production.md
+H419,H418,2026-11-25 18:27,章別執筆,Publish Chapter 13 nonlinear shear and LAOS draft,24,3,0,methods/production.md
+H420,H419,2026-11-26 11:40,章別執筆,Publish Chapter 14 extensional rheology and flow instability draft,26,3,0,methods/production.md
+H421,H420,2026-11-26 14:50,章別執筆,Publish Chapter 15 draft and conclude Part III initial drafting,26,3,0,methods/production.md
+H422,H421,2026-11-27 01:07,章別執筆,Publish Chapter 16 foundations of constitutive equations,25,3,0,methods/production.md
+H423,H422,2026-11-27 11:26,章別執筆,Publish Chapter 17 differential and integral constitutive equations,29,3,0,methods/production.md
+H424,H423,2026-11-27 13:11,章別執筆,"Publish Chapter 18 draft on molecular models, internal state, and anisotropy",29,3,0,methods/production.md
+H425,H424,2026-11-27 13:24,章別執筆,Publish Chapter 19 draft and close Part IV initial drafting,25,3,0,methods/production.md
+H426,H425,2026-11-27 14:37,章別執筆,Publish Chapter 20 draft on rheometers and measurement geometries,29,3,0,methods/production.md
+H427,H426,2026-11-27 21:47,章別執筆,Publish Chapter 21 draft on rheological measurement protocols,31,3,0,methods/production.md
+H428,H427,2026-11-27 22:14,章別執筆,Publish Chapter 22 draft on measurement errors and uncertainty,31,3,0,methods/production.md
+H429,H428,2026-11-27 22:48,章別執筆,Publish Chapter 23 draft on structural observations and new rheometry methods,35,3,0,methods/production.md
+H430,H429,2026-11-27 23:23,章別執筆,Publish Chapter 24 draft and complete Part V initial drafting,41,3,0,methods/production.md
+H431,H430,2026-11-27 23:50,章別執筆,Publish Chapter 25 draft on polymer solutions and melts,31,3,0,methods/production.md
+H432,H431,2026-11-28 05:44,章別執筆,"Draft Chapter 26 on colloids, suspensions, and granular rheology, add B5 build and checks",30,0,0,methods/production.md
+H433,H432,2026-11-28 05:44,章別執筆,Correct Chapter 26 equation-number assertion in B5 CI,0,1,0,methods/production.md
+H434,H433,2026-11-28 05:45,章別執筆,Record Chapter 26 source completion and verification checkpoint,1,2,0,methods/production.md
+H435,H434,2026-11-28 05:46,章別執筆,Avoid Markdown link false positive in intrinsic-viscosity expansion,0,2,0,methods/production.md
+H436,H435,2026-11-28 05:46,章別執筆,Point Chapter 26 handoff to corrected build run,0,2,0,methods/production.md
+H437,H436,2026-11-28 16:35,章別執筆,Record successful Chapter 26 storage upload and B5 proof completion,0,4,0,methods/production.md
+H438,H437,2026-11-28 16:41,章別執筆,"Draft Chapter 27 on gels, soft glasses and soft solids",30,0,0,methods/production.md
+H439,H438,2026-11-28 16:44,章別執筆,Record Chapter 27 B5 proof and verified storage delivery,1,3,0,methods/production.md
+H440,H439,2026-11-28 18:46,章別執筆,"Draft Chapter 28 on interfacial rheology, emulsions and foams",30,0,0,methods/production.md
+H441,H440,2026-11-28 18:49,章別執筆,Record Chapter 28 B5 proof and verified storage delivery,1,3,0,methods/production.md
+H442,H441,2026-11-28 18:58,章別執筆,"Draft Chapter 29 on biological, food, active and field-responsive materials",30,0,0,methods/production.md
+H443,H442,2026-11-28 18:59,章別執筆,Refine Chapter 29 table and dimensionally consistent chart axes,0,5,0,methods/production.md
+H444,H443,2026-11-28 19:00,章別執筆,Make lubrication schematic coordinates deterministic and correct Hass page range,0,4,0,methods/production.md
+H445,H444,2026-11-28 19:03,章別執筆,Record Chapter 29 B5 proof and verified storage delivery,1,3,0,methods/production.md
+H446,H445,2026-11-28 20:55,章別執筆,Draft Chapter 30 on computational rheology and engineering processes,31,0,0,methods/production.md
+H447,H446,2026-11-28 20:58,章別執筆,Record Chapter 30 B5 proof and verified storage delivery,1,3,0,methods/production.md
+H448,H447,2026-11-29 03:52,章別執筆,"Draft final chapter on research frontiers, constitutive discovery and reproducibility",31,0,0,methods/production.md
+H449,H448,2026-11-29 03:55,章別執筆,Record Chapter 31 delivery and completion of all chapter first drafts,2,3,0,methods/production.md
+H450,H449,2026-11-29 04:15,校正① 機械検査,Adopt proofreading plan and prepare Work mechanical audit handoff (D-030),3,3,0,history/proofreading-01.csv
+H451,H450,2026-11-29 09:30,校正① 機械検査,校正① 全31章の機械検査と不具合台帳を記録,28,1,0,history/proofreading-01.csv
+H452,H451,2026-11-29 11:07,校正① 機械検査,Correct ten proofreading findings in versioned chapter sources and add release regression checks,14,2,0,history/proofreading-01.csv
+H453,H452,2026-11-29 11:08,校正① 機械検査,Publish four revised chapter packages and verified results for all 31 chapters,20,0,0,history/proofreading-01.csv
+H454,H453,2026-11-29 11:13,校正① 機械検査,"Record the ten verified fixes, version map, storage checksums and proofreading restart point",4,7,0,history/proofreading-01.csv
+H455,H454,2026-11-29 11:20,校正① 機械検査,Record proofreading round 1 completion and prepare structural audit handoff,1,2,0,history/proofreading-01.csv
+H456,H455,2026-11-29 11:58,校正② 構成,校正②　全31章160節の構成監査と著者判断用の改訂案を記録,5,0,0,history/structure-decisions.csv
+H457,H456,2026-11-29 14:05,校正② 構成,Record accepted chapter structure and defer appendix decisions pending samples (D-031),3,3,0,history/structure-decisions.csv
+H458,H457,2026-11-29 15:24,校正② 構成,校正② 本編12章の構成改訂と版別制作・回帰検査を追加,36,2,0,history/structure-decisions.csv
+H459,H458,2026-11-29 15:35,校正② 構成,付録候補A～Eを採否検討用の独立したB5見本として保存,13,0,0,history/structure-decisions.csv
+H460,H459,2026-11-29 15:39,校正② 構成,校正② 本編再検証・全31章の現行版・S02対応と校正③引継ぎを記録,11,3,0,history/structure-decisions.csv
+H461,H460,2026-11-29 17:25,校正③ 学術,"Prepare academic review handoff after structural revisions, retain appendix decision pending",1,2,0,methods/academic.md
+H462,H461,2026-11-29 19:35,校正③ 学術,校正③ Q03-01～03の原著照合，導出，独立検算と学術台帳を記録,14,0,0,methods/academic.md
+H463,H462,2026-11-29 20:43,校正③ 学術,Record academic review first-unit findings and prepare next-stage handoff,1,2,0,methods/academic.md
+H464,H463,2026-11-29 21:00,校正③ 学術,校正③　FENE-P・投影配向・界面面積変化の承認済み追記を7章10節へ反映,19,0,0,methods/academic.md
+H465,H464,2026-11-29 21:15,校正③ 学術,校正③　配布21件の再検証と第3章全52式・演習15対の監査を記録,14,4,0,methods/academic.md
+H466,H465,2026-11-29 21:21,校正③ 学術,Adopt tiered academic verification and part-level reporting (D-033),1,4,0,methods/academic.md
+H467,H466,2026-11-29 21:48,校正③ 学術,校正③ 第4章の式・演習・図表の検証記録を保存,1,0,0,methods/academic.md
+H468,H467,2026-11-29 21:48,校正③ 学術,校正③ 第5章の式・演習・図表の検証記録を保存,1,0,0,methods/academic.md
+H469,H468,2026-11-29 21:48,校正③ 学術,校正③ 第6章の式・演習・図表の検証記録を保存,2,0,0,methods/academic.md
+H470,H469,2026-11-29 21:48,校正③ 学術,校正③ 第7章の式・演習・図表の検証記録を保存,1,0,0,methods/academic.md
+H471,H470,2026-11-29 21:48,校正③ 学術,校正③ 第8章の式・演習・図表の検証記録を保存,1,0,0,methods/academic.md
+H472,H471,2026-11-29 21:48,校正③ 学術,校正③ 第9章の式・演習・図表の検証記録を保存,1,0,0,methods/academic.md
+H473,H472,2026-11-29 21:52,校正③ 学術,校正③ 第II部の学術校正を完了し，5台帳と16.1の再開位置を記録,6,2,0,methods/academic.md
+H474,H473,2026-11-29 23:53,校正③ 学術,校正③ 第16章の学術校正記録,3,0,0,methods/academic.md
+H475,H474,2026-11-29 23:53,校正③ 学術,校正③ 第17章の学術校正記録,1,0,0,methods/academic.md
+H476,H475,2026-11-29 23:53,校正③ 学術,校正③ 第18章の学術校正記録,1,0,0,methods/academic.md
+H477,H476,2026-11-29 23:53,校正③ 学術,校正③ 第19章の学術校正記録,1,0,0,methods/academic.md
+H478,H477,2026-11-29 23:53,校正③ 学術,校正③ 第IV部の統合報告・台帳V04と第III部への再開位置,6,2,0,methods/academic.md
+H479,H478,2026-11-30 17:30,校正③ 学術,校正③ 第III部「レオロジー現象」の学術校正と台帳V05を記録,14,2,0,methods/academic.md
+H480,H479,2026-11-30 22:22,校正③ 学術,校正③　第III部の承認4件を解答・本文に反映する,7,0,0,methods/academic.md
+H481,H480,2026-11-30 22:44,校正③ 学術,校正③　第III部改訂と第V部26節の学術校正・台帳を記録する,17,2,0,methods/academic.md
+H482,H481,2026-12-01 14:55,校正③ 学術,校正③ 第V部の採用事項V-01～03を第20章本文・第24章解答に反映,6,0,0,methods/academic.md
+H483,H482,2026-12-01 15:21,校正③ 学術,Verify approved Part V releases and complete the Part VI academic review,19,2,0,methods/academic.md
+H484,H483,2026-12-01 18:41,校正③ 学術,校正③ 第VI部採用3件を第31章の本文・解答・制作ソースに反映,5,0,0,methods/academic.md
+H485,H484,2026-12-01 18:59,校正③ 学術,第31章の再構築案内に検算用のSciPyとNode.jsのバージョンを明記,0,1,0,methods/academic.md
+H486,H485,2026-12-01 19:01,校正③ 学術,校正③ 第31章の改訂を再検証し，第I部と全31章160節の学術校正を総括,17,2,0,methods/academic.md
+H487,H486,2026-12-02 11:23,校正③ 学術,Prepare proposed editorial proofreading handoff after full academic audit,1,0,0,methods/academic.md
+H488,H487,2026-12-02 19:42,校正③ 学術,第1章1.3の学術校正I-01・02を本文v0.5に反映,4,0,0,methods/academic.md
+H489,H488,2026-12-02 19:47,校正③ 学術,全31章の現行版と疑義台帳を照合し，校正③の終了を記録,10,4,0,methods/academic.md
+H490,H489,2026-12-02 20:06,校正④ 文章,校正④の3節の編集試作と新旧対照を保存,8,2,0,methods/production.md
+H491,H490,2026-12-03 11:03,校正④ 文章,著者指定の条件を加え，文章校正の試作3節を正式原稿に採用,6,1,0,methods/production.md
+H492,H491,2026-12-03 11:15,校正④ 文章,校正④ 第I部を正式化し，版別の配布物生成と回帰検査を整備,8,1,0,methods/production.md
+H493,H492,2026-12-03 11:18,校正④ 文章,校正④ 第II部　基底・逆写像・応力仕事率,8,0,0,methods/production.md
+H494,H493,2026-12-03 11:19,校正④ 文章,校正④ 第III部　変換積分・高調波・クリープ検出限界,6,0,0,methods/production.md
+H495,H494,2026-12-03 11:19,校正④ 文章,校正④ 第IV部　モデル選択・配向・識別可能性,4,0,0,methods/production.md
+H496,H495,2026-12-03 11:23,校正④ 文章,校正④ 第V部　検出信号・履歴指標・粒子画像計測,7,0,0,methods/production.md
+H497,H496,2026-12-03 11:23,校正④ 文章,校正④ 第VI部　配向・ゲル点・数値計算・モデル検証,7,0,0,methods/production.md
+H498,H497,2026-12-03 11:32,校正④ 文章,校正④ 全31章160節の部別報告・版台帳と61配布物の照合を確定,12,2,0,methods/production.md
+H499,H498,2026-12-03 14:12,校正⑤ 組版,Prepare proposed typesetting proofreading handoff after editorial completion,1,0,0,methods/production.md
+H500,H499,2026-12-03 14:49,校正⑤ 組版,校正⑤の全頁組版監査とB5原寸の比較試作を記録,8,2,0,methods/production.md
+H501,H500,2026-12-04 07:42,校正⑤ 組版,Formalize approved B5 trials and local chapter typography,24,0,0,methods/production.md
+H502,H501,2026-12-04 07:54,校正⑤ 組版,Close chapter typesetting proof and synchronize the verified storage editions,8,4,0,methods/production.md
+H503,H502,2026-12-04 16:34,校正⑥ 統合,Prepare proposed full-volume integration design and pilot handoff,1,0,0,history/README.md
+H504,H503,2026-12-04 17:37,校正⑥ 統合,"Add phase 6 integration design, chapter pilots and verification records",16,0,0,history/README.md
+H505,H504,2026-12-04 20:37,校正⑥ 統合,"Produce and verify the approved 31-chapter edition, print volumes and 480 solutions",23,0,0,history/README.md
+H506,H505,2026-12-05 17:29,校正⑦ 著者通読,Record first author review and preface for integrated textbook,2,0,0,history/author-decisions.csv
+H507,H506,2026-12-06 10:13,校正⑦ 著者通読,Record second author review and verify TEVP attribution,0,1,0,history/author-decisions.csv
+H508,H507,2026-12-06 10:49,校正⑦ 著者通読,Record completed first author reading and plan cross-chapter revision,2,1,0,history/author-decisions.csv
+H509,H508,2026-12-06 11:23,校正⑦ 著者通読,Record received primary papers and initial notation cross-checks,1,2,0,history/author-decisions.csv
+H510,H509,2026-12-06 14:26,校正⑦ 著者通読,校正⑦　全31章の記号監査と著者確認用の代表改訂試作を記録,25,0,0,history/author-decisions.csv
+H511,H510,2026-12-06 19:03,校正⑦ 著者通読,Record rank-independent tensor notation and Word-first revision workflow,2,0,0,history/author-decisions.csv
+H512,H511,2026-12-06 20:09,校正⑦ 著者通読,校正⑦ 全31章・480解答のWord改訂版v0.2を作成し，記号・全式・媒体間参照を検証,684,0,0,history/author-decisions.csv
+H513,H512,2026-12-06 21:30,校正⑦ 著者通読,Record author Word PDF review and propose final publication proofreading,2,0,0,history/author-decisions.csv
+H514,H513,2026-12-07 05:26,校正⑧ 局所修正,校正⑧のWord局所修正，付録・刊行仕様案，冊子間リンク検証台帳を追加,56,0,0,history/README.md
+H515,H514,2026-12-07 06:16,校正⑨ 付録・刊行仕様,校正⑨の引継ぎ　レオロジー概論の刊行仕様と付録再編方針を記録,1,0,0,history/README.md
+H516,H515,2026-12-07 06:50,校正⑨ 付録・刊行仕様,校正⑨ 『レオロジー概論』付録確定・刊行仕様とWord v0.3の検証,31,0,0,history/README.md
+H517,H516,2026-12-07 09:27,校正⑨ 付録・刊行仕様,校正⑩の引継ぎ　権利確認・謝辞新設・AI利用説明の扱い・最終検証準備,1,0,0,history/README.md
+H518,H517,2026-12-07 09:29,校正⑩-A 権利・再作図,完成稿を先に提示し，その後に公開・刊行を判断する順序に改めた．,0,1,0,figures/redraws.csv
+H519,H518,2026-12-07 09:37,校正⑩-A 権利・再作図,著者承認済みの謝辞本文を保存,1,0,0,figures/redraws.csv
+H520,H519,2026-12-07 09:37,校正⑩-A 権利・再作図,校正⑩-Aに謝辞確定稿の収録を指示,0,1,0,figures/redraws.csv
+H521,H520,2026-12-07 10:20,校正⑩-A 権利・再作図,校正⑩-A　『レオロジー概論』Word v0.4と図版322点の権利照合を記録,45,0,0,figures/redraws.csv
+H522,H521,2026-12-07 12:06,校正⑩-A 権利・再作図,校正⑩-A補完　19図の独立再作図とWord差替えの引継ぎ,1,0,0,figures/redraws.csv
+H523,H522,2026-12-07 13:07,校正⑩-A 権利・再作図,校正⑩-A補完　19図の独立再作図，Word v0.5と検証記録を保存,165,0,0,figures/redraws.csv
+H524,H523,2026-12-07 15:20,校正⑩-A 権利・再作図,校正⑩-A補完の著者承認と右手座標系の方針を記録,1,0,0,figures/redraws.csv
+H525,H524,2026-12-07 15:23,校正⑩-A 権利・再作図,校正⑩-Bの引継ぎ　文字中心の暫定表紙採用と提示用Wordの組版準備,1,0,0,figures/redraws.csv
+H526,H525,2026-12-07 15:52,提示用PDF・次稿の指摘,校正⑩-B前半　全5冊の文字表紙を組み込んだWord v0.6と組版検証記録,76,1,0,history/cases.md
+H527,H526,2026-12-07 19:44,提示用PDF・次稿の指摘,校正⑩-B後半　著者出力PDF5冊の固定と最終検収の引継ぎ,1,0,0,history/cases.md
+H528,H527,2026-12-07 20:28,提示用PDF・次稿の指摘,校正⑩-B後半　著者出力PDF全5冊の検収・冊子間リンク調整と納品記録,80,0,0,history/cases.md
+H529,H528,2026-12-07 20:34,提示用PDF・次稿の指摘,校正⑩-B後半　フィールド保存値と全工程再生成の照合を納品記録に追記,1,1,0,history/cases.md
+H530,H529,2026-12-07 22:25,提示用PDF・次稿の指摘,校正⑩-B　著者のPDF間移動確認と別添リンクの制約・公開構想を記録,1,0,0,history/cases.md
+H531,H530,2026-12-07 22:32,提示用PDF・次稿の指摘,提示用完成稿の制作趣旨・成果・公開構想を説明用Markdownに集約,1,0,0,history/cases.md
+H532,H531,2026-12-07 23:16,提示用PDF・次稿の指摘,提示用完成稿について，関係者への説明を行ったことを記録した．,0,1,0,history/cases.md
+H533,H532,2026-12-08 00:01,提示用PDF・次稿の指摘,図1.3.1の軸注記を次回改訂候補として記録,0,1,0,history/cases.md
+H534,H533,2026-12-08 00:12,提示用PDF・次稿の指摘,9.2.3見出しの数式組版と基底記号を次回改訂候補に追加,0,1,0,history/cases.md
+H535,H534,2026-12-08 00:15,提示用PDF・次稿の指摘,10.4.4の比較表の組版確認を次回改訂候補に追加,0,1,0,history/cases.md
+H536,H535,2026-12-08 07:58,提示用PDF・次稿の指摘,3.3.3表キャプションの指摘と全巻表組版監査方針を追記,0,1,0,history/cases.md
+H537,H536,2026-12-08 08:06,提示用PDF・次稿の指摘,第6章の図中数学書体の指摘と全図作図コード監査を次回改訂候補に追加,0,1,0,history/cases.md
+H538,H537,2026-12-08 08:10,提示用PDF・次稿の指摘,図式表・引用書誌・外部参照のハイパーリンク拡充を次回改訂候補に追加,0,1,0,history/cases.md
+H539,H538,2026-12-08 09:33,提示用PDF・次稿の指摘,4.7.2のテンソル累乗の明示的ドット積表記を改訂候補に追加,0,1,0,history/cases.md
+H540,H539,2026-12-08 15:08,提示用PDF・次稿の指摘,OpenRheology公開方針の決定を記録し公開前改訂案を整理,0,1,0,history/cases.md
+H541,H540,2026-12-08 15:12,校正⑪ 刊行前改訂,校正⑪公開前改訂の工程・初回引継ぎ指示を作成,1,0,0,figures/label-changes.csv
+H542,H541,2026-12-08 15:12,校正⑪ 刊行前改訂,公開前改訂の著者了承と校正⑪開始条件を概要に反映,0,1,0,figures/label-changes.csv
+H543,H542,2026-12-08 15:37,校正⑪ 刊行前改訂,校正⑪-A 数式見出し・テンソル累乗を改訂し，全5冊の参照構造を検証,12,1,0,figures/label-changes.csv
+H544,H543,2026-12-08 16:18,校正⑪ 刊行前改訂,校正⑪-B　全322図の数学書体・掲載寸法を監査し，175図のラベルを改訂,187,1,0,figures/label-changes.csv
+H545,H544,2026-12-08 17:58,校正⑪ 刊行前改訂,校正⑪-C　全5冊の表を走査し，表題・節内番号・参照・B5組版を整備,18,1,0,figures/label-changes.csv
+H546,H545,2026-12-08 18:33,校正⑪ 刊行前改訂,校正⑪-D　全5冊の引用書誌・図式表・冊子間リンクを実装し，個別の着地を検証,18,1,0,figures/label-changes.csv
+H547,H546,2026-12-08 19:57,校正⑪ 刊行前改訂,校正⑪-E　公開候補稿v0.7の全5冊Word・前後付・Web受渡し資料を整備,17,1,0,figures/label-changes.csv
+H548,H547,2026-12-08 20:14,校正⑪ 刊行前改訂,初版刊行日12月8日とWeb公開希望日を記録,0,1,0,figures/label-changes.csv
+H549,H548,2026-12-08 20:27,校正⑫ 初版検収・保管,校正⑫-A　『レオロジー概論』初版v1.0.0の全5冊Wordと著者出力資料を確定,13,1,0,edition/v1.0.0/distribution.csv
+H550,H549,2026-12-08 21:06,校正⑫ 初版検収・保管,初版v1.0.0著者出力PDFの固定と最終検収⑫-Bの引継ぎ,1,0,0,edition/v1.0.0/distribution.csv
+H551,H550,2026-12-08 21:06,校正⑫ 初版検収・保管,初版著者出力完了と最終PDF検収の開始条件を記録,0,1,0,edition/v1.0.0/distribution.csv
+H552,H551,2026-12-08 21:07,校正⑫ 初版検収・保管,初版PDF全5冊の著者出力原本を受領し最終検収の入力を固定,0,1,0,edition/v1.0.0/distribution.csv
+H553,H552,2026-12-08 21:42,校正⑫ 初版検収・保管,著者出力PDFから作成した正式5冊を検収した．,51,1,0,edition/v1.0.0/distribution.csv
+H554,H553,2026-12-08 22:14,校正⑫ 初版検収・保管,刊行版と制作記録を版ごとに整理し，移動後のハッシュを照合した．,0,1,0,edition/v1.0.0/distribution.csv

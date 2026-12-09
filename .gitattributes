@@ -1,0 +1,2 @@
+# Preserve audited bytes and existing line endings on checkout.
+* -text
