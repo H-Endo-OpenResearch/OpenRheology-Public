@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 398" width="900" height="398" font-family="Noto Sans CJK JP, sans-serif">
+  <title>構成式を組み立て，独立観測で試す</title>
+  <rect x="14" y="9" width="872" height="75" rx="10" fill="#e9f2f2" stroke="#38505e" stroke-width="2"/>
+  <text x="35" y="41" fill="#142d3b" font-size="25" font-weight="700">材料に課す要請</text>
+  <text x="35" y="70" fill="#142d3b" font-size="22" font-weight="400">客観性・材料対称性・因果性・受動系の散逸条件</text>
+  <rect x="14" y="123" width="266" height="145" rx="10" fill="#f5f7f8" stroke="#38505e" stroke-width="2"/>
+  <text x="31" y="154" fill="#142d3b" font-size="25" font-weight="700">材料像と仮定</text>
+  <text x="31" y="189" fill="#142d3b" font-size="22" font-weight="400">何が運ばれるか</text>
+  <text x="31" y="219" fill="#142d3b" font-size="22" font-weight="400">どう緩和するか</text>
+  <text x="31" y="249" fill="#142d3b" font-size="22" font-weight="400">何が応力を担うか</text>
+  <rect x="317" y="123" width="266" height="145" rx="10" fill="#f5f7f8" stroke="#38505e" stroke-width="2"/>
+  <text x="334" y="154" fill="#142d3b" font-size="25" font-weight="700">数学的な表現</text>
+  <text x="334" y="189" fill="#142d3b" font-size="22" font-weight="400">代数関係</text>
+  <text x="334" y="219" fill="#142d3b" font-size="22" font-weight="400">内部状態の微分式</text>
+  <text x="334" y="249" fill="#142d3b" font-size="22" font-weight="400">過去の変形の積分</text>
+  <rect x="620" y="123" width="266" height="145" rx="10" fill="#f5f7f8" stroke="#38505e" stroke-width="2"/>
+  <text x="637" y="154" fill="#142d3b" font-size="25" font-weight="700">独立の観測</text>
+  <text x="637" y="189" fill="#142d3b" font-size="22" font-weight="400">停止・反転の応力</text>
+  <text x="637" y="219" fill="#142d3b" font-size="22" font-weight="400">伸長・二段変形</text>
+  <text x="637" y="249" fill="#142d3b" font-size="22" font-weight="400">配向像・局所速度</text>
+  <path d="M283 196 h25 m-9 -8 l9 8 -9 8" fill="none" stroke="#24635d" stroke-width="4"/>
+  <path d="M586 196 h25 m-9 -8 l9 8 -9 8" fill="none" stroke="#24635d" stroke-width="4"/>
+  <path d="M148 86 v31 m-8 -8 l8 8 8 -8" fill="none" stroke="#24635d" stroke-width="4"/>
+  <rect x="14" y="294" width="872" height="94" rx="10" fill="#eaf1f5" stroke="#38505e" stroke-width="2"/>
+  <text x="35" y="327" fill="#142d3b" font-size="24" font-weight="700">例　アフィン輸送と単一時間緩和</text>
+  <text x="35" y="358" fill="#142d3b" font-size="22" font-weight="400">立体配座の微分式と条件付きの履歴表示を，同じ二段変形で照合する．</text>
+</svg>

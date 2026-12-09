@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="414" viewBox="0 0 820 414">
+<title>一定応力の負荷と除荷に対する理論計算</title>
+<rect width="820" height="414" fill="white"/>
+<g font-family="Noto Sans CJK JP, sans-serif" font-size="20" fill="#171717" stroke-linejoin="round">
+<text x="108.00" y="24.00" text-anchor="start" font-size="21">(a) 入力：せん断応力 τ [Pa]</text>
+<line x1="103.00" y1="104.00" x2="108.00" y2="104.00" stroke="#333" stroke-width="1.6" />
+<text x="95.00" y="110.00" text-anchor="end" font-size="20">0</text>
+<line x1="103.00" y1="70.00" x2="108.00" y2="70.00" stroke="#333" stroke-width="1.6" />
+<text x="95.00" y="76.00" text-anchor="end" font-size="20">1</text>
+<line x1="103.00" y1="36.00" x2="108.00" y2="36.00" stroke="#333" stroke-width="1.6" />
+<text x="95.00" y="42.00" text-anchor="end" font-size="20">2</text>
+<line x1="108.00" y1="104.00" x2="765.00" y2="104.00" stroke="#333" stroke-width="1.6" />
+<line x1="108.00" y1="104.00" x2="108.00" y2="34.00" stroke="#333" stroke-width="1.6" />
+<text x="108.00" y="143.00" text-anchor="start" font-size="21">(b) 応答：せん断ひずみ γ</text>
+<line x1="103.00" y1="302.00" x2="108.00" y2="302.00" stroke="#333" stroke-width="1.6" />
+<text x="95.00" y="308.00" text-anchor="end" font-size="20">0.00</text>
+<line x1="103.00" y1="254.67" x2="108.00" y2="254.67" stroke="#333" stroke-width="1.6" />
+<text x="95.00" y="260.67" text-anchor="end" font-size="20">0.01</text>
+<line x1="108.00" y1="254.67" x2="765.00" y2="254.67" stroke="#dedede" stroke-width="1" />
+<line x1="103.00" y1="207.33" x2="108.00" y2="207.33" stroke="#333" stroke-width="1.6" />
+<text x="95.00" y="213.33" text-anchor="end" font-size="20">0.02</text>
+<line x1="108.00" y1="207.33" x2="765.00" y2="207.33" stroke="#dedede" stroke-width="1" />
+<line x1="103.00" y1="160.00" x2="108.00" y2="160.00" stroke="#333" stroke-width="1.6" />
+<text x="95.00" y="166.00" text-anchor="end" font-size="20">0.03</text>
+<line x1="108.00" y1="160.00" x2="765.00" y2="160.00" stroke="#dedede" stroke-width="1" />
+<line x1="108.00" y1="302.00" x2="765.00" y2="302.00" stroke="#333" stroke-width="1.6" />
+<line x1="108.00" y1="302.00" x2="108.00" y2="159.00" stroke="#333" stroke-width="1.6" />
+<line x1="185.29" y1="35.00" x2="185.29" y2="302.00" stroke="#999" stroke-width="1.4" stroke-dasharray="3 5"/>
+<line x1="571.76" y1="35.00" x2="571.76" y2="302.00" stroke="#999" stroke-width="1.4" stroke-dasharray="3 5"/>
+<line x1="185.29" y1="302.00" x2="185.29" y2="308.00" stroke="#333" stroke-width="1.6" />
+<text x="185.29" y="331.00" text-anchor="middle" font-size="20">0</text>
+<line x1="378.53" y1="302.00" x2="378.53" y2="308.00" stroke="#333" stroke-width="1.6" />
+<text x="378.53" y="331.00" text-anchor="middle" font-size="20">0.5</text>
+<line x1="571.76" y1="302.00" x2="571.76" y2="308.00" stroke="#333" stroke-width="1.6" />
+<text x="571.76" y="331.00" text-anchor="middle" font-size="20">1</text>
+<line x1="765.00" y1="302.00" x2="765.00" y2="308.00" stroke="#333" stroke-width="1.6" />
+<text x="765.00" y="331.00" text-anchor="middle" font-size="20">1.5</text>
+<text x="436.50" y="354.00" text-anchor="middle" font-size="20">時間 t [s]</text>
+<polyline points="108.00,104.00 185.29,104.00 185.29,36.00 571.76,36.00 571.76,104.00 765.00,104.00" fill="none" stroke="#111" stroke-width="3.2" />
+<polyline points="108.00,302.00 185.29,302.00 185.29,254.67 571.76,160.00 571.76,207.33 765.00,207.33" fill="none" stroke="#111" stroke-width="4.0" />
+<polyline points="108.00,302.00 185.29,302.00 185.29,254.67 571.76,254.67 571.76,302.00 765.00,302.00" fill="none" stroke="#444" stroke-width="3.0" stroke-dasharray="13 6"/>
+<polyline points="108.00,302.00 185.29,302.00 571.76,207.33 765.00,207.33" fill="none" stroke="#111" stroke-width="3.0" stroke-dasharray="2 6"/>
+<line x1="108.00" y1="384.00" x2="150.00" y2="384.00" stroke="#111" stroke-width="3.4" />
+<text x="159.00" y="391.00" text-anchor="start" font-size="20">単一 Maxwell</text>
+<line x1="358.00" y1="384.00" x2="400.00" y2="384.00" stroke="#111" stroke-width="3.4" stroke-dasharray="13 6"/>
+<text x="409.00" y="391.00" text-anchor="start" font-size="20">弾性体</text>
+<line x1="557.00" y1="384.00" x2="599.00" y2="384.00" stroke="#111" stroke-width="3.4" stroke-dasharray="2 6"/>
+<text x="608.00" y="391.00" text-anchor="start" font-size="20">Newton 流体</text>
+</g>
+</svg>

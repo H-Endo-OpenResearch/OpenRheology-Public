@@ -1,0 +1,713 @@
+figure,label_index,before,after,reason,before_svg,edition_svg
+1.2.1,1,(a) 入力：せん断応力 τ [Pa],(a) 入力：せん断応力 $\tau$ [Pa],数学変数・添字・演算子の書体,figures/before-label-review/Fig_1.2.1.svg,figures/edition/Fig_1.2.1.svg
+1.2.1,5,(b) 応答：せん断ひずみ γ,(b) 応答：せん断ひずみ $\gamma$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_1.2.1.svg,figures/edition/Fig_1.2.1.svg
+1.2.1,14,時間 t [s],時間 $t$ [s],数学変数・添字・演算子の書体,figures/before-label-review/Fig_1.2.1.svg,figures/edition/Fig_1.2.1.svg
+1.3.1,13,無次元せん断速度（説明用）,無次元せん断速度,図説と重複する「説明用」の削除,figures/before-label-review/Fig_1.3.1.svg,figures/edition/Fig_1.3.1.svg
+1.3.1,14,無次元粘度（説明用）,無次元粘度,図説と重複する「説明用」の削除,figures/before-label-review/Fig_1.3.1.svg,figures/edition/Fig_1.3.1.svg
+2.1.1,2,$h$,$h$,掲載時の配置／位置調整,figures/before-label-review/Fig_2.1.1.svg,figures/edition/Fig_2.1.1.svg
+2.2.1,1,$F_t$,$F_{\mathrm{t}}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_2.2.1.svg,figures/edition/Fig_2.2.1.svg
+2.2.1,2,$F_n$,$F_{\mathrm{n}}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_2.2.1.svg,figures/edition/Fig_2.2.1.svg
+2.2.1,7,$F_t$,$F_{\mathrm{t}}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_2.2.1.svg,figures/edition/Fig_2.2.1.svg
+2.2.1,9,$M=rF_t$,$M=rF_{\mathrm{t}}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_2.2.1.svg,figures/edition/Fig_2.2.1.svg
+3.1.1,1,$\mathbf{e}_{1}$,$\mathbf{e}_{1}$,掲載時の配置／位置調整,figures/before-label-review/Fig_3.1.1.svg,figures/edition/Fig_3.1.1.svg
+3.1.1,5,O,O,掲載時の配置／位置調整,figures/before-label-review/Fig_3.1.1.svg,figures/edition/Fig_3.1.1.svg
+4.2.1,3,i,$i$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_4.2.1.svg,figures/edition/Fig_4.2.1.svg
+4.2.1,4,j,$j$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_4.2.1.svg,figures/edition/Fig_4.2.1.svg
+4.2.1,5,⊗,$\otimes$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_4.2.1.svg,figures/edition/Fig_4.2.1.svg
+4.2.1,6,k,$k$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_4.2.1.svg,figures/edition/Fig_4.2.1.svg
+4.2.1,7,l,$l$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_4.2.1.svg,figures/edition/Fig_4.2.1.svg
+4.2.1,8,i,$i$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_4.2.1.svg,figures/edition/Fig_4.2.1.svg
+4.2.1,9,j,$j$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_4.2.1.svg,figures/edition/Fig_4.2.1.svg
+4.2.1,10,k,$k$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_4.2.1.svg,figures/edition/Fig_4.2.1.svg
+4.2.1,11,l,$l$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_4.2.1.svg,figures/edition/Fig_4.2.1.svg
+4.2.1,14,i,$i$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_4.2.1.svg,figures/edition/Fig_4.2.1.svg
+4.2.1,15,k,$k$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_4.2.1.svg,figures/edition/Fig_4.2.1.svg
+4.2.1,16,·,$\cdot$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_4.2.1.svg,figures/edition/Fig_4.2.1.svg
+4.2.1,17,k,$k$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_4.2.1.svg,figures/edition/Fig_4.2.1.svg
+4.2.1,18,j,$j$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_4.2.1.svg,figures/edition/Fig_4.2.1.svg
+4.2.1,19,i,$i$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_4.2.1.svg,figures/edition/Fig_4.2.1.svg
+4.2.1,20,j,$j$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_4.2.1.svg,figures/edition/Fig_4.2.1.svg
+4.2.1,23,i,$i$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_4.2.1.svg,figures/edition/Fig_4.2.1.svg
+4.2.1,24,j,$j$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_4.2.1.svg,figures/edition/Fig_4.2.1.svg
+4.2.1,25,:,$:$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_4.2.1.svg,figures/edition/Fig_4.2.1.svg
+4.2.1,26,i,$i$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_4.2.1.svg,figures/edition/Fig_4.2.1.svg
+4.2.1,27,j,$j$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_4.2.1.svg,figures/edition/Fig_4.2.1.svg
+4.6.1,5,trace のみ,トレースのみ,トレースの語を本文と統一,figures/before-label-review/Fig_4.6.1.svg,figures/edition/Fig_4.6.1.svg
+4.6.1,8,対称・trace 0,対称・トレースが0,トレースの語を本文と統一,figures/before-label-review/Fig_4.6.1.svg,figures/edition/Fig_4.6.1.svg
+4.7.1,2,n,$\mathbf{n}$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_4.7.1.svg,figures/edition/Fig_4.7.1.svg
+4.7.1,3,v,$\mathbf{v}$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_4.7.1.svg,figures/edition/Fig_4.7.1.svg
+4.7.1,4,Pv,$\mathbf{P}\cdot\mathbf{v}$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_4.7.1.svg,figures/edition/Fig_4.7.1.svg
+4.7.1,7,法線 n に垂直な平面,法線 $\mathbf{n}$ に垂直な平面,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_4.7.1.svg,figures/edition/Fig_4.7.1.svg
+6.2.1,2,流入 v₁,流入 $v_1$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_6.2.1.svg,figures/edition/Fig_6.2.1.svg
+6.2.1,3,流出 v₁ + Δv₁,流出 $v_1+\Delta v_1$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_6.2.1.svg,figures/edition/Fig_6.2.1.svg
+6.2.1,4,Δx₁,$\Delta x_1$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_6.2.1.svg,figures/edition/Fig_6.2.1.svg
+6.3.1,2,x₁,$x_1$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_6.3.1.svg,figures/edition/Fig_6.3.1.svg
+6.3.1,3,b₁,$\mathbf{b}_1$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_6.3.1.svg,figures/edition/Fig_6.3.1.svg
+6.3.1,4,b₂,$\mathbf{b}_2$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_6.3.1.svg,figures/edition/Fig_6.3.1.svg
+6.3.1,5,"(V₀, 0, 0)","$(V_0,0,0)$",ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_6.3.1.svg,figures/edition/Fig_6.3.1.svg
+6.3.1,6,b₁,$\mathbf{b}_1$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_6.3.1.svg,figures/edition/Fig_6.3.1.svg
+6.3.1,7,b₂,$\mathbf{b}_2$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_6.3.1.svg,figures/edition/Fig_6.3.1.svg
+6.3.1,8,"(V₀, 0, 0)","$(V_0,0,0)$",ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_6.3.1.svg,figures/edition/Fig_6.3.1.svg
+6.3.1,9,b₁,$\mathbf{b}_1$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_6.3.1.svg,figures/edition/Fig_6.3.1.svg
+6.3.1,10,b₂,$\mathbf{b}_2$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_6.3.1.svg,figures/edition/Fig_6.3.1.svg
+6.3.1,11,"(V₀, 0, 0)","$(V_0,0,0)$",ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_6.3.1.svg,figures/edition/Fig_6.3.1.svg
+6.3.1,12,b₁,$\mathbf{b}_1$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_6.3.1.svg,figures/edition/Fig_6.3.1.svg
+6.3.1,13,b₂,$\mathbf{b}_2$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_6.3.1.svg,figures/edition/Fig_6.3.1.svg
+6.3.1,14,"(V₀, 0, 0)","$(V_0,0,0)$",ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_6.3.1.svg,figures/edition/Fig_6.3.1.svg
+6.4.1,2,e₁,$\mathbf{e}_1$,円筒基底・弧長・方位方向の微分,figures/before-label-review/Fig_6.4.1.svg,figures/edition/Fig_6.4.1.svg
+6.4.1,3,e₂,$\mathbf{e}_2$,円筒基底・弧長・方位方向の微分,figures/before-label-review/Fig_6.4.1.svg,figures/edition/Fig_6.4.1.svg
+6.4.1,7,eᵣ,$\mathbf{e}_r$,円筒基底・弧長・方位方向の微分,figures/before-label-review/Fig_6.4.1.svg,figures/edition/Fig_6.4.1.svg
+6.4.1,8,eφ,$\mathbf{e}_{\phi}$,円筒基底・弧長・方位方向の微分,figures/before-label-review/Fig_6.4.1.svg,figures/edition/Fig_6.4.1.svg
+6.4.1,9,r,$r$,円筒基底・弧長・方位方向の微分,figures/before-label-review/Fig_6.4.1.svg,figures/edition/Fig_6.4.1.svg
+6.4.1,10,φ,$\phi$,円筒基底・弧長・方位方向の微分,figures/before-label-review/Fig_6.4.1.svg,figures/edition/Fig_6.4.1.svg
+6.4.1,11,弧長 r Δφ,"弧長 $r\,\Delta\phi$",円筒基底・弧長・方位方向の微分,figures/before-label-review/Fig_6.4.1.svg,figures/edition/Fig_6.4.1.svg
+6.4.1,13,(1/r) ∂/∂φ,"$\frac{1}{r}\,\frac{\partial}{\partial\phi}$",分数の分子・分母の掲載寸法を確保,figures/before-label-review/Fig_6.4.1.svg,figures/edition/Fig_6.4.1.svg
+6.5.1,3,r,$r$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_6.5.1.svg,figures/edition/Fig_6.5.1.svg
+6.5.1,4,u,$u$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_6.5.1.svg,figures/edition/Fig_6.5.1.svg
+6.5.1,5,u ∝ r,$u\propto r$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_6.5.1.svg,figures/edition/Fig_6.5.1.svg
+6.5.1,8,r,$r$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_6.5.1.svg,figures/edition/Fig_6.5.1.svg
+6.5.1,9,u,$u$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_6.5.1.svg,figures/edition/Fig_6.5.1.svg
+6.5.1,10,u ∝ 1/r,$u\propto 1/r$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_6.5.1.svg,figures/edition/Fig_6.5.1.svg
+7.1.1,6,$d\mathbf{X}$,$\mathrm{d}\mathbf{X}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_7.1.1.svg,figures/edition/Fig_7.1.1.svg
+7.1.1,8,$d\mathbf{x}=\mathbf{F}\cdot d\mathbf{X}$,$\mathrm{d}\mathbf{x}=\mathbf{F}\cdot\mathrm{d}\mathbf{X}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_7.1.1.svg,figures/edition/Fig_7.1.1.svg
+7.2.1,8,$d\mathbf{v}$,$\mathrm{d}\mathbf{v}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_7.2.1.svg,figures/edition/Fig_7.2.1.svg
+7.2.1,12,"$dv_1=g\,dx_3=0.6$ m/s","$\mathrm{d}v_1=g\,\mathrm{d}x_3=0.6$ m/s",数学変数・添字・演算子の書体,figures/before-label-review/Fig_7.2.1.svg,figures/edition/Fig_7.2.1.svg
+7.3.1,8,"$\mathbf{a}\cdot\mathbf{W}\cdot\mathbf{a}=0$　　$\frac{1}{2}\,d|\mathbf{a}|^2/dt=\mathbf{a}\cdot\mathbf{D}\cdot\mathbf{a}$","$\mathbf{a}\cdot\mathbf{W}\cdot\mathbf{a}=0$　　$\frac{1}{2}\,\frac{\mathrm{d}|\mathbf{a}|^2}{\mathrm{d}t}=\mathbf{a}\cdot\mathbf{D}\cdot\mathbf{a}$",数学変数・添字・演算子の書体,figures/before-label-review/Fig_7.3.1.svg,figures/edition/Fig_7.3.1.svg
+8.1.1,2,n,$\mathbf{n}$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_8.1.1.svg,figures/edition/Fig_8.1.1.svg
+8.1.1,3,t,$\mathbf{t}$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_8.1.1.svg,figures/edition/Fig_8.1.1.svg
+8.1.1,4,tₛ,$\mathbf{t}_{\mathrm{s}}$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_8.1.1.svg,figures/edition/Fig_8.1.1.svg
+8.1.1,5,tₙ,$\mathbf{t}_{\mathrm{n}}$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_8.1.1.svg,figures/edition/Fig_8.1.1.svg
+8.1.1,6,n：面の向き,$\mathbf{n}$：面の向き,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_8.1.1.svg,figures/edition/Fig_8.1.1.svg
+8.1.1,7,t：力／面積,$\mathbf{t}$：力／面積,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_8.1.1.svg,figures/edition/Fig_8.1.1.svg
+8.1.1,8,t = tₙ + tₛ,$\mathbf{t}=\mathbf{t}_{\mathrm{n}}+\mathbf{t}_{\mathrm{s}}$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_8.1.1.svg,figures/edition/Fig_8.1.1.svg
+8.1.2,2,斜面 dA,斜面 $\mathrm{d}A$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_8.1.2.svg,figures/edition/Fig_8.1.2.svg
+8.1.2,3,n,$\mathbf{n}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_8.1.2.svg,figures/edition/Fig_8.1.2.svg
+8.1.2,4,e₁,$\mathbf{e}_1$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_8.1.2.svg,figures/edition/Fig_8.1.2.svg
+8.1.2,5,e₂,$\mathbf{e}_2$,数学変数・添字・演算子の書体／位置調整,figures/before-label-review/Fig_8.1.2.svg,figures/edition/Fig_8.1.2.svg
+8.1.2,6,e₃,$\mathbf{e}_3$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_8.1.2.svg,figures/edition/Fig_8.1.2.svg
+8.1.2,8,dAⱼ = nⱼ dA,"$\mathrm{d}A_j=n_j\,\mathrm{d}A$",数学変数・添字・演算子の書体,figures/before-label-review/Fig_8.1.2.svg,figures/edition/Fig_8.1.2.svg
+8.1.2,9,面積 ∝ h²,面積 $\propto h^2$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_8.1.2.svg,figures/edition/Fig_8.1.2.svg
+8.1.2,10,体積 ∝ h³,体積 $\propto h^3$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_8.1.2.svg,figures/edition/Fig_8.1.2.svg
+8.2.1,3,−pₘ I,$-p_{\mathrm{m}}\mathbf{I}$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_8.2.1.svg,figures/edition/Fig_8.2.1.svg
+8.2.1,4,s,$\mathbf{s}$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_8.2.1.svg,figures/edition/Fig_8.2.1.svg
+8.3.1,2,−σ₁₁ dA,"$-\sigma_{11}\,\mathrm{d}A$",ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_8.3.1.svg,figures/edition/Fig_8.3.1.svg
+8.3.1,3,(σ₁₁ + Δσ₁₁) dA,"$(\sigma_{11}+\Delta\sigma_{11})\,\mathrm{d}A$",ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_8.3.1.svg,figures/edition/Fig_8.3.1.svg
+8.3.1,4,ρ b dV,"$\rho\,\mathbf{b}\,\mathrm{d}V$",ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_8.3.1.svg,figures/edition/Fig_8.3.1.svg
+8.3.1,5,dV,$\mathrm{d}V$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_8.3.1.svg,figures/edition/Fig_8.3.1.svg
+8.3.1,6,Δx₁,$\Delta x_1$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_8.3.1.svg,figures/edition/Fig_8.3.1.svg
+8.4.1,3,s γ̇,$s\dot{\gamma}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_8.4.1.svg,figures/edition/Fig_8.4.1.svg
+8.4.1,5,dΨₑ/dt,$\frac{\mathrm{d}\Psi_{\mathrm{e}}}{\mathrm{d}t}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_8.4.1.svg,figures/edition/Fig_8.4.1.svg
+8.4.1,7,s²/η ≥ 0,$\frac{s^2}{\eta}\geq 0$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_8.4.1.svg,figures/edition/Fig_8.4.1.svg
+9.1.1,5,t₀,$t_0$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_9.1.1.svg,figures/edition/Fig_9.1.1.svg
+9.1.1,6,t₁,$t_1$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_9.1.1.svg,figures/edition/Fig_9.1.1.svg
+9.2.1,2,e₁,$\mathbf{e}_1$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_9.2.1.svg,figures/edition/Fig_9.2.1.svg
+9.2.1,3,e₂,$\mathbf{e}_2$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_9.2.1.svg,figures/edition/Fig_9.2.1.svg
+9.2.1,4,b₁,$\mathbf{b}_1$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_9.2.1.svg,figures/edition/Fig_9.2.1.svg
+9.2.1,5,b₂,$\mathbf{b}_2$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_9.2.1.svg,figures/edition/Fig_9.2.1.svg
+9.2.1,6,a = A e₁,"$\mathbf{a}=A\,\mathbf{e}_1$",ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_9.2.1.svg,figures/edition/Fig_9.2.1.svg
+9.2.1,7,θ,$\theta$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_9.2.1.svg,figures/edition/Fig_9.2.1.svg
+9.3.1,3,e₁,$\mathbf{e}_1$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_9.3.1.svg,figures/edition/Fig_9.3.1.svg
+9.3.1,4,e₂,$\mathbf{e}_2$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_9.3.1.svg,figures/edition/Fig_9.3.1.svg
+9.3.1,5,x,$\mathbf{x}$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_9.3.1.svg,figures/edition/Fig_9.3.1.svg
+9.3.1,7,e₁*,$\mathbf{e}^{*}_1$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_9.3.1.svg,figures/edition/Fig_9.3.1.svg
+9.3.1,8,e₂*,$\mathbf{e}^{*}_2$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_9.3.1.svg,figures/edition/Fig_9.3.1.svg
+9.3.1,9,x*,$\mathbf{x}^{*}$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_9.3.1.svg,figures/edition/Fig_9.3.1.svg
+9.3.1,11,"R, c","$\mathbf{R},\,\mathbf{c}$",ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_9.3.1.svg,figures/edition/Fig_9.3.1.svg
+9.4.1,3,g₁,$\mathbf{g}_1$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_9.4.1.svg,figures/edition/Fig_9.4.1.svg
+9.4.1,4,g₃,$\mathbf{g}_3$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_9.4.1.svg,figures/edition/Fig_9.4.1.svg
+9.4.1,5,g¹,$\mathbf{g}^1$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_9.4.1.svg,figures/edition/Fig_9.4.1.svg
+9.4.1,6,g³,$\mathbf{g}^3$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_9.4.1.svg,figures/edition/Fig_9.4.1.svg
+9.4.1,7,g₁ = e₁，g₃ = γ e₁ + e₃,"$\mathbf{g}_1=\mathbf{e}_1,\quad\mathbf{g}_3=\gamma\,\mathbf{e}_1+\mathbf{e}_3$",ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_9.4.1.svg,figures/edition/Fig_9.4.1.svg
+9.4.1,8,g¹ = e₁ − γ e₃，g³ = e₃,"$\mathbf{g}^1=\mathbf{e}_1-\gamma\,\mathbf{e}_3,\quad\mathbf{g}^3=\mathbf{e}_3$",ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_9.4.1.svg,figures/edition/Fig_9.4.1.svg
+9.4.2,4,− (DT + TD),$-(\mathbf{D}\cdot\mathbf{T}+\mathbf{T}\cdot\mathbf{D})$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_9.4.2.svg,figures/edition/Fig_9.4.2.svg
+9.4.2,5,+ (DT + TD),$+(\mathbf{D}\cdot\mathbf{T}+\mathbf{T}\cdot\mathbf{D})$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_9.4.2.svg,figures/edition/Fig_9.4.2.svg
+9.4.2,10,剛体回転では D = 0 となり，三者は一致する,剛体回転では $\mathbf{D}=\mathbf{0}$ となり，三者は一致する,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_9.4.2.svg,figures/edition/Fig_9.4.2.svg
+10.1.1,1,上板：速度 U,上板：速度 $U$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_10.1.1.svg,figures/edition/Fig_10.1.1.svg
+10.1.1,3,h,$h$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_10.1.1.svg,figures/edition/Fig_10.1.1.svg
+10.1.1,9,$\dot\gamma/g_r$,$\dot\gamma/g_{\mathrm{r}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_10.1.1.svg,figures/edition/Fig_10.1.1.svg
+10.1.1,13,$\tau_{13}/(\eta g_r)$,$\tau_{13}/(\eta g_{\mathrm{r}})$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_10.1.1.svg,figures/edition/Fig_10.1.1.svg
+10.2.1,13,入力の添字 k，l について二重に縮約する,入力の添字 $k$，$l$ について二重に縮約する,数学変数・添字・演算子の書体,figures/before-label-review/Fig_10.2.1.svg,figures/edition/Fig_10.2.1.svg
+10.3.1,6,$s/s_r$,$s/s_{\mathrm{r}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_10.3.1.svg,figures/edition/Fig_10.3.1.svg
+10.3.1,10,$\eta/\eta_r$,$\eta/\eta_{\mathrm{r}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_10.3.1.svg,figures/edition/Fig_10.3.1.svg
+10.3.1,12,薄化 n=0.5,薄化 $n=0.5$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_10.3.1.svg,figures/edition/Fig_10.3.1.svg
+10.3.1,13,Newton n=1,Newton $n=1$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_10.3.1.svg,figures/edition/Fig_10.3.1.svg
+10.3.1,14,増粘 n=1.5,増粘 $n=1.5$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_10.3.1.svg,figures/edition/Fig_10.3.1.svg
+10.3.1,20,$s/s_r$,$s/s_{\mathrm{r}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_10.3.1.svg,figures/edition/Fig_10.3.1.svg
+10.3.1,28,$\tau_{13}/(\eta_r s_r)$,$\tau_{13}/(\eta_{\mathrm{r}} s_{\mathrm{r}})$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_10.3.1.svg,figures/edition/Fig_10.3.1.svg
+10.3.1,30,薄化 n=0.5,薄化 $n=0.5$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_10.3.1.svg,figures/edition/Fig_10.3.1.svg
+10.3.1,31,Newton n=1,Newton $n=1$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_10.3.1.svg,figures/edition/Fig_10.3.1.svg
+10.3.1,32,増粘 n=1.5,増粘 $n=1.5$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_10.3.1.svg,figures/edition/Fig_10.3.1.svg
+10.4.1,9,$s/s_r$,$s/s_{\mathrm{r}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_10.4.1.svg,figures/edition/Fig_10.4.1.svg
+10.4.1,13,$\eta/\eta_r$,$\eta/\eta_{\mathrm{r}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_10.4.1.svg,figures/edition/Fig_10.4.1.svg
+10.4.1,14,Cross (m=0.6),Cross ($m=0.6$),数学変数・添字・演算子の書体,figures/before-label-review/Fig_10.4.1.svg,figures/edition/Fig_10.4.1.svg
+10.4.1,15,"Carreau–Yasuda (a=2, n=0.4)","Carreau–Yasuda ($a=2$, $n=0.4$)",数学変数・添字・演算子の書体,figures/before-label-review/Fig_10.4.1.svg,figures/edition/Fig_10.4.1.svg
+10.4.1,16,Power-law (n=0.4),Power-law ($n=0.4$),数学変数・添字・演算子の書体,figures/before-label-review/Fig_10.4.1.svg,figures/edition/Fig_10.4.1.svg
+11.1.1,2,$\eta$,$\eta$,掲載時の配置／位置調整,figures/before-label-review/Fig_11.1.1.svg,figures/edition/Fig_11.1.1.svg
+13.2.1,13,Amplitude sweep,Amplitude sweep,掲載時の配置／位置調整,figures/before-label-review/Fig_13.2.1.svg,figures/edition/Fig_13.2.1.svg
+13.4.1,22,b = 0 Pa,$b=0$ Pa,数学変数・添字・演算子の書体,figures/before-label-review/Fig_13.4.1.svg,figures/edition/Fig_13.4.1.svg
+13.4.1,23,b = 80 Pa,$b=80$ Pa,数学変数・添字・演算子の書体,figures/before-label-review/Fig_13.4.1.svg,figures/edition/Fig_13.4.1.svg
+13.4.2,13,$G_M^\prime\gamma$,$G_{\mathrm{M}}^\prime\gamma$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_13.4.2.svg,figures/edition/Fig_13.4.2.svg
+13.4.2,14,$G_L^\prime\gamma$,$G_{\mathrm{L}}^\prime\gamma$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_13.4.2.svg,figures/edition/Fig_13.4.2.svg
+13.4.2,27,$\eta_M^\prime=\eta_L^\prime=20$ Pa s,$\eta_{\mathrm{M}}^\prime=\eta_{\mathrm{L}}^\prime=20$ Pa s,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_13.4.2.svg,figures/edition/Fig_13.4.2.svg
+14.1.1,4,"(k, −k/2, −k/2)","$(k,-k/2,-k/2)$",数学変数・添字・演算子の書体,figures/before-label-review/Fig_14.1.1.svg,figures/edition/Fig_14.1.1.svg
+14.1.1,9,"(k, 0, −k)","$(k,0,-k)$",数学変数・添字・演算子の書体,figures/before-label-review/Fig_14.1.1.svg,figures/edition/Fig_14.1.1.svg
+14.1.1,14,"(k, k, −2k)","$(k,k,-2k)$",数学変数・添字・演算子の書体,figures/before-label-review/Fig_14.1.1.svg,figures/edition/Fig_14.1.1.svg
+14.2.1,5,$e_1$,$\mathbf{e}_1$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_14.2.1.svg,figures/edition/Fig_14.2.1.svg
+14.2.1,6,$e_2$,$\mathbf{e}_2$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_14.2.1.svg,figures/edition/Fig_14.2.1.svg
+14.2.1,7,$e_3$,$\mathbf{e}_3$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_14.2.1.svg,figures/edition/Fig_14.2.1.svg
+14.2.1,8,Top face normal: $e_3$,Top face normal: $\mathbf{e}_3$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_14.2.1.svg,figures/edition/Fig_14.2.1.svg
+14.3.2,1,$d$,$d$,掲載時の配置／位置調整,figures/before-label-review/Fig_14.3.2.svg,figures/edition/Fig_14.3.2.svg
+14.3.2,2,$d_{\rm e}$,$d_{\rm e}$,掲載時の配置／位置調整,figures/before-label-review/Fig_14.3.2.svg,figures/edition/Fig_14.3.2.svg
+14.5.2,16,w = 0.2,$w=0.2$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_14.5.2.svg,figures/edition/Fig_14.5.2.svg
+14.5.2,17,w = 0.5,$w=0.5$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_14.5.2.svg,figures/edition/Fig_14.5.2.svg
+14.5.2,18,w = 0.6,$w=0.6$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_14.5.2.svg,figures/edition/Fig_14.5.2.svg
+15.4.1,15,$G(u;t_w)/G_0$,$G(u;t_{\mathrm{w}})/G_0$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_15.4.1.svg,figures/edition/Fig_15.4.1.svg
+15.5.1,13,B = 0.2 s,$B=0.2$ s,数学変数・添字・演算子の書体,figures/before-label-review/Fig_15.5.1.svg,figures/edition/Fig_15.5.1.svg
+15.5.1,20,B = 2 s,$B=2$ s,数学変数・添字・演算子の書体,figures/before-label-review/Fig_15.5.1.svg,figures/edition/Fig_15.5.1.svg
+15.5.1,30,B = 20 s,$B=20$ s,数学変数・添字・演算子の書体,figures/before-label-review/Fig_15.5.1.svg,figures/edition/Fig_15.5.1.svg
+15.5.2,13,$\mathcal{A}_s/(\eta Q^2)$,$\mathcal{A}_{\mathrm{s}}/(\eta Q^2)$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_15.5.2.svg,figures/edition/Fig_15.5.2.svg
+16.3.1,8,History time u [s],History time $u$ [s],数学変数・添字・演算子の書体,figures/before-label-review/Fig_16.3.1.svg,figures/edition/Fig_16.3.1.svg
+16.3.1,18,lambda = 1 s,$\lambda=1$ s,数学変数・添字・演算子の書体,figures/before-label-review/Fig_16.3.1.svg,figures/edition/Fig_16.3.1.svg
+16.3.1,19,lambda = 4 s,$\lambda=4$ s,数学変数・添字・演算子の書体,figures/before-label-review/Fig_16.3.1.svg,figures/edition/Fig_16.3.1.svg
+16.4.1,2,$\boldsymbol{\tau}:\mathbf{D}$,$\mathbf{\tau}:\mathbf{D}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_16.4.1.svg,figures/edition/Fig_16.4.1.svg
+16.4.1,4,$D\Psi_{\mathrm{v}}/Dt$,$\mathrm{D}\Psi_{\mathrm{v}}/\mathrm{D}t$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_16.4.1.svg,figures/edition/Fig_16.4.1.svg
+16.5.2,26,lambda = 1 s,$\lambda=1$ s,数学変数・添字・演算子の書体,figures/before-label-review/Fig_16.5.2.svg,figures/edition/Fig_16.5.2.svg
+16.5.2,27,lambda = 5 s,$\lambda=5$ s,数学変数・添字・演算子の書体,figures/before-label-review/Fig_16.5.2.svg,figures/edition/Fig_16.5.2.svg
+17.1.1,1,$e_1$,$\mathbf{e}_1$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_17.1.1.svg,figures/edition/Fig_17.1.1.svg
+17.1.1,2,$e_3$,$\mathbf{e}_3$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_17.1.1.svg,figures/edition/Fig_17.1.1.svg
+17.1.1,4,$e_1$,$\mathbf{e}_1$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_17.1.1.svg,figures/edition/Fig_17.1.1.svg
+17.1.1,5,$e_3$,$\mathbf{e}_3$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_17.1.1.svg,figures/edition/Fig_17.1.1.svg
+17.1.2,12,a = 1,$a=1$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_17.1.2.svg,figures/edition/Fig_17.1.2.svg
+17.1.2,13,a = 0,$a=0$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_17.1.2.svg,figures/edition/Fig_17.1.2.svg
+17.1.2,14,a = -1,$a=-1$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_17.1.2.svg,figures/edition/Fig_17.1.2.svg
+17.2.1,1,"$r_0,N$","$\mathbf{r}_0,\mathbf{N}$",ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_17.2.1.svg,figures/edition/Fig_17.2.1.svg
+17.2.1,3,$r$,$\mathbf{r}$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_17.2.1.svg,figures/edition/Fig_17.2.1.svg
+17.2.1,4,$n$,$\mathbf{n}$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_17.2.1.svg,figures/edition/Fig_17.2.1.svg
+17.2.2,11,lambda k = 0.2,$\lambda k=0.2$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_17.2.2.svg,figures/edition/Fig_17.2.2.svg
+17.2.2,12,lambda k = 0.5,$\lambda k=0.5$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_17.2.2.svg,figures/edition/Fig_17.2.2.svg
+17.2.2,13,lambda k = 0.7,$\lambda k=0.7$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_17.2.2.svg,figures/edition/Fig_17.2.2.svg
+17.4.1,5,"$F(t,u_1)$","$\mathbf{F}(t,u_1)$",ベクトル・テンソルと成分の区別／位置調整,figures/before-label-review/Fig_17.4.1.svg,figures/edition/Fig_17.4.1.svg
+17.4.1,6,"$F(t,u_2)$","$\mathbf{F}(t,u_2)$",ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_17.4.1.svg,figures/edition/Fig_17.4.1.svg
+17.4.1,7,"$F(t,u_3)$","$\mathbf{F}(t,u_3)$",ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_17.4.1.svg,figures/edition/Fig_17.4.1.svg
+17.4.3,14,$s_{\mathrm{p}}/\gamma_a$ [Pa],$s_{\mathrm{p}}/\gamma_{\mathrm{a}}$ [Pa],本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_17.4.3.svg,figures/edition/Fig_17.4.3.svg
+17.4.3,16,gamma = 0.5,$\gamma_{\mathrm{a}}=0.5$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_17.4.3.svg,figures/edition/Fig_17.4.3.svg
+17.4.3,17,gamma = 1.5,$\gamma_{\mathrm{a}}=1.5$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_17.4.3.svg,figures/edition/Fig_17.4.3.svg
+17.4.3,18,gamma = 3,$\gamma_{\mathrm{a}}=3$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_17.4.3.svg,figures/edition/Fig_17.4.3.svg
+17.5.3,16,lambda k = 0.2,$\lambda k=0.2$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_17.5.3.svg,figures/edition/Fig_17.5.3.svg
+17.5.3,17,lambda k = 0.5,$\lambda k=0.5$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_17.5.3.svg,figures/edition/Fig_17.5.3.svg
+17.5.3,18,lambda k = 0.7,$\lambda k=0.7$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_17.5.3.svg,figures/edition/Fig_17.5.3.svg
+18.1.1,8,$\boldsymbol{\tau}_p$,$\mathbf{\tau}_{\mathrm{p}}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_18.1.1.svg,figures/edition/Fig_18.1.1.svg
+18.1.2,9,Wi = 0,$\mathrm{Wi}=0$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_18.1.2.svg,figures/edition/Fig_18.1.2.svg
+18.1.2,17,Wi = 1,$\mathrm{Wi}=1$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_18.1.2.svg,figures/edition/Fig_18.1.2.svg
+18.1.2,25,Wi = 2,$\mathrm{Wi}=2$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_18.1.2.svg,figures/edition/Fig_18.1.2.svg
+18.2.1,5,$k_b$,$k_{\mathrm{b}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_18.2.1.svg,figures/edition/Fig_18.2.1.svg
+18.2.1,6,$k_d$,$k_{\mathrm{d}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_18.2.1.svg,figures/edition/Fig_18.2.1.svg
+18.4.2,1,A1313 = 0; viscosity = 2 Pa s,"$A_{1313}=0$, viscosity = 2 Pa s",数学変数・添字・演算子の書体,figures/before-label-review/Fig_18.4.2.svg,figures/edition/Fig_18.4.2.svg
+18.4.2,3,A1313 = 1/4; viscosity = 4 Pa s,"$A_{1313}=1/4$, viscosity = 4 Pa s",数学変数・添字・演算子の書体,figures/before-label-review/Fig_18.4.2.svg,figures/edition/Fig_18.4.2.svg
+18.5.2,1,$e_1$,$\mathbf{e}_1$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_18.5.2.svg,figures/edition/Fig_18.5.2.svg
+18.5.2,2,$e_3$,$\mathbf{e}_3$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_18.5.2.svg,figures/edition/Fig_18.5.2.svg
+19.1.2,14,"$\tau_{p,11}$","$\tau_{\mathrm{p},11}$",数学変数・添字・演算子の書体,figures/before-label-review/Fig_19.1.2.svg,figures/edition/Fig_19.1.2.svg
+19.1.2,15,"$\tau_{p,33}$","$\tau_{\mathrm{p},33}$",数学変数・添字・演算子の書体,figures/before-label-review/Fig_19.1.2.svg,figures/edition/Fig_19.1.2.svg
+19.1.2,16,"$\tau_{p,13}$","$\tau_{\mathrm{p},13}$",数学変数・添字・演算子の書体,figures/before-label-review/Fig_19.1.2.svg,figures/edition/Fig_19.1.2.svg
+19.1.2,29,$\|\tau_p\|_F$,$\Vert\mathbf{\tau}_{\mathrm{p}}\Vert_{\mathrm{F}}$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_19.1.2.svg,figures/edition/Fig_19.1.2.svg
+19.2.2,6,Radius / R,Radius / $R$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_19.2.2.svg,figures/edition/Fig_19.2.2.svg
+19.2.2,21,Radius / R,Radius / $R$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_19.2.2.svg,figures/edition/Fig_19.2.2.svg
+19.3.1,5,$\eta_p$ [Pa s],$\eta_{\mathrm{p}}$ [Pa s],数学変数・添字・演算子の書体,figures/before-label-review/Fig_19.3.1.svg,figures/edition/Fig_19.3.1.svg
+19.3.1,13,"$\eta_s=10-\eta_p$, $P=4$","$\eta_{\mathrm{s}}=10-\eta_{\mathrm{p}}$, $P=4$",数学変数・添字・演算子の書体,figures/before-label-review/Fig_19.3.1.svg,figures/edition/Fig_19.3.1.svg
+19.3.2,14,I: s,I: $s$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_19.3.2.svg,figures/edition/Fig_19.3.2.svg
+19.3.2,16,II: s,II: $s$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_19.3.2.svg,figures/edition/Fig_19.3.2.svg
+19.4.1,6,Height / h,Height / $h$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_19.4.1.svg,figures/edition/Fig_19.4.1.svg
+19.4.1,13,Velocity / V,Velocity / $V$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_19.4.1.svg,figures/edition/Fig_19.4.1.svg
+19.4.1,22,Height / h,Height / $h$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_19.4.1.svg,figures/edition/Fig_19.4.1.svg
+19.4.2,15,"$A_{c,11}$","$A_{\mathrm{c},11}$",数学変数・添字・演算子の書体,figures/before-label-review/Fig_19.4.2.svg,figures/edition/Fig_19.4.2.svg
+19.4.2,17,Euler: dt=0.1 s,Euler: $\Delta t=0.1$ s,記号を本文の時間刻み Δt に合わせる,figures/before-label-review/Fig_19.4.2.svg,figures/edition/Fig_19.4.2.svg
+19.4.2,18,Euler: dt=1.5 s,Euler: $\Delta t=1.5$ s,記号を本文の時間刻み Δt に合わせる,figures/before-label-review/Fig_19.4.2.svg,figures/edition/Fig_19.4.2.svg
+20.1.1,10,"$M, F_N,\theta$","$M, F_{\mathrm{N}},\theta$",数学変数・添字・演算子の書体,figures/before-label-review/Fig_20.1.1.svg,figures/edition/Fig_20.1.1.svg
+20.1.2,7,$C_m K_s$,$C_{\mathrm{m}} K_{\mathrm{s}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_20.1.2.svg,figures/edition/Fig_20.1.2.svg
+20.1.2,16,$C_m K_{app}$,$C_{\mathrm{m}} K_{\mathrm{app}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_20.1.2.svg,figures/edition/Fig_20.1.2.svg
+20.1.2,17,Ideal: $C_m K_s$,Ideal: $C_{\mathrm{m}} K_{\mathrm{s}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_20.1.2.svg,figures/edition/Fig_20.1.2.svg
+20.2.1,1,$R_i$,$R_{\mathrm{i}}$,本文で定義した識別用の添字を立体にする／位置調整,figures/before-label-review/Fig_20.2.1.svg,figures/edition/Fig_20.2.1.svg
+20.2.1,2,$R_o$,$R_{\mathrm{o}}$,本文で定義した識別用の添字を立体にする／位置調整,figures/before-label-review/Fig_20.2.1.svg,figures/edition/Fig_20.2.1.svg
+20.2.1,6,$h_c$,$h_{\mathrm{c}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_20.2.1.svg,figures/edition/Fig_20.2.1.svg
+20.2.2,13,$s/s_i=q/q_i$,$s/s_{\mathrm{i}}=q/q_{\mathrm{i}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_20.2.2.svg,figures/edition/Fig_20.2.2.svg
+20.2.2,15,$R_o/R_i=1.02$,$R_{\mathrm{o}}/R_{\mathrm{i}}=1.02$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_20.2.2.svg,figures/edition/Fig_20.2.2.svg
+20.2.2,16,$R_o/R_i=1.2$,$R_{\mathrm{o}}/R_{\mathrm{i}}=1.2$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_20.2.2.svg,figures/edition/Fig_20.2.2.svg
+20.2.2,17,$R_o/R_i=1.5$,$R_{\mathrm{o}}/R_{\mathrm{i}}=1.5$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_20.2.2.svg,figures/edition/Fig_20.2.2.svg
+20.2.2,21,$(R_o-R_i)/R_i$,$(R_{\mathrm{o}}-R_{\mathrm{i}})/R_{\mathrm{i}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_20.2.2.svg,figures/edition/Fig_20.2.2.svg
+20.2.3,5,$r/R_i$,$r/R_{\mathrm{i}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_20.2.3.svg,figures/edition/Fig_20.2.3.svg
+20.2.3,13,$s/s_i$,$s/s_{\mathrm{i}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_20.2.3.svg,figures/edition/Fig_20.2.3.svg
+20.2.3,20,$r/R_i$,$r/R_{\mathrm{i}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_20.2.3.svg,figures/edition/Fig_20.2.3.svg
+20.2.3,27,$q/q_i$,$q/q_{\mathrm{i}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_20.2.3.svg,figures/edition/Fig_20.2.3.svg
+20.2.3,30,Power law: n=0.5,Power law: $n=0.5$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_20.2.3.svg,figures/edition/Fig_20.2.3.svg
+20.3.1,2,切除面の全ギャップ,切除面の全ギャップ,掲載時の配置／位置調整,figures/before-label-review/Fig_20.3.1.svg,figures/edition/Fig_20.3.1.svg
+20.3.1,3,$r_t\tan\alpha+\delta$,$r_{\mathrm{t}}\tan\alpha+\delta$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_20.3.1.svg,figures/edition/Fig_20.3.1.svg
+20.4.2,15,n=0.5,$n=0.5$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_20.4.2.svg,figures/edition/Fig_20.4.2.svg
+20.4.2,16,n=1,$n=1$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_20.4.2.svg,figures/edition/Fig_20.4.2.svg
+20.4.2,17,n=1.5,$n=1.5$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_20.4.2.svg,figures/edition/Fig_20.4.2.svg
+20.4.3,9,Power-law index n,Power-law index $n$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_20.4.3.svg,figures/edition/Fig_20.4.3.svg
+20.4.3,15,"$s_R/s_{R,app}$","$s_R/s_{R,\mathrm{app}}$",数学変数・添字・演算子の書体,figures/before-label-review/Fig_20.4.3.svg,figures/edition/Fig_20.4.3.svg
+20.5.2,14,R=10 mm,$R=10$ mm,数学変数・添字・演算子の書体,figures/before-label-review/Fig_20.5.2.svg,figures/edition/Fig_20.5.2.svg
+20.5.2,15,R=20 mm,$R=20$ mm,数学変数・添字・演算子の書体,figures/before-label-review/Fig_20.5.2.svg,figures/edition/Fig_20.5.2.svg
+21.1.1,8,$t_p$,$t_{\mathrm{p}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_21.1.1.svg,figures/edition/Fig_21.1.1.svg
+21.1.1,9,$t_l$,$t_{\mathrm{l}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_21.1.1.svg,figures/edition/Fig_21.1.1.svg
+21.1.1,10,$t_b$,$t_{\mathrm{b}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_21.1.1.svg,figures/edition/Fig_21.1.1.svg
+21.1.1,12,$t_r=t_0-t_b$,$t_{\mathrm{r}}=t_0-t_{\mathrm{b}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_21.1.1.svg,figures/edition/Fig_21.1.1.svg
+21.1.2,26,"$\eta(T)/\eta(298\,K)$","$\eta(T)/\eta(298\,\mathrm{K})$",数学変数・添字・演算子の書体,figures/before-label-review/Fig_21.1.2.svg,figures/edition/Fig_21.1.2.svg
+21.3.2,12,$s/\gamma_a$ [Pa],$s/\gamma_{\mathrm{a}}$ [Pa],本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_21.3.2.svg,figures/edition/Fig_21.3.2.svg
+21.3.2,14,$t_a/\lambda$,$t_{\mathrm{a}}/\lambda$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_21.3.2.svg,figures/edition/Fig_21.3.2.svg
+21.3.2,24,$t_a/\lambda$,$t_{\mathrm{a}}/\lambda$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_21.3.2.svg,figures/edition/Fig_21.3.2.svg
+21.5.2,12,$a/a(t_e)$,$a/a(t_{\mathrm{e}})$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_21.5.2.svg,figures/edition/Fig_21.5.2.svg
+21.5.2,29,$\ln[a/a(t_e)]$,$\ln[a/a(t_{\mathrm{e}})]$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_21.5.2.svg,figures/edition/Fig_21.5.2.svg
+21.5.3,2,$\Delta p_{fd}$,$\Delta p_{\mathrm{fd}}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_21.5.3.svg,figures/edition/Fig_21.5.3.svg
+21.5.3,19,$s/s_w$,$s/s_{\mathrm{w}}$,本文で定義した識別用の添字を立体にする／掲載時の文字サイズ,figures/before-label-review/Fig_21.5.3.svg,figures/edition/Fig_21.5.3.svg
+21.5.3,21,Power law n=0.5,Power law $n=0.5$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_21.5.3.svg,figures/edition/Fig_21.5.3.svg
+22.1.2,4,$h/b_s$,$h/b_{\mathrm{s}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_22.1.2.svg,figures/edition/Fig_22.1.2.svg
+22.1.2,9,$\eta_{app}/\eta$,$\eta_{\mathrm{app}}/\eta$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_22.1.2.svg,figures/edition/Fig_22.1.2.svg
+22.1.2,22,$q_{app}$ [1/s],$q_{\mathrm{app}}$ [1/s],数学変数・添字・演算子の書体,figures/before-label-review/Fig_22.1.2.svg,figures/edition/Fig_22.1.2.svg
+22.1.3,1,$R$,$R$,掲載時の配置／位置調整,figures/before-label-review/Fig_22.1.3.svg,figures/edition/Fig_22.1.3.svg
+22.1.3,2,$R_e$,$R_{\mathrm{e}}$,本文で定義した識別用の添字を立体にする／位置調整,figures/before-label-review/Fig_22.1.3.svg,figures/edition/Fig_22.1.3.svg
+22.1.3,8,$R_e/R$,$R_{\mathrm{e}}/R$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_22.1.3.svg,figures/edition/Fig_22.1.3.svg
+22.2.2,13,$I_f$,$I_{\mathrm{f}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_22.2.2.svg,figures/edition/Fig_22.2.2.svg
+22.2.2,21,$I_f$,$I_{\mathrm{f}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_22.2.2.svg,figures/edition/Fig_22.2.2.svg
+22.3.1,11,$T-T_w$ [K],$T-T_{\mathrm{w}}$ [K],本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_22.3.1.svg,figures/edition/Fig_22.3.1.svg
+22.3.1,13,100 1/s,"$100\,\mathrm{s}^{-1}$",数学変数・添字・演算子の書体,figures/before-label-review/Fig_22.3.1.svg,figures/edition/Fig_22.3.1.svg
+22.3.1,14,300 1/s,"$300\,\mathrm{s}^{-1}$",数学変数・添字・演算子の書体,figures/before-label-review/Fig_22.3.1.svg,figures/edition/Fig_22.3.1.svg
+22.3.1,15,1000 1/s,"$1000\,\mathrm{s}^{-1}$",数学変数・添字・演算子の書体,figures/before-label-review/Fig_22.3.1.svg,figures/edition/Fig_22.3.1.svg
+22.3.2,18,m = 1,$m=1$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_22.3.2.svg,figures/edition/Fig_22.3.2.svg
+22.3.2,19,m = 4,$m=4$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_22.3.2.svg,figures/edition/Fig_22.3.2.svg
+22.3.2,20,m = 8,$m=8$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_22.3.2.svg,figures/edition/Fig_22.3.2.svg
+22.5.3,14,1 specimens,1 specimen,単数形に訂正,figures/before-label-review/Fig_22.5.3.svg,figures/edition/Fig_22.5.3.svg
+23.1.1,20,$\delta_o=\pi/2$,$\delta_{\mathrm{o}}=\pi/2$,本文で定義した識別用の添字を立体にする／掲載時の文字サイズ,figures/before-label-review/Fig_23.1.1.svg,figures/edition/Fig_23.1.1.svg
+23.1.1,21,$\delta_o=\pi$,$\delta_{\mathrm{o}}=\pi$,本文で定義した識別用の添字を立体にする／掲載時の文字サイズ,figures/before-label-review/Fig_23.1.1.svg,figures/edition/Fig_23.1.1.svg
+23.1.1,22,$\delta_o=2\pi$,$\delta_{\mathrm{o}}=2\pi$,本文で定義した識別用の添字を立体にする／掲載時の文字サイズ,figures/before-label-review/Fig_23.1.1.svg,figures/edition/Fig_23.1.1.svg
+23.1.2,1,$e_1$,$\mathbf{e}_1$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_23.1.2.svg,figures/edition/Fig_23.1.2.svg
+23.1.2,2,$e_2$,$\mathbf{e}_2$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_23.1.2.svg,figures/edition/Fig_23.1.2.svg
+23.1.2,4,Viewed along $e_2$,Viewed along $\mathbf{e}_2$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_23.1.2.svg,figures/edition/Fig_23.1.2.svg
+23.1.2,6,$e_1$,$\mathbf{e}_1$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_23.1.2.svg,figures/edition/Fig_23.1.2.svg
+23.1.2,7,$e_2$,$\mathbf{e}_2$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_23.1.2.svg,figures/edition/Fig_23.1.2.svg
+23.1.2,9,Viewed along $e_2$,Viewed along $\mathbf{e}_2$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_23.1.2.svg,figures/edition/Fig_23.1.2.svg
+23.2.1,1,$\mathbf{k}_{in}$,$\mathbf{k}_{\mathrm{in}}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_23.2.1.svg,figures/edition/Fig_23.2.1.svg
+23.2.1,2,$\mathbf{k}_{out}$,$\mathbf{k}_{\mathrm{out}}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_23.2.1.svg,figures/edition/Fig_23.2.1.svg
+23.2.1,11,$q_p$ [1/nm],$q_{\mathrm{p}}$ [1/nm],本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_23.2.1.svg,figures/edition/Fig_23.2.1.svg
+23.2.3,14,$I/I_b$,$I/I_{\mathrm{b}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_23.2.3.svg,figures/edition/Fig_23.2.3.svg
+23.2.4,1,$\mathbf{k}_{\rm i}$,$\mathbf{k}_{\mathrm{in}}$,式（23.2.1）の入射・散乱波数ベクトルに対応,figures/before-label-review/Fig_23.2.4.svg,figures/edition/Fig_23.2.4.svg
+23.2.4,2,$\mathbf{k}_{\rm s}$,$\mathbf{k}_{\mathrm{out}}$,式（23.2.1）の入射・散乱波数ベクトルに対応,figures/before-label-review/Fig_23.2.4.svg,figures/edition/Fig_23.2.4.svg
+23.2.4,4,$\mathbf{q}=\mathbf{k}_{\rm s}-\mathbf{k}_{\rm i}$,$\mathbf{q}=\mathbf{k}_{\mathrm{out}}-\mathbf{k}_{\mathrm{in}}$,式（23.2.1）の入射・散乱波数ベクトルに対応,figures/before-label-review/Fig_23.2.4.svg,figures/edition/Fig_23.2.4.svg
+23.3.1,26,MSD [$\mu$m$^2$],MSD [$\mathrm{\mu m}^2$],数学変数・添字・演算子の書体,figures/before-label-review/Fig_23.3.1.svg,figures/edition/Fig_23.3.1.svg
+23.3.2,9,"$\pi a\,M_3/(k_BT)$ [1/Pa]","$\pi a\,M_3/(k_{\mathrm{B}}T)$ [1/Pa]",数学変数・添字・演算子の書体,figures/before-label-review/Fig_23.3.2.svg,figures/edition/Fig_23.3.2.svg
+23.3.3,8,MSD [$\mu$m$^2$],MSD [$\mathrm{\mu m}^2$],数学変数・添字・演算子の書体,figures/before-label-review/Fig_23.3.3.svg,figures/edition/Fig_23.3.3.svg
+23.4.2,15,$b_s/H$,$b_{\mathrm{s}}/H$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_23.4.2.svg,figures/edition/Fig_23.4.2.svg
+23.4.2,23,$b_s/H$,$b_{\mathrm{s}}/H$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_23.4.2.svg,figures/edition/Fig_23.4.2.svg
+23.4.2,30,$\eta_{app}/\eta$,$\eta_{\mathrm{app}}/\eta$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_23.4.2.svg,figures/edition/Fig_23.4.2.svg
+23.5.1,5,$t/t_v$,$t/t_{\mathrm{v}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_23.5.1.svg,figures/edition/Fig_23.5.1.svg
+23.5.1,18,$t/t_v$,$t/t_{\mathrm{v}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_23.5.1.svg,figures/edition/Fig_23.5.1.svg
+23.5.1,26,$\Delta x/(V_\infty t_v)$,$\Delta x/(V_\infty t_{\mathrm{v}})$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_23.5.1.svg,figures/edition/Fig_23.5.1.svg
+23.5.2,6,$v_1/v_1(h_f)$,$v_1/v_1(h_{\mathrm{f}})$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_23.5.2.svg,figures/edition/Fig_23.5.2.svg
+23.5.2,13,$z/h_f$,$z/h_{\mathrm{f}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_23.5.2.svg,figures/edition/Fig_23.5.2.svg
+23.5.2,18,$h_f/h_{ref}$,$h_{\mathrm{f}}/h_{\mathrm{ref}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_23.5.2.svg,figures/edition/Fig_23.5.2.svg
+23.5.2,23,$Q/Q_{ref}$,$Q/Q_{\mathrm{ref}}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_23.5.2.svg,figures/edition/Fig_23.5.2.svg
+23.5.3,11,$d_a/d_a(0)$,$d_{\mathrm{a}}/d_{\mathrm{a}}(0)$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_23.5.3.svg,figures/edition/Fig_23.5.3.svg
+23.6.1,2,$F_N$,$F_{\mathrm{N}}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_23.6.1.svg,figures/edition/Fig_23.6.1.svg
+23.6.1,3,$h_f$,$h_{\mathrm{f}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_23.6.1.svg,figures/edition/Fig_23.6.1.svg
+23.6.1,14,$\mu_f$,$\mu_{\mathrm{f}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_23.6.1.svg,figures/edition/Fig_23.6.1.svg
+24.1.1,1,$U_c/h=|\dot\gamma|$,$U_{\mathrm{c}}/h=|\dot\gamma|$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_24.1.1.svg,figures/edition/Fig_24.1.1.svg
+24.1.1,7,$t_c=1/\omega$,$t_{\mathrm{c}}=1/\omega$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_24.1.1.svg,figures/edition/Fig_24.1.1.svg
+24.1.1,8,$q_c=\omega\gamma_0$,$q_{\mathrm{c}}=\omega\gamma_0$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_24.1.1.svg,figures/edition/Fig_24.1.1.svg
+24.1.2,32,$\rho\omega h^2/\eta_c$,$\rho\omega h^2/\eta_{\mathrm{c}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_24.1.2.svg,figures/edition/Fig_24.1.2.svg
+24.2.2,16,-sin(2π·3t),$-\sin(2\pi\cdot3t)$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_24.2.2.svg,figures/edition/Fig_24.2.2.svg
+24.3.3,10,Data,Data,掲載時の文字サイズ,figures/before-label-review/Fig_24.3.3.svg,figures/edition/Fig_24.3.3.svg
+24.3.3,11,α=0,$\alpha=0$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_24.3.3.svg,figures/edition/Fig_24.3.3.svg
+24.3.3,12,α=30,$\alpha=30$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_24.3.3.svg,figures/edition/Fig_24.3.3.svg
+24.3.3,13,α=3000,$\alpha=3000$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_24.3.3.svg,figures/edition/Fig_24.3.3.svg
+24.3.3,42,α=0,$\alpha=0$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_24.3.3.svg,figures/edition/Fig_24.3.3.svg
+24.3.3,43,α=30,$\alpha=30$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_24.3.3.svg,figures/edition/Fig_24.3.3.svg
+24.3.3,44,α=3000,$\alpha=3000$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_24.3.3.svg,figures/edition/Fig_24.3.3.svg
+24.3.3,45,True,True,掲載時の文字サイズ,figures/before-label-review/Fig_24.3.3.svg,figures/edition/Fig_24.3.3.svg
+24.4.1,12,Full data,Full data,掲載時の文字サイズ,figures/before-label-review/Fig_24.4.1.svg,figures/edition/Fig_24.4.1.svg
+24.4.1,13,Low band,Low band,掲載時の文字サイズ,figures/before-label-review/Fig_24.4.1.svg,figures/edition/Fig_24.4.1.svg
+24.4.1,14,Full fit,Full fit,掲載時の文字サイズ,figures/before-label-review/Fig_24.4.1.svg,figures/edition/Fig_24.4.1.svg
+24.4.1,15,Low-band fit,Low-band fit,掲載時の文字サイズ,figures/before-label-review/Fig_24.4.1.svg,figures/edition/Fig_24.4.1.svg
+24.4.1,39,Full fit,Full fit,掲載時の文字サイズ,figures/before-label-review/Fig_24.4.1.svg,figures/edition/Fig_24.4.1.svg
+24.4.1,40,Low-band fit,Low-band fit,掲載時の文字サイズ,figures/before-label-review/Fig_24.4.1.svg,figures/edition/Fig_24.4.1.svg
+24.4.1,41,Validation,Validation,掲載時の文字サイズ,figures/before-label-review/Fig_24.4.1.svg,figures/edition/Fig_24.4.1.svg
+24.4.3,12,G',$G'$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_24.4.3.svg,figures/edition/Fig_24.4.3.svg
+24.4.3,13,G'',$G''$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_24.4.3.svg,figures/edition/Fig_24.4.3.svg
+24.5.1,16,G',$G'$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_24.5.1.svg,figures/edition/Fig_24.5.1.svg
+24.5.1,17,G'',$G''$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_24.5.1.svg,figures/edition/Fig_24.5.1.svg
+24.5.1,27,Preserved synthetic CSV,Synthetic data,制作過程を指す表現を削り，合成データの区別を維持／掲載時の文字サイズ,figures/before-label-review/Fig_24.5.1.svg,figures/edition/Fig_24.5.1.svg
+25.1.3,33,One mode G',One mode $G'$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_25.1.3.svg,figures/edition/Fig_25.1.3.svg
+25.1.3,34,One mode G'',One mode $G''$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_25.1.3.svg,figures/edition/Fig_25.1.3.svg
+25.1.3,35,Two modes G',Two modes $G'$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_25.1.3.svg,figures/edition/Fig_25.1.3.svg
+25.1.3,36,Two modes G'',Two modes $G''$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_25.1.3.svg,figures/edition/Fig_25.1.3.svg
+25.2.2,8,"$R_g/R_{g,0}$","$R_{\mathrm{g}}/R_{\mathrm{g},0}$",本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_25.2.2.svg,figures/edition/Fig_25.2.2.svg
+25.2.3,16,$\eta_{sp}/c$ [m$^3$/kg],$\eta_{\mathrm{sp}}/c$ [m$^3$/kg],数学変数・添字・演算子の書体,figures/before-label-review/Fig_25.2.3.svg,figures/edition/Fig_25.2.3.svg
+25.2.3,18,$k_H=0$,$k_{\mathrm{H}}=0$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_25.2.3.svg,figures/edition/Fig_25.2.3.svg
+25.2.3,19,$k_H=0.4$,$k_{\mathrm{H}}=0.4$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_25.2.3.svg,figures/edition/Fig_25.2.3.svg
+25.2.3,20,$k_H=0.8$,$k_{\mathrm{H}}=0.8$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_25.2.3.svg,figures/edition/Fig_25.2.3.svg
+25.3.1,12,p=1,$p=1$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_25.3.1.svg,figures/edition/Fig_25.3.1.svg
+25.3.1,13,p=2,$p=2$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_25.3.1.svg,figures/edition/Fig_25.3.1.svg
+25.3.1,14,p=3,$p=3$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_25.3.1.svg,figures/edition/Fig_25.3.1.svg
+25.3.1,17,Mode p,Mode $p$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_25.3.1.svg,figures/edition/Fig_25.3.1.svg
+25.3.2,4,Mode p,Mode $p$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_25.3.2.svg,figures/edition/Fig_25.3.2.svg
+25.3.2,22,$G/G_b$,$G/G_{\mathrm{b}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_25.3.2.svg,figures/edition/Fig_25.3.2.svg
+25.3.3,8,$t/\tau_d$,$t/\tau_{\mathrm{d}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_25.3.3.svg,figures/edition/Fig_25.3.3.svg
+25.4.1,3,$M_c/M_0$,$M_{\mathrm{c}}/M_0$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_25.4.1.svg,figures/edition/Fig_25.4.1.svg
+25.4.2,11,$\eta_E^+$ [Pa s],$\eta_{\mathrm{E}}^+$ [Pa s],数学変数・添字・演算子の書体,figures/before-label-review/Fig_25.4.2.svg,figures/edition/Fig_25.4.2.svg
+25.4.2,28,"$\mathrm{tr}\,A_c$","$\mathrm{tr}\,\mathbf{A}_{\mathrm{c}}$",ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_25.4.2.svg,figures/edition/Fig_25.4.2.svg
+25.4.3,4,Orientation: $k\tau_d$     Chain stretch: $k\tau_R$,Orientation: $k\tau_{\mathrm{d}}$     Chain stretch: $k\tau_{\mathrm{R}}$,本文で定義した識別用の添字を立体にする,figures/before-label-review/Fig_25.4.3.svg,figures/edition/Fig_25.4.3.svg
+25.5.1,14,$\sigma_{13}/G_s$,$\sigma_{13}/G_{\mathrm{s}}$,本文で定義した識別用の添字を立体にする／掲載時の文字サイズ,figures/before-label-review/Fig_25.5.1.svg,figures/edition/Fig_25.5.1.svg
+25.5.1,15,$N_1/G_s$,$N_1/G_{\mathrm{s}}$,本文で定義した識別用の添字を立体にする／掲載時の文字サイズ,figures/before-label-review/Fig_25.5.1.svg,figures/edition/Fig_25.5.1.svg
+26.1.1,4,"Schematic, not scale","Schematic, not to scale",尺度を明示する英語注記／掲載時の文字サイズ,figures/before-label-review/Fig_26.1.1.svg,figures/edition/Fig_26.1.1.svg
+26.1.2,6,10^-6,$10^{-6}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.1.2.svg,figures/edition/Fig_26.1.2.svg
+26.1.2,7,10^-3,$10^{-3}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.1.2.svg,figures/edition/Fig_26.1.2.svg
+26.1.2,8,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.1.2.svg,figures/edition/Fig_26.1.2.svg
+26.1.2,9,10^3,$10^{3}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.1.2.svg,figures/edition/Fig_26.1.2.svg
+26.1.2,10,10^6,$10^{6}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.1.2.svg,figures/edition/Fig_26.1.2.svg
+26.1.3,12,U / kBT,$U/(k_{\mathrm{B}}T)$,規格化の分母を明示,figures/before-label-review/Fig_26.1.3.svg,figures/edition/Fig_26.1.3.svg
+26.2.2,8,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.2.2.svg,figures/edition/Fig_26.2.2.svg
+26.2.2,9,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.2.2.svg,figures/edition/Fig_26.2.2.svg
+26.2.2,10,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.2.2.svg,figures/edition/Fig_26.2.2.svg
+26.2.2,11,10^3,$10^{3}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.2.2.svg,figures/edition/Fig_26.2.2.svg
+26.2.3,9,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.2.3.svg,figures/edition/Fig_26.2.3.svg
+26.2.3,10,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.2.3.svg,figures/edition/Fig_26.2.3.svg
+26.2.3,11,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.2.3.svg,figures/edition/Fig_26.2.3.svg
+26.2.3,12,10^3,$10^{3}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.2.3.svg,figures/edition/Fig_26.2.3.svg
+26.2.3,15,J = 0.58,$\phi_{\mathrm{m}}=0.58$,Krieger–Dougherty式の限界充填率 φ_m．26.3節の応力依存の φ_J と区別／掲載時の文字サイズ,figures/before-label-review/Fig_26.2.3.svg,figures/edition/Fig_26.2.3.svg
+26.2.3,16,J = 0.64,$\phi_{\mathrm{m}}=0.64$,Krieger–Dougherty式の限界充填率 φ_m．26.3節の応力依存の φ_J と区別／掲載時の文字サイズ,figures/before-label-review/Fig_26.2.3.svg,figures/edition/Fig_26.2.3.svg
+26.2.3,17,J = 0.70,$\phi_{\mathrm{m}}=0.70$,Krieger–Dougherty式の限界充填率 φ_m．26.3節の応力依存の φ_J と区別／掲載時の文字サイズ,figures/before-label-review/Fig_26.2.3.svg,figures/edition/Fig_26.2.3.svg
+26.3.2,1,10^-2,$10^{-2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.3.2.svg,figures/edition/Fig_26.3.2.svg
+26.3.2,2,10^-1,$10^{-1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.3.2.svg,figures/edition/Fig_26.3.2.svg
+26.3.2,3,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.3.2.svg,figures/edition/Fig_26.3.2.svg
+26.3.2,4,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.3.2.svg,figures/edition/Fig_26.3.2.svg
+26.3.2,5,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.3.2.svg,figures/edition/Fig_26.3.2.svg
+26.3.2,14,f,$f$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_26.3.2.svg,figures/edition/Fig_26.3.2.svg
+26.3.2,15,φJ,$\phi_{\mathrm{J}}$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_26.3.2.svg,figures/edition/Fig_26.3.2.svg
+26.3.3,1,10^-5,$10^{-5}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.3.3.svg,figures/edition/Fig_26.3.3.svg
+26.3.3,2,10^-4,$10^{-4}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.3.3.svg,figures/edition/Fig_26.3.3.svg
+26.3.3,3,10^-3,$10^{-3}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.3.3.svg,figures/edition/Fig_26.3.3.svg
+26.3.3,4,10^-2,$10^{-2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.3.3.svg,figures/edition/Fig_26.3.3.svg
+26.3.3,5,10^-1,$10^{-1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.3.3.svg,figures/edition/Fig_26.3.3.svg
+26.3.3,6,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.3.3.svg,figures/edition/Fig_26.3.3.svg
+26.3.3,7,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.3.3.svg,figures/edition/Fig_26.3.3.svg
+26.3.3,8,10^-2,$10^{-2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.3.3.svg,figures/edition/Fig_26.3.3.svg
+26.3.3,9,10^-1,$10^{-1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.3.3.svg,figures/edition/Fig_26.3.3.svg
+26.3.3,10,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.3.3.svg,figures/edition/Fig_26.3.3.svg
+26.3.3,11,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.3.3.svg,figures/edition/Fig_26.3.3.svg
+26.3.3,12,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.3.3.svg,figures/edition/Fig_26.3.3.svg
+26.3.3,15,φ = 0.49,$\phi=0.49$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_26.3.3.svg,figures/edition/Fig_26.3.3.svg
+26.3.3,16,φ = 0.55,$\phi=0.55$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_26.3.3.svg,figures/edition/Fig_26.3.3.svg
+26.3.3,17,φ = 0.558,$\phi=0.558$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_26.3.3.svg,figures/edition/Fig_26.3.3.svg
+26.4.1,1,Prolate (rₐ > 1),Prolate ($r_{\mathrm{a}}>1$),ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_26.4.1.svg,figures/edition/Fig_26.4.1.svg
+26.4.1,2,p,$\mathbf{p}$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_26.4.1.svg,figures/edition/Fig_26.4.1.svg
+26.4.1,4,Sphere (rₐ = 1),Sphere ($r_{\mathrm{a}}=1$),ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_26.4.1.svg,figures/edition/Fig_26.4.1.svg
+26.4.1,5,p,$\mathbf{p}$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_26.4.1.svg,figures/edition/Fig_26.4.1.svg
+26.4.1,7,Oblate (rₐ < 1),Oblate ($r_{\mathrm{a}}<1$),ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_26.4.1.svg,figures/edition/Fig_26.4.1.svg
+26.4.1,8,p,$\mathbf{p}$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_26.4.1.svg,figures/edition/Fig_26.4.1.svg
+26.4.2,13,rₐ = 1,$r_{\mathrm{a}}=1$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_26.4.2.svg,figures/edition/Fig_26.4.2.svg
+26.4.2,14,rₐ = 3,$r_{\mathrm{a}}=3$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_26.4.2.svg,figures/edition/Fig_26.4.2.svg
+26.4.2,15,rₐ = 10,$r_{\mathrm{a}}=10$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_26.4.2.svg,figures/edition/Fig_26.4.2.svg
+26.4.3,12,Relative viscosity; Np = 5,"Relative viscosity, $N_{\mathrm{p}}=5$",数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.4.3.svg,figures/edition/Fig_26.4.3.svg
+26.5.1,5,10^-4,$10^{-4}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.5.1.svg,figures/edition/Fig_26.5.1.svg
+26.5.1,6,10^-2,$10^{-2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.5.1.svg,figures/edition/Fig_26.5.1.svg
+26.5.1,7,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.5.1.svg,figures/edition/Fig_26.5.1.svg
+26.5.1,8,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.5.1.svg,figures/edition/Fig_26.5.1.svg
+26.5.3,1,10^-2,$10^{-2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.5.3.svg,figures/edition/Fig_26.5.3.svg
+26.5.3,2,10^-1,$10^{-1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.5.3.svg,figures/edition/Fig_26.5.3.svg
+26.5.3,3,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.5.3.svg,figures/edition/Fig_26.5.3.svg
+26.5.3,4,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.5.3.svg,figures/edition/Fig_26.5.3.svg
+26.5.3,5,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.5.3.svg,figures/edition/Fig_26.5.3.svg
+26.5.3,6,10^3,$10^{3}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.5.3.svg,figures/edition/Fig_26.5.3.svg
+26.5.3,7,10^-6,$10^{-6}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.5.3.svg,figures/edition/Fig_26.5.3.svg
+26.5.3,8,10^-4,$10^{-4}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.5.3.svg,figures/edition/Fig_26.5.3.svg
+26.5.3,9,10^-2,$10^{-2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.5.3.svg,figures/edition/Fig_26.5.3.svg
+26.5.3,10,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_26.5.3.svg,figures/edition/Fig_26.5.3.svg
+27.1.2,12,Effective chain density [10^23 / m³],"Effective chain density [$10^{23}\,\mathrm{m}^{-3}$]",数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.1.2.svg,figures/edition/Fig_27.1.2.svg
+27.1.2,15,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_27.1.2.svg,figures/edition/Fig_27.1.2.svg
+27.1.3,17,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_27.1.3.svg,figures/edition/Fig_27.1.3.svg
+27.2.1,1,10^-2,$10^{-2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.1.svg,figures/edition/Fig_27.2.1.svg
+27.2.1,2,10^-1,$10^{-1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.1.svg,figures/edition/Fig_27.2.1.svg
+27.2.1,3,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.1.svg,figures/edition/Fig_27.2.1.svg
+27.2.1,4,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.1.svg,figures/edition/Fig_27.2.1.svg
+27.2.1,5,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.1.svg,figures/edition/Fig_27.2.1.svg
+27.2.1,6,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.1.svg,figures/edition/Fig_27.2.1.svg
+27.2.1,7,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.1.svg,figures/edition/Fig_27.2.1.svg
+27.2.1,8,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.1.svg,figures/edition/Fig_27.2.1.svg
+27.2.1,9,10^3,$10^{3}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.1.svg,figures/edition/Fig_27.2.1.svg
+27.2.1,12,n = 0.3,$n=0.3$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_27.2.1.svg,figures/edition/Fig_27.2.1.svg
+27.2.1,13,n = 0.5,$n=0.5$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_27.2.1.svg,figures/edition/Fig_27.2.1.svg
+27.2.1,14,n = 0.7,$n=0.7$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_27.2.1.svg,figures/edition/Fig_27.2.1.svg
+27.2.1,15,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_27.2.1.svg,figures/edition/Fig_27.2.1.svg
+27.2.2,1,10^-2,$10^{-2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.2.svg,figures/edition/Fig_27.2.2.svg
+27.2.2,2,10^-1,$10^{-1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.2.svg,figures/edition/Fig_27.2.2.svg
+27.2.2,3,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.2.svg,figures/edition/Fig_27.2.2.svg
+27.2.2,4,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.2.svg,figures/edition/Fig_27.2.2.svg
+27.2.2,5,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.2.svg,figures/edition/Fig_27.2.2.svg
+27.2.2,6,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.2.svg,figures/edition/Fig_27.2.2.svg
+27.2.2,7,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.2.svg,figures/edition/Fig_27.2.2.svg
+27.2.2,8,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.2.svg,figures/edition/Fig_27.2.2.svg
+27.2.2,9,10^3,$10^{3}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.2.svg,figures/edition/Fig_27.2.2.svg
+27.2.2,10,10^4,$10^{4}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.2.svg,figures/edition/Fig_27.2.2.svg
+27.2.2,13,n=0.3 G',"$n=0.3$, $G'$",数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_27.2.2.svg,figures/edition/Fig_27.2.2.svg
+27.2.2,14,n=0.3 G'',"$n=0.3$, $G''$",数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_27.2.2.svg,figures/edition/Fig_27.2.2.svg
+27.2.2,15,n=0.5 G',"$n=0.5$, $G'$",数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_27.2.2.svg,figures/edition/Fig_27.2.2.svg
+27.2.2,16,n=0.5 G'',"$n=0.5$, $G''$",数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_27.2.2.svg,figures/edition/Fig_27.2.2.svg
+27.2.2,17,n=0.7 G',"$n=0.7$, $G'$",数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_27.2.2.svg,figures/edition/Fig_27.2.2.svg
+27.2.2,18,n=0.7 G'',"$n=0.7$, $G''$",数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_27.2.2.svg,figures/edition/Fig_27.2.2.svg
+27.2.2,19,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_27.2.2.svg,figures/edition/Fig_27.2.2.svg
+27.2.3,1,10^-2,$10^{-2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.3.svg,figures/edition/Fig_27.2.3.svg
+27.2.3,2,10^-1,$10^{-1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.3.svg,figures/edition/Fig_27.2.3.svg
+27.2.3,3,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.3.svg,figures/edition/Fig_27.2.3.svg
+27.2.3,4,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.3.svg,figures/edition/Fig_27.2.3.svg
+27.2.3,5,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.3.svg,figures/edition/Fig_27.2.3.svg
+27.2.3,6,10^-2,$10^{-2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.3.svg,figures/edition/Fig_27.2.3.svg
+27.2.3,7,10^-1,$10^{-1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.3.svg,figures/edition/Fig_27.2.3.svg
+27.2.3,8,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.3.svg,figures/edition/Fig_27.2.3.svg
+27.2.3,9,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.3.svg,figures/edition/Fig_27.2.3.svg
+27.2.3,10,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.2.3.svg,figures/edition/Fig_27.2.3.svg
+27.2.3,13,n = 0.3,$n=0.3$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_27.2.3.svg,figures/edition/Fig_27.2.3.svg
+27.2.3,14,n = 0.5,$n=0.5$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_27.2.3.svg,figures/edition/Fig_27.2.3.svg
+27.2.3,15,n = 0.7,$n=0.7$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_27.2.3.svg,figures/edition/Fig_27.2.3.svg
+27.2.3,17,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_27.2.3.svg,figures/edition/Fig_27.2.3.svg
+27.3.2,14,tw = 0 s,$t_{\mathrm{w}}=0$ s,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_27.3.2.svg,figures/edition/Fig_27.3.2.svg
+27.3.2,15,tw = 10 s,$t_{\mathrm{w}}=10$ s,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_27.3.2.svg,figures/edition/Fig_27.3.2.svg
+27.3.2,16,tw = 100 s,$t_{\mathrm{w}}=100$ s,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_27.3.2.svg,figures/edition/Fig_27.3.2.svg
+27.3.2,17,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_27.3.2.svg,figures/edition/Fig_27.3.2.svg
+27.3.3,14,G / G0,$G/G_0$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.3.3.svg,figures/edition/Fig_27.3.3.svg
+27.3.3,17,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_27.3.3.svg,figures/edition/Fig_27.3.3.svg
+27.4.1,14,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_27.4.1.svg,figures/edition/Fig_27.4.1.svg
+27.4.2,12,Gap position / H,Gap position / $H$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.4.2.svg,figures/edition/Fig_27.4.2.svg
+27.4.2,16,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_27.4.2.svg,figures/edition/Fig_27.4.2.svg
+27.4.3,11,Gap position / H,Gap position / $H$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.4.3.svg,figures/edition/Fig_27.4.3.svg
+27.4.3,13,H/xi = 2,$H/\xi=2$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_27.4.3.svg,figures/edition/Fig_27.4.3.svg
+27.4.3,14,H/xi = 6,$H/\xi=6$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_27.4.3.svg,figures/edition/Fig_27.4.3.svg
+27.4.3,15,H/xi = 20,$H/\xi=20$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_27.4.3.svg,figures/edition/Fig_27.4.3.svg
+27.4.3,16,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_27.4.3.svg,figures/edition/Fig_27.4.3.svg
+27.5.1,5,Pore water,Pore water,掲載時の配置／位置調整,figures/before-label-review/Fig_27.5.1.svg,figures/edition/Fig_27.5.1.svg
+27.5.2,15,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_27.5.2.svg,figures/edition/Fig_27.5.2.svg
+27.5.3,1,10^-3,$10^{-3}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.5.3.svg,figures/edition/Fig_27.5.3.svg
+27.5.3,2,10^-2,$10^{-2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.5.3.svg,figures/edition/Fig_27.5.3.svg
+27.5.3,3,10^-1,$10^{-1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.5.3.svg,figures/edition/Fig_27.5.3.svg
+27.5.3,4,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.5.3.svg,figures/edition/Fig_27.5.3.svg
+27.5.3,5,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.5.3.svg,figures/edition/Fig_27.5.3.svg
+27.5.3,6,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_27.5.3.svg,figures/edition/Fig_27.5.3.svg
+27.5.3,14,H = 1 mm,$H=1$ mm,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_27.5.3.svg,figures/edition/Fig_27.5.3.svg
+27.5.3,15,H = 5 mm,$H=5$ mm,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_27.5.3.svg,figures/edition/Fig_27.5.3.svg
+27.5.3,16,H = 10 mm,$H=10$ mm,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_27.5.3.svg,figures/edition/Fig_27.5.3.svg
+27.5.3,17,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_27.5.3.svg,figures/edition/Fig_27.5.3.svg
+28.1.1,1,a,$a$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_28.1.1.svg,figures/edition/Fig_28.1.1.svg
+28.1.1,2,n,$\mathbf{n}$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_28.1.1.svg,figures/edition/Fig_28.1.1.svg
+28.1.1,3,t,$\mathbf{t}$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_28.1.1.svg,figures/edition/Fig_28.1.1.svg
+28.1.1,6,Curvature of sphere: 2/a,Curvature of sphere: $2/a$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_28.1.1.svg,figures/edition/Fig_28.1.1.svg
+28.1.1,7,Tangential projector: I − nn,Tangential projector: $\mathbf{I}-\mathbf{n}\otimes\mathbf{n}$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_28.1.1.svg,figures/edition/Fig_28.1.1.svg
+28.1.2,1,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.1.2.svg,figures/edition/Fig_28.1.2.svg
+28.1.2,2,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.1.2.svg,figures/edition/Fig_28.1.2.svg
+28.1.2,3,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.1.2.svg,figures/edition/Fig_28.1.2.svg
+28.1.2,4,10^3,$10^{3}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.1.2.svg,figures/edition/Fig_28.1.2.svg
+28.1.2,5,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.1.2.svg,figures/edition/Fig_28.1.2.svg
+28.1.2,6,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.1.2.svg,figures/edition/Fig_28.1.2.svg
+28.1.2,7,10^3,$10^{3}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.1.2.svg,figures/edition/Fig_28.1.2.svg
+28.1.2,8,10^4,$10^{4}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.1.2.svg,figures/edition/Fig_28.1.2.svg
+28.1.2,9,10^5,$10^{5}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.1.2.svg,figures/edition/Fig_28.1.2.svg
+28.1.2,14,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_28.1.2.svg,figures/edition/Fig_28.1.2.svg
+28.2.1,1,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.2.1.svg,figures/edition/Fig_28.2.1.svg
+28.2.1,2,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.2.1.svg,figures/edition/Fig_28.2.1.svg
+28.2.1,3,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.2.1.svg,figures/edition/Fig_28.2.1.svg
+28.2.1,4,10^3,$10^{3}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.2.1.svg,figures/edition/Fig_28.2.1.svg
+28.2.1,5,10^-5,$10^{-5}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.2.1.svg,figures/edition/Fig_28.2.1.svg
+28.2.1,6,10^-4,$10^{-4}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.2.1.svg,figures/edition/Fig_28.2.1.svg
+28.2.1,7,10^-3,$10^{-3}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.2.1.svg,figures/edition/Fig_28.2.1.svg
+28.2.1,8,10^-2,$10^{-2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.2.1.svg,figures/edition/Fig_28.2.1.svg
+28.2.1,9,10^-1,$10^{-1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.2.1.svg,figures/edition/Fig_28.2.1.svg
+28.2.1,10,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.2.1.svg,figures/edition/Fig_28.2.1.svg
+28.2.1,11,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.2.1.svg,figures/edition/Fig_28.2.1.svg
+28.2.1,14,rate 1/s,"rate $1\,\mathrm{s}^{-1}$",数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_28.2.1.svg,figures/edition/Fig_28.2.1.svg
+28.2.1,15,rate 10/s,"rate $10\,\mathrm{s}^{-1}$",数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_28.2.1.svg,figures/edition/Fig_28.2.1.svg
+28.2.1,16,rate 100/s,"rate $100\,\mathrm{s}^{-1}$",数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_28.2.1.svg,figures/edition/Fig_28.2.1.svg
+28.2.1,17,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_28.2.1.svg,figures/edition/Fig_28.2.1.svg
+28.2.2,15,m = 0.1,$m=0.1$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_28.2.2.svg,figures/edition/Fig_28.2.2.svg
+28.2.2,16,m = 1,$m=1$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_28.2.2.svg,figures/edition/Fig_28.2.2.svg
+28.2.2,17,m = 10,$m=10$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_28.2.2.svg,figures/edition/Fig_28.2.2.svg
+28.2.2,18,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_28.2.2.svg,figures/edition/Fig_28.2.2.svg
+28.3.1,1,10^-3,$10^{-3}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.3.1.svg,figures/edition/Fig_28.3.1.svg
+28.3.1,2,10^-2,$10^{-2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.3.1.svg,figures/edition/Fig_28.3.1.svg
+28.3.1,3,10^-1,$10^{-1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.3.1.svg,figures/edition/Fig_28.3.1.svg
+28.3.1,4,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.3.1.svg,figures/edition/Fig_28.3.1.svg
+28.3.1,5,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.3.1.svg,figures/edition/Fig_28.3.1.svg
+28.3.1,6,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.3.1.svg,figures/edition/Fig_28.3.1.svg
+28.3.1,7,10^3,$10^{3}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.3.1.svg,figures/edition/Fig_28.3.1.svg
+28.3.1,15,Viscosity ratio m,Viscosity ratio $m$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.3.1.svg,figures/edition/Fig_28.3.1.svg
+28.3.1,19,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_28.3.1.svg,figures/edition/Fig_28.3.1.svg
+28.3.2,1,10^-1,$10^{-1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.3.2.svg,figures/edition/Fig_28.3.2.svg
+28.3.2,2,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.3.2.svg,figures/edition/Fig_28.3.2.svg
+28.3.2,3,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.3.2.svg,figures/edition/Fig_28.3.2.svg
+28.3.2,4,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.3.2.svg,figures/edition/Fig_28.3.2.svg
+28.3.2,5,10^3,$10^{3}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.3.2.svg,figures/edition/Fig_28.3.2.svg
+28.3.2,6,10^-3,$10^{-3}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.3.2.svg,figures/edition/Fig_28.3.2.svg
+28.3.2,7,10^-1,$10^{-1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.3.2.svg,figures/edition/Fig_28.3.2.svg
+28.3.2,8,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.3.2.svg,figures/edition/Fig_28.3.2.svg
+28.3.2,9,10^3,$10^{3}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.3.2.svg,figures/edition/Fig_28.3.2.svg
+28.3.2,12,G',$G'$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_28.3.2.svg,figures/edition/Fig_28.3.2.svg
+28.3.2,13,G'',$G''$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_28.3.2.svg,figures/edition/Fig_28.3.2.svg
+28.3.2,14,Matrix G'',Matrix $G''$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_28.3.2.svg,figures/edition/Fig_28.3.2.svg
+28.3.2,15,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_28.3.2.svg,figures/edition/Fig_28.3.2.svg
+28.3.3,14,a = 10 µm,$a=10$ µm,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_28.3.3.svg,figures/edition/Fig_28.3.3.svg
+28.3.3,15,a = 20 µm,$a=20$ µm,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_28.3.3.svg,figures/edition/Fig_28.3.3.svg
+28.3.3,16,a = 50 µm,$a=50$ µm,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_28.3.3.svg,figures/edition/Fig_28.3.3.svg
+28.3.3,17,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_28.3.3.svg,figures/edition/Fig_28.3.3.svg
+28.4.2,13,a = 0.5 mm,$a=0.5$ mm,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_28.4.2.svg,figures/edition/Fig_28.4.2.svg
+28.4.2,14,a = 1 mm,$a=1$ mm,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_28.4.2.svg,figures/edition/Fig_28.4.2.svg
+28.4.2,15,a = 2 mm,$a=2$ mm,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_28.4.2.svg,figures/edition/Fig_28.4.2.svg
+28.4.2,16,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_28.4.2.svg,figures/edition/Fig_28.4.2.svg
+28.5.2,1,10^-2,$10^{-2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.5.2.svg,figures/edition/Fig_28.5.2.svg
+28.5.2,2,10^-1,$10^{-1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.5.2.svg,figures/edition/Fig_28.5.2.svg
+28.5.2,3,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.5.2.svg,figures/edition/Fig_28.5.2.svg
+28.5.2,4,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.5.2.svg,figures/edition/Fig_28.5.2.svg
+28.5.2,5,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.5.2.svg,figures/edition/Fig_28.5.2.svg
+28.5.2,15,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_28.5.2.svg,figures/edition/Fig_28.5.2.svg
+28.5.3,1,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.5.3.svg,figures/edition/Fig_28.5.3.svg
+28.5.3,2,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.5.3.svg,figures/edition/Fig_28.5.3.svg
+28.5.3,3,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.5.3.svg,figures/edition/Fig_28.5.3.svg
+28.5.3,4,10^-15,$10^{-15}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.5.3.svg,figures/edition/Fig_28.5.3.svg
+28.5.3,5,10^-13,$10^{-13}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.5.3.svg,figures/edition/Fig_28.5.3.svg
+28.5.3,6,10^-11,$10^{-11}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.5.3.svg,figures/edition/Fig_28.5.3.svg
+28.5.3,7,10^-9,$10^{-9}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_28.5.3.svg,figures/edition/Fig_28.5.3.svg
+28.5.3,11,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_28.5.3.svg,figures/edition/Fig_28.5.3.svg
+29.1.2,1,10^-2,$10^{-2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_29.1.2.svg,figures/edition/Fig_29.1.2.svg
+29.1.2,2,10^-1,$10^{-1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_29.1.2.svg,figures/edition/Fig_29.1.2.svg
+29.1.2,3,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_29.1.2.svg,figures/edition/Fig_29.1.2.svg
+29.1.2,4,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_29.1.2.svg,figures/edition/Fig_29.1.2.svg
+29.1.2,5,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_29.1.2.svg,figures/edition/Fig_29.1.2.svg
+29.1.2,6,10^3,$10^{3}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_29.1.2.svg,figures/edition/Fig_29.1.2.svg
+29.1.2,13,eta0 = 0.02,$\eta_0=0.02$ Pa s,本文・図説で定義した凡例量の単位を明記／掲載時の文字サイズ,figures/before-label-review/Fig_29.1.2.svg,figures/edition/Fig_29.1.2.svg
+29.1.2,14,eta0 = 0.06,$\eta_0=0.06$ Pa s,本文・図説で定義した凡例量の単位を明記／掲載時の文字サイズ,figures/before-label-review/Fig_29.1.2.svg,figures/edition/Fig_29.1.2.svg
+29.1.2,15,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_29.1.2.svg,figures/edition/Fig_29.1.2.svg
+29.1.3,13,Radial position r/R,Radial position $r/R$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_29.1.3.svg,figures/edition/Fig_29.1.3.svg
+29.1.3,15,b/R = 0.6,$b/R=0.6$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_29.1.3.svg,figures/edition/Fig_29.1.3.svg
+29.1.3,16,b/R = 0.8,$b/R=0.8$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_29.1.3.svg,figures/edition/Fig_29.1.3.svg
+29.1.3,17,b/R = 1,$b/R=1$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_29.1.3.svg,figures/edition/Fig_29.1.3.svg
+29.1.3,18,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_29.1.3.svg,figures/edition/Fig_29.1.3.svg
+29.2.2,1,10^-2,$10^{-2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_29.2.2.svg,figures/edition/Fig_29.2.2.svg
+29.2.2,2,10^-1,$10^{-1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_29.2.2.svg,figures/edition/Fig_29.2.2.svg
+29.2.2,3,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_29.2.2.svg,figures/edition/Fig_29.2.2.svg
+29.2.2,4,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_29.2.2.svg,figures/edition/Fig_29.2.2.svg
+29.2.2,5,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_29.2.2.svg,figures/edition/Fig_29.2.2.svg
+29.2.2,6,10^-1,$10^{-1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_29.2.2.svg,figures/edition/Fig_29.2.2.svg
+29.2.2,7,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_29.2.2.svg,figures/edition/Fig_29.2.2.svg
+29.2.2,8,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_29.2.2.svg,figures/edition/Fig_29.2.2.svg
+29.2.2,9,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_29.2.2.svg,figures/edition/Fig_29.2.2.svg
+29.2.2,10,10^3,$10^{3}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_29.2.2.svg,figures/edition/Fig_29.2.2.svg
+29.2.2,11,10^4,$10^{4}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_29.2.2.svg,figures/edition/Fig_29.2.2.svg
+29.2.2,16,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_29.2.2.svg,figures/edition/Fig_29.2.2.svg
+29.3.1,3,Motor,Motor,掲載時の配置／位置調整,figures/before-label-review/Fig_29.3.1.svg,figures/edition/Fig_29.3.1.svg
+29.3.2,2,p,$\mathbf{p}$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_29.3.2.svg,figures/edition/Fig_29.3.2.svg
+29.3.2,3,zeta > 0,$\zeta>0$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_29.3.2.svg,figures/edition/Fig_29.3.2.svg
+29.3.2,5,p,$\mathbf{p}$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_29.3.2.svg,figures/edition/Fig_29.3.2.svg
+29.3.2,6,zeta < 0,$\zeta<0$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_29.3.2.svg,figures/edition/Fig_29.3.2.svg
+29.3.3,13,Q13,"$Q_{\mathrm{ord},13}$",秩序テンソルと能動応力の成分を式（29.3.1，29.3.2）と対応／掲載時の文字サイズ,figures/before-label-review/Fig_29.3.3.svg,figures/edition/Fig_29.3.3.svg
+29.3.3,14,Stress / zeta,"$\tau_{\mathrm{act},13}/\zeta$",秩序テンソルと能動応力の成分を式（29.3.1，29.3.2）と対応／掲載時の文字サイズ,figures/before-label-review/Fig_29.3.3.svg,figures/edition/Fig_29.3.3.svg
+29.3.3,15,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_29.3.3.svg,figures/edition/Fig_29.3.3.svg
+29.4.2,13,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_29.4.2.svg,figures/edition/Fig_29.4.2.svg
+29.4.3,15,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_29.4.3.svg,figures/edition/Fig_29.4.3.svg
+29.5.2,1,10^-2,$10^{-2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_29.5.2.svg,figures/edition/Fig_29.5.2.svg
+29.5.2,2,10^-1,$10^{-1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_29.5.2.svg,figures/edition/Fig_29.5.2.svg
+29.5.2,3,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_29.5.2.svg,figures/edition/Fig_29.5.2.svg
+29.5.2,4,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_29.5.2.svg,figures/edition/Fig_29.5.2.svg
+29.5.2,5,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_29.5.2.svg,figures/edition/Fig_29.5.2.svg
+29.5.2,12,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_29.5.2.svg,figures/edition/Fig_29.5.2.svg
+30.2.2,13,n = 0.5,$n=0.5$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_30.2.2.svg,figures/edition/Fig_30.2.2.svg
+30.2.2,14,n = 1,$n=1$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_30.2.2.svg,figures/edition/Fig_30.2.2.svg
+30.2.2,15,n = 2,$n=2$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_30.2.2.svg,figures/edition/Fig_30.2.2.svg
+30.2.2,16,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_30.2.2.svg,figures/edition/Fig_30.2.2.svg
+30.2.3,7,10^-5,$10^{-5}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_30.2.3.svg,figures/edition/Fig_30.2.3.svg
+30.2.3,8,10^-4,$10^{-4}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_30.2.3.svg,figures/edition/Fig_30.2.3.svg
+30.2.3,9,10^-3,$10^{-3}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_30.2.3.svg,figures/edition/Fig_30.2.3.svg
+30.2.3,10,10^-2,$10^{-2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_30.2.3.svg,figures/edition/Fig_30.2.3.svg
+30.2.3,13,n = 0.5,$n=0.5$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_30.2.3.svg,figures/edition/Fig_30.2.3.svg
+30.2.3,14,n = 1,$n=1$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_30.2.3.svg,figures/edition/Fig_30.2.3.svg
+30.2.3,15,n = 2,$n=2$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_30.2.3.svg,figures/edition/Fig_30.2.3.svg
+30.2.3,16,N^-2,$N^{-2}$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_30.2.3.svg,figures/edition/Fig_30.2.3.svg
+30.2.3,17,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_30.2.3.svg,figures/edition/Fig_30.2.3.svg
+30.3.1,1,10^-2,$10^{-2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_30.3.1.svg,figures/edition/Fig_30.3.1.svg
+30.3.1,2,10^-1,$10^{-1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_30.3.1.svg,figures/edition/Fig_30.3.1.svg
+30.3.1,3,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_30.3.1.svg,figures/edition/Fig_30.3.1.svg
+30.3.1,4,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_30.3.1.svg,figures/edition/Fig_30.3.1.svg
+30.3.1,5,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_30.3.1.svg,figures/edition/Fig_30.3.1.svg
+30.3.1,6,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_30.3.1.svg,figures/edition/Fig_30.3.1.svg
+30.3.1,7,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_30.3.1.svg,figures/edition/Fig_30.3.1.svg
+30.3.1,8,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_30.3.1.svg,figures/edition/Fig_30.3.1.svg
+30.3.1,9,10^3,$10^{3}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_30.3.1.svg,figures/edition/Fig_30.3.1.svg
+30.3.1,10,10^4,$10^{4}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_30.3.1.svg,figures/edition/Fig_30.3.1.svg
+30.3.1,16,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_30.3.1.svg,figures/edition/Fig_30.3.1.svg
+30.3.2,12,"A_c,11","$A_{\mathrm{c},11}$",数学変数・添字・演算子の書体,figures/before-label-review/Fig_30.3.2.svg,figures/edition/Fig_30.3.2.svg
+30.3.2,13,Wi = 0.25,$\mathrm{Wi}=0.25$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_30.3.2.svg,figures/edition/Fig_30.3.2.svg
+30.3.2,14,Wi = 0.5,$\mathrm{Wi}=0.5$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_30.3.2.svg,figures/edition/Fig_30.3.2.svg
+30.3.2,15,Wi = 0.75,$\mathrm{Wi}=0.75$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_30.3.2.svg,figures/edition/Fig_30.3.2.svg
+30.3.2,16,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_30.3.2.svg,figures/edition/Fig_30.3.2.svg
+30.3.3,13,Positive eigenvalue a,Positive eigenvalue $a$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_30.3.3.svg,figures/edition/Fig_30.3.3.svg
+30.3.3,15,ln(a),$\ln(a)$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_30.3.3.svg,figures/edition/Fig_30.3.3.svg
+30.3.3,16,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_30.3.3.svg,figures/edition/Fig_30.3.3.svg
+30.4.2,4,10^-1,$10^{-1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_30.4.2.svg,figures/edition/Fig_30.4.2.svg
+30.4.2,5,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_30.4.2.svg,figures/edition/Fig_30.4.2.svg
+30.4.2,6,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_30.4.2.svg,figures/edition/Fig_30.4.2.svg
+30.4.2,7,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_30.4.2.svg,figures/edition/Fig_30.4.2.svg
+30.4.2,10,n = 0.5,$n=0.5$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_30.4.2.svg,figures/edition/Fig_30.4.2.svg
+30.4.2,11,n = 1,$n=1$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_30.4.2.svg,figures/edition/Fig_30.4.2.svg
+30.4.2,12,n = 1.5,$n=1.5$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_30.4.2.svg,figures/edition/Fig_30.4.2.svg
+30.4.2,13,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_30.4.2.svg,figures/edition/Fig_30.4.2.svg
+30.4.3,1,10^-3,$10^{-3}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_30.4.3.svg,figures/edition/Fig_30.4.3.svg
+30.4.3,2,10^-2,$10^{-2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_30.4.3.svg,figures/edition/Fig_30.4.3.svg
+30.4.3,3,10^-1,$10^{-1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_30.4.3.svg,figures/edition/Fig_30.4.3.svg
+30.4.3,4,10^-2,$10^{-2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_30.4.3.svg,figures/edition/Fig_30.4.3.svg
+30.4.3,5,10^-1,$10^{-1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_30.4.3.svg,figures/edition/Fig_30.4.3.svg
+30.4.3,6,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_30.4.3.svg,figures/edition/Fig_30.4.3.svg
+30.4.3,9,d = 20 µm,$d=20$ µm,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_30.4.3.svg,figures/edition/Fig_30.4.3.svg
+30.4.3,10,d = 50 µm,$d=50$ µm,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_30.4.3.svg,figures/edition/Fig_30.4.3.svg
+30.4.3,11,d = 100 µm,$d=100$ µm,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_30.4.3.svg,figures/edition/Fig_30.4.3.svg
+30.4.3,12,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_30.4.3.svg,figures/edition/Fig_30.4.3.svg
+30.5.2,14,Q = 1,"$Q=1\,\mathrm{mm}^3\,\mathrm{s}^{-1}$",図説の流量と単位／掲載時の文字サイズ,figures/before-label-review/Fig_30.5.2.svg,figures/edition/Fig_30.5.2.svg
+30.5.2,15,Q = 2,"$Q=2\,\mathrm{mm}^3\,\mathrm{s}^{-1}$",図説の流量と単位／掲載時の文字サイズ,figures/before-label-review/Fig_30.5.2.svg,figures/edition/Fig_30.5.2.svg
+30.5.2,16,Q = 4,"$Q=4\,\mathrm{mm}^3\,\mathrm{s}^{-1}$",図説の流量と単位／掲載時の文字サイズ,figures/before-label-review/Fig_30.5.2.svg,figures/edition/Fig_30.5.2.svg
+30.5.2,17,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_30.5.2.svg,figures/edition/Fig_30.5.2.svg
+30.5.3,14,Model calculation,Model calculation,掲載時の文字サイズ,figures/before-label-review/Fig_30.5.3.svg,figures/edition/Fig_30.5.3.svg
+31.1.2,11,Rate s / s0,Rate $s/s_0$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_31.1.2.svg,figures/edition/Fig_31.1.2.svg
+31.1.2,15,Illustrative calculation,Illustrative calculation,掲載時の文字サイズ,figures/before-label-review/Fig_31.1.2.svg,figures/edition/Fig_31.1.2.svg
+31.1.3,1,Input u [1/s],Input $u$ [$\mathrm{s}^{-1}$],式（31.1.5）と作図条件に基づく比例係数の単位,figures/before-label-review/Fig_31.1.3.svg,figures/edition/Fig_31.1.3.svg
+31.1.3,2,State x [Pa],State $x$ [Pa],式（31.1.5）と作図条件に基づく比例係数の単位,figures/before-label-review/Fig_31.1.3.svg,figures/edition/Fig_31.1.3.svg
+31.1.3,11,Steady: x=2u,"Steady: $x=(2\,\mathrm{Pa\,s})u$",式（31.1.5）と作図条件に基づく比例係数の単位／掲載時の文字サイズ,figures/before-label-review/Fig_31.1.3.svg,figures/edition/Fig_31.1.3.svg
+31.1.3,13,Simulated states,Simulated states,掲載時の文字サイズ,figures/before-label-review/Fig_31.1.3.svg,figures/edition/Fig_31.1.3.svg
+31.2.2,2,p,$\mathbf{p}$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_31.2.2.svg,figures/edition/Fig_31.2.2.svg
+31.2.2,4,p,$\mathbf{p}$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_31.2.2.svg,figures/edition/Fig_31.2.2.svg
+31.2.3,2,e1,$\mathbf{e}_1$,ベクトル・テンソルと成分の区別／掲載時の文字サイズ,figures/before-label-review/Fig_31.2.3.svg,figures/edition/Fig_31.2.3.svg
+31.2.3,3,e3,$\mathbf{e}_3$,ベクトル・テンソルと成分の区別／掲載時の文字サイズ,figures/before-label-review/Fig_31.2.3.svg,figures/edition/Fig_31.2.3.svg
+31.2.3,4,A1313 = 0,$A_{1313}=0$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_31.2.3.svg,figures/edition/Fig_31.2.3.svg
+31.2.3,6,e1,$\mathbf{e}_1$,ベクトル・テンソルと成分の区別／掲載時の文字サイズ,figures/before-label-review/Fig_31.2.3.svg,figures/edition/Fig_31.2.3.svg
+31.2.3,7,e3,$\mathbf{e}_3$,ベクトル・テンソルと成分の区別／掲載時の文字サイズ,figures/before-label-review/Fig_31.2.3.svg,figures/edition/Fig_31.2.3.svg
+31.2.3,8,A1313 = 1/4,$A_{1313}=1/4$,ベクトル・テンソルと成分の区別,figures/before-label-review/Fig_31.2.3.svg,figures/edition/Fig_31.2.3.svg
+31.3.2,1,10^-1,$10^{-1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_31.3.2.svg,figures/edition/Fig_31.3.2.svg
+31.3.2,2,10^0,$10^{0}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_31.3.2.svg,figures/edition/Fig_31.3.2.svg
+31.3.2,3,10^1,$10^{1}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_31.3.2.svg,figures/edition/Fig_31.3.2.svg
+31.3.2,4,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_31.3.2.svg,figures/edition/Fig_31.3.2.svg
+31.3.2,5,10^-10,$10^{-10}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_31.3.2.svg,figures/edition/Fig_31.3.2.svg
+31.3.2,6,10^-6,$10^{-6}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_31.3.2.svg,figures/edition/Fig_31.3.2.svg
+31.3.2,7,10^-2,$10^{-2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_31.3.2.svg,figures/edition/Fig_31.3.2.svg
+31.3.2,8,10^2,$10^{2}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_31.3.2.svg,figures/edition/Fig_31.3.2.svg
+31.3.2,9,10^6,$10^{6}$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_31.3.2.svg,figures/edition/Fig_31.3.2.svg
+31.3.2,11,Gravitational Peclet number,Gravitational Péclet number,数学変数・添字・演算子の書体,figures/before-label-review/Fig_31.3.2.svg,figures/edition/Fig_31.3.2.svg
+31.3.2,12,g / g0 = 1,$g/g_0=1$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_31.3.2.svg,figures/edition/Fig_31.3.2.svg
+31.3.2,13,g / g0 = 1e-4,$g/g_0=10^{-4}$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_31.3.2.svg,figures/edition/Fig_31.3.2.svg
+31.3.2,14,Illustrative calculation,Illustrative calculation,掲載時の文字サイズ,figures/before-label-review/Fig_31.3.2.svg,figures/edition/Fig_31.3.2.svg
+31.3.3,17,Illustrative calculation,Illustrative calculation,掲載時の文字サイズ,figures/before-label-review/Fig_31.3.3.svg,figures/edition/Fig_31.3.3.svg
+31.4.1,14,UCM N1,UCM $N_1$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_31.4.1.svg,figures/edition/Fig_31.4.1.svg
+31.4.1,15,Newton N1,Newton $N_1$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_31.4.1.svg,figures/edition/Fig_31.4.1.svg
+31.4.1,16,Illustrative calculation,Illustrative calculation,掲載時の文字サイズ,figures/before-label-review/Fig_31.4.1.svg,figures/edition/Fig_31.4.1.svg
+31.4.2,17,Illustrative calculation,Illustrative calculation,掲載時の文字サイズ,figures/before-label-review/Fig_31.4.2.svg,figures/edition/Fig_31.4.2.svg
+31.4.3,13,h/xi = 1,$h/\xi=1$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_31.4.3.svg,figures/edition/Fig_31.4.3.svg
+31.4.3,14,h/xi = 3,$h/\xi=3$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_31.4.3.svg,figures/edition/Fig_31.4.3.svg
+31.4.3,15,h/xi = 10,$h/\xi=10$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_31.4.3.svg,figures/edition/Fig_31.4.3.svg
+31.4.3,16,Illustrative calculation,Illustrative calculation,掲載時の文字サイズ,figures/before-label-review/Fig_31.4.3.svg,figures/edition/Fig_31.4.3.svg
+31.5.2,9,Parameter theta1,Parameter $\theta_1$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_31.5.2.svg,figures/edition/Fig_31.5.2.svg
+31.5.2,10,Parameter theta2,Parameter $\theta_2$,数学変数・添字・演算子の書体,figures/before-label-review/Fig_31.5.2.svg,figures/edition/Fig_31.5.2.svg
+31.5.2,11,y1 = 3,$y_1=3$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_31.5.2.svg,figures/edition/Fig_31.5.2.svg
+31.5.2,12,y2 = 5,$y_2=5$,数学変数・添字・演算子の書体／掲載時の文字サイズ,figures/before-label-review/Fig_31.5.2.svg,figures/edition/Fig_31.5.2.svg
+31.5.2,13,Illustrative calculation,Illustrative calculation,掲載時の文字サイズ,figures/before-label-review/Fig_31.5.2.svg,figures/edition/Fig_31.5.2.svg
+31.5.3,12,Illustrative calculation,Illustrative calculation,掲載時の文字サイズ,figures/before-label-review/Fig_31.5.3.svg,figures/edition/Fig_31.5.3.svg
